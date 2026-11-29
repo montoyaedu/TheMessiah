@@ -7,7 +7,7 @@
 % Altezze SCRITTE, come nel manoscritto (notazione di chitarra): suonano
 % un'ottava sotto. Il layer layers/manoscritto.ly le porta ai suoni reali.
 %
-% STATO: LETTO da un solo lettore per pagina; NON ancora controllato.
+% STATO: pagine 1-2 (Grave, Allegro 1-39) LETTE e CONTROLLATE da un secondo lettore, correzioni segnate; pagine 3-4 (Allegro 40-85) lette da un solo lettore.
 % Le letture grezze, con il grado di fiducia e le diteggiature lette, sono in
 % fonti/manoscritto/lettura-pagine-1-2.txt e lettura-pagine-3-4.txt.
 %
@@ -28,7 +28,7 @@ msGraveAlto = {
     %2
     <fad' red''>4. dod''16 si'16 <si' sol''>4. <si' sol''>8 |
     %3
-    <mi' dod'' sol''>4. <dod'' fad''>8 <dod'' fad''>4. <lad' dod'' mi''>8 |
+    <mi' dod'' sol''>4. <mi' dod'' fad''>8 <dod'' fad''>4. <lad' dod'' mi''>8 |   % 2o lettore: anche il secondo accordo ha il mi' (media sicurezza)
     %4
     <fad' si' red''>4. <si' red'' fad''>8 <sol' re'' sol''>4. <re' sol' si''>8 |
     %5
@@ -187,7 +187,7 @@ msAllegroAlto = {
     %38
     la''4 re''4 sol''2~ |
     %39
-    sol''4 fad''8 mi''8 fad''4 mi''8 re''8 |
+    sol''4 fa''8 mi''8 fa''4 mi''8 re''8 |   % 2o lettore: il segno in piu' e' un bequadro, fa naturale
     %40
     mi''4. re''8 mi''8 fad''8 sol''8 la''8 |
     %41
@@ -334,9 +334,9 @@ msAllegroMedio = {
     %24
     s4 re'4 fad'4 si'8 lad'8 |
     %25
-    si'4. la'8 s2 |
+    si'4. la'8 sol'2 |   % 2o lettore: sol' di meta' sul terzo tempo (media sicurezza)
     %26
-    <fad' dod''>4 <fad' si'>4 <fad' si'>4 lad'4 |
+    <fad' dod''>4 <fad' si'>4 si'4 lad'4 |   % 2o lettore: il fad' del terzo tempo e' il basso (c'e' una p di pollice)
     %27
     si'4 <si' red''>4 <si' red''>4 <si' red''>4 |
     %28
@@ -493,7 +493,7 @@ msAllegroBasso = {
     %16
     s1 |
     %17
-    s2 r8 sol8 la8 si8 |
+    s2 << { r8 sol8 la8 si8 } \\ { sol'2 } >> |   % 2o lettore: sul terzo tempo c'e' anche un sol' di meta', che mancava
     %18
     do'8 re'8 si8 do'8 la8 re'8 do'8 re'8 |
     %19
@@ -501,7 +501,7 @@ msAllegroBasso = {
     %20
     s4 sol'4 fad'4 mi'8 re'8 |
     %21
-    s4 la2 s4 |
+    s2 la2 |   % 2o lettore: il la sta sotto il terzo tempo, non il secondo
     %22
     s4 la4 sol4 fad8 mi8 |
     %23
@@ -511,7 +511,7 @@ msAllegroBasso = {
     %25
     sol4. fad'8 mi'8 re'8 dod'8 si8 |
     %26
-    lad4 si4 s4 fad4 |
+    lad4 si4 fad'4 fad4 |   % 2o lettore: vedi il medio; prima qui era illeggibile
     %27
     si4 si2 si4 |
     %28

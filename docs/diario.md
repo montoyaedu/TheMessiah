@@ -3,6 +3,11 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · README: buone pratiche da studiare.** Aggiunta la sezione
+  «Da fare: imparare da chi l'ha già fatto»: confrontare i nostri sorgenti con
+  i manuali di LilyPond, openLilyLib, Mutopia e le edizioni di manoscritti, e
+  ricavarne regole per noi e per i modelli. *Solo un proposito: niente è
+  ancora stato studiato né cambiato.*
 - **2026-11-27 · Vivaldi RV 93, primo movimento rifatto dall'autografo.**
   51 battute, quattro parti (liuto, violino I e II, basso), **lette**
   dall'autografo da un lettore che non ha visto altre edizioni. **Il controllo

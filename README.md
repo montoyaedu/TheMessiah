@@ -42,6 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 1–2.** Un secondo
+  lettore ha confermato la mappa (Grave 12 battute, Allegro 1–39) e la maggior
+  parte delle battute. **Sette righe corrette**: Grave 3; Allegro 17 (mancava
+  un sol di metà), 21 e 26 (basso), 25 (medio), 39 (fa naturale: il maestro
+  scrive il bequadro con un segno suo, che il primo lettore non aveva
+  riconosciuto). **Indecidibili sulla foto**: Grave 5 (do o do♯ nel basso), 8,
+  11; Allegro 10 (do o do♯), 18, 24, 31. **Non davvero controllate**: Grave 8
+  (medio), 9, 12; Allegro 11 (quarto tempo); le diteggiature. Le pagine 3–4
+  aspettano ancora il loro controllo.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Sorgente, note (correzioni nei commenti) | [`brani/messiah-overture/music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | Controllo, battuta per battuta | [`controllo-pagine-1-2.txt`](brani/messiah-overture/fonti/manoscritto/controllo-pagine-1-2.txt) |
+  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-29 · Messiah, Overture: prima lettura dell'intero manoscritto.**
   Le quattro pagine sono trascritte in tre voci: Grave 1–12 e Allegro 1–85
   (pagina 2: 1–39; pagina 3: 40–74; pagina 4: 75–85). **Lette da un solo
@@ -51,13 +66,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   volta del Grave (battuta 13) e la 74 dell'Allegro è un solo accordo. Per le
   battute 40–74 non abbiamo ancora l'originale di Händel con cui confrontare.
   Le edizioni esistenti (bozze dalle parti d'arco) non sono state toccate.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Sorgente, note | [`brani/messiah-overture/music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | Letture grezze | [`lettura-pagine-1-2.txt`](brani/messiah-overture/fonti/manoscritto/lettura-pagine-1-2.txt), [`lettura-pagine-3-4.txt`](brani/messiah-overture/fonti/manoscritto/lettura-pagine-3-4.txt) |
-  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
-  | Fonte | [`brani/messiah-overture/fonti/manoscritto/`](brani/messiah-overture/fonti/manoscritto) |
 - **2026-11-29 · Messiah, Overture: ritrovato il manoscritto completo.** Nelle
   fonti ci sono ora le quattro pagine del manoscritto del maestro M. Vercesi
   (Grave; Allegro in tre pagine, fino all'accordo finale). **Niente è ancora
@@ -90,11 +98,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   movimento, e Overture dell'Elijah), note sacrificate, un effetto al posto
   delle voci ammucchiate; l'RV 93 è tra i più difficili da rendere completo.
   *Un principio: tempi e partiture non sono ancora stati cambiati.*
-- **2026-11-27 · README: buone pratiche da studiare.** Aggiunta la sezione
-  «Da fare: imparare da chi l'ha già fatto»: confrontare i nostri sorgenti con
-  i manuali di LilyPond, openLilyLib, Mutopia e le edizioni di manoscritti, e
-  ricavarne regole per noi e per i modelli. *Solo un proposito: niente è
-  ancora stato studiato né cambiato.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

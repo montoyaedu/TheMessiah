@@ -1,0 +1,136 @@
+SECOND (ADVERSARIAL) READING - Messiah Overture, guitar manuscript, pages 1 (Grave) and 2 (Allegro)
+Checked against: ../ms-a/result.txt. Source: the two manuscript PDFs (native images, cropped bar by bar).
+Pitches: LilyPond, Italian names, absolute, WRITTEN pitch. Every statement below is "read" by this second
+reader unless marked deduced / not verifiable. "OK" = I found nothing in the scan that contradicts the line.
+
+BAR MAP: confirmed. Grave 12 bars (4+4+4). Allegro 39 bars (4,3,3,3,3,3,4,3,3,3,4,3). A39 is one 4/4 bar.
+
+KEY FINDING ON A SIGN: the writer uses a one-stroke sign shaped like a "6 with a tail" (sometimes a small
+box/triangle with two strokes) placed BEFORE a notehead. It is a NATURAL. Proof: A11 beat 3-and, before sol'
+after the sold' of beat 2 (original: sol natural); A10 beat 2, before re'' after the red'' of A9; A25 beat 2-and,
+before la' after the lad' of A24. The first reader took it for a tie hook (A18), an unexplained extra sign
+(A39), a "6-shaped open head" (G8), an "odd/triangular head" (A10) or "more like a natural" (G5).
+Its other occurrences change or qualify the reading: G5, G8, A10 beat 4, A18, A39 (see those bars).
+
+GRAVE
+G1: OK
+G2: OK
+G3 alto: transcription has <dod'' fad''>8 on the second chord, manuscript shows a third head on the bottom
+   line (mi'), as clear as the mi' of the first chord (confidence medium) - the first reader saw it and left
+   it out.  alto: <mi' dod'' sol''>4. <mi' dod'' fad''>8 <dod'' fad''>4. <lad' dod'' mi''>8
+   medio, basso: OK
+G4: OK as transcribed, with two remarks. (a) Beat 3: confirmed that NO natural is drawn before the re''
+   (the sharp of beat 1 is still in force as written); re'' natural is an editorial deduction, not a reading.
+   (b) Last chord: besides re' sol' si'' there is a small tick on the third line (si'); possible
+   <re' sol' si' si''>8 (confidence low). si'' above the ledger line and the red'' of chord 2: confirmed.
+G5 basso: transcription has <dod' mi'>4 on beat 3 (dod' deduced), manuscript shows the NATURAL-type sign
+   before the cross on the do' ledger, while a normal, clear "#" is drawn in the same bar before the do'' of
+   beat 4 (confidence medium-low) - the scan does not support dod'; literal reading:
+   basso: do'2 <do' mi'>4 <la mi'>4      (differs from the original, which has dod)
+   alto: OK.  medio: OK (la' on beat 3, dod'' with a drawn sharp on beat 4: both read, placement medium).
+G6: OK
+G7: OK (beat 4: dyad fad'-la' with its own stem ON the beat, then si'8 with flag and "o" on the last eighth;
+   what the first reader describes is what is drawn).
+G8 basso: transcription has red'4. si8 mi'4 re'4 and places the unexplained low note at beat 4. Manuscript:
+   the blob under three ledger lines stands exactly under the mi' and under the first si'8. of the top voice,
+   i.e. on BEAT 3 (a low mi doubling mi' at the octave); the re' of beat 4 is the head just below the bottom
+   line in the right margin (stem down). The "6-shaped open head" between them is the natural-type sign at
+   re' height (cancelling red'), not a note (confidence medium-low).
+   basso: red'4. si8 <mi mi'>4 re'4
+G8 medio: transcription starts with la'8.; manuscript also has a head in the fad' space on beat 1
+   (red'-fad'-la'-si') (confidence medium-low).  medio: <fad' la'>8. la'16 sol'8. fad'16 sol'4 s4
+   The rest of the medio is over erasures: not really verifiable. alto: OK (open si', long tie arc, dotted pairs).
+G9: OK for beats 1-3 (the eighth after beat 2 is ON the top line = fad'' as drawn, original mi''; the sign
+   after it is a "3"). The two final sixteenth dyads could not be confirmed or refuted.
+G10: OK
+G11 medio: transcription has s4 la'4 s2, manuscript shows the la' with a stem down joined by an L-shaped
+   beam to a short tick on the bottom line just before the eighth chord, i.e. two beamed eighths
+   (confidence low-medium).  medio: s4 la'8 mi'8 s2
+   alto, basso: OK (sharp before re' read).
+G12: first half and bass OK (open si' / fad' / sharp red'; bass si4. la8 sol4, last note on the third ledger
+   = fad, confidence medium, so "fad" need not be called deduced). The top-voice lead-in of beats 3-4
+   (rest, si'16 dod''8. red''16) is too smudged: NOT verifiable by me either.
+
+ALLEGRO
+A1: OK
+A2: OK
+A3: OK
+A4: OK
+A5: OK
+A6: OK - the claim is confirmed: the third quarter of the answer is a head in the do'' SPACE (clearly above
+   the si' line), with no accidental; the bar's sharp on do'' is still in force => dod'' (confidence high).
+   The manuscript differs from allegro.ly ("do'" natural) and wins. si' is excluded.
+A7: OK
+A8: OK (first two eighths both on the top line: fad'' fad'', original mi'' fad''; manuscript wins).
+A9: OK
+A10 alto: transcription has ... dod''8 si'8 on beat 4; manuscript shows a boxed natural-type sign before
+   the head in the do'' space (not an open head: there is no dotted figure) (confidence medium-low) => do''.
+   alto: mi''4 re''8 dod''8 re''4 do''8 si'8      (differs from the original dod; undecidable with certainty)
+   Also read: natural sign before the re''8 of beat 2 (courtesy after red'' in A9). medio, basso: OK.
+A11: first half OK. Beat 3 OK (la' / do' / bass la; then NATURAL + sol' with si' above it: read, no longer
+   only deduced). Beat 4 (cluster with cross, bold 1, 3, arrow): not verifiable.
+A12: OK
+A13: OK
+A14: OK ("IV POS" stands above beat 2 of THIS bar, in system 5).
+A15: OK
+A16: OK
+A17: transcription omits the open half note sol' (second line, stem down) on beat 3; it is clearly drawn,
+   as large as any other half note (confidence high). It needs its own voice, e.g.
+   medio2: s2 sol'2        (alto, medio, basso lines themselves: OK)
+A18 alto: sol''2 on beat 1 is NOT drawn (confirmed: deduced). The "hook" near beat 1 is not a tie: it is
+   the natural-type sign in front of the re''8 of the inner voice. Literal manuscript: alto: s2 fad''2
+   (keeping the tied sol''2 is an editorial deduction). medio, basso: OK.
+A19: OK
+A20: OK
+A21 basso: transcription has s4 la2 s4, manuscript shows the open la under the do'' of BEAT 3, not under
+   the beat-2 chord (confidence medium-high).  basso: s2 la2
+A22: OK
+A23: OK - and the sharps of beat 1 need not be "deduced": the "b-like sign after the double barline" is the
+   pair of accidentals, a faint # at do'' height and a heavier sign at la' height (confidence medium).
+   The blob on the do' ledger at beat 3 is a half rest for the bass.
+A24: OK. Beat-2 inner head lies between the bottom line and the ledger: re'/mi' stays undecidable.
+A25 medio: transcription has si'4. la'8 s2; manuscript shows an open head on the sol' line at beat 3, the
+   same size as the mi''2 head above it (confidence medium).  medio: si'4. la'8 sol'2
+   Also read: natural sign before the la'8 (after lad' of A24).
+A26: transcription leaves the bass of beat 3 "illegible" (rho-shaped sign). The sign is the letter "p"
+   (thumb), as elsewhere on the page; it marks the fad' of the beat-3 dyad as the bass (confidence medium).
+   medio: <fad' dod''>4 <fad' si'>4 si'4 lad'4
+   basso: lad4 si4 fad'4 fad4
+   alto: OK.
+A27: OK
+A28: OK
+A29: OK
+A30: OK (beat-2 head is in the do'' space: do'' as transcribed; bass mi' under the second inner eighth = beat 4).
+A31 basso: transcription has fad'2 s4 fad'4; a small dot follows the open fad' (confidence low-medium).
+   basso: fad'2. fad'4
+A32: OK
+A33: OK
+A34: OK (the bass re' is a small STEMLESS open head: whole note is the natural reading, confidence medium).
+A35: OK
+A36: OK
+A37: OK
+A38: OK - the tie into A39 is drawn: an arc starts above the end of the bar, crosses the barline and arrives
+   at the sol'' of A39 (confidence medium): read, not deduced.
+A39 alto: transcription has sol''4 fad''8 mi''8 fad''4 mi''8 re''8 and an "extra sign"; the extra sign is the
+   NATURAL on the top line, before the first fa'' (confidence medium-high); the second fa'' follows it.
+   alto: sol''4 fa''8 mi''8 fa''4 mi''8 re''8
+   medio, basso: OK. The long slanted stroke is a stem: one 4/4 bar, no fifth beat.
+
+SUMMARY
+Corrections I am confident about (medium-high or better)
+- A39 alto: fa'' NATURAL twice (the sign the first reader left out is a natural).
+- A17: an open half-note sol' on beat 3 is missing from the transcription.
+- A21 basso: la2 belongs on beat 3 (s2 la2).
+- A6: dod'' confirmed (no natural in the manuscript).  A8, A30: first reader's readings confirmed.
+- The sign read as hook / odd head / unexplained is the writer's natural (A11, A10 b.2, A25 certain).
+Probable corrections (medium)
+- G3: second chord has mi' as well.  A25 medio: sol'2 on beat 3.  A26: beat-3 bass = fad' (sign is "p").
+- A23 beat-1 sharps and the A38-A39 tie are drawn (read, not deduced).  A34 whole note plausible.
+Undecidable from the scan
+- G5 beat 3 bass: natural-type sign => do' as written; dod' (original) is not supported. Same question in
+  A10 beat 4 (do'' vs dod''). In both the manuscript, read literally, differs from the original.
+- G8: low mi on beat 3 and fad' on beat 1 (medium-low); G11 medio la'8 mi'8 (low-medium); A31 dot
+  (low-medium); G4 last chord si' (low); A24 beat-2 re'/mi'; A18: whether sol''2 is meant to be held.
+Bars I could not really check
+- G8 medio (erasures), G9 last two sixteenth dyads, G12 top voice beats 3-4, A11 beat 4.
+- Rests (r) of inner voices and most fingerings ("dita") were not re-read systematically.
