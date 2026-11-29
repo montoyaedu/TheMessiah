@@ -15,6 +15,7 @@ maestro M. Vercesi** (vedi [LICENZE.md](../../../../LICENZE.md)).
 | `lettura-pagine-1-2.txt` | lettura grezza del Grave e della prima pagina dell'Allegro, battuta per battuta, con fiducia e diteggiature lette (in inglese) |
 | `lettura-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
 | `controllo-pagine-1-2.txt` | il controllo del secondo lettore sulle pagine 1 e 2 (in inglese) |
+| `controllo-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
 
 ## Che cosa c'è su ogni pagina
 
@@ -25,5 +26,7 @@ maestro M. Vercesi** (vedi [LICENZE.md](../../../../LICENZE.md)).
 | 3 | Allegro 40–74, undici righi; la 61 è divisa tra due righi; la 74 è un solo accordo, poi il rigo è vuoto |
 | 4 | Allegro 75–85: tre righi e l'accordo finale |
 
-La trascrizione è in `music/manoscritto.ly`. Le pagine 1 e 2 sono **lette e controllate da un secondo lettore**; le pagine
-3 e 4 sono lette da un solo lettore, controllo in corso.
+La trascrizione è in `music/manoscritto.ly`. Tutte e quattro le pagine sono **lette e controllate da un secondo lettore**.
+Dove i due lettori non concordano la correzione è applicata e segnata nel
+commento con il suo grado di sicurezza: lì serve un terzo sguardo, meglio se
+del chitarrista con lo strumento in mano.

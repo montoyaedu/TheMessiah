@@ -1,0 +1,66 @@
+INDEPENDENT CHECK of ms-b/result.txt against the photos (pages "-3.pdf" and "-4.pdf")
+Second reader; photos extracted with pdfimages (3024x4032), cropped system by system and bar by bar, contrast-stretched.
+All pitches WRITTEN pitch, Italian names. "read" = seen in the photo. Low notes named by counting ledger strokes at 3-5x zoom
+(hanging under 1st = si, on 2nd = la, hanging under 2nd = sol, on 3rd = fad, hanging under 3rd = mi).
+Working notes: notes.txt in this folder. Nothing in /home/user/TheMessiah was modified.
+
+A40: OK (bass 2nd note = sol: head hanging under the 2nd stroke, read)
+A41 medio: transcription has 3rd chord <la' re''>, manuscript shows <la' do''> (confidence medium) — middle head is in the 3rd space (do''), with finger 1 beside it and la' fingered 2 (do'' fret 1 / la' fret 2 over open bass la); the other three chords have re''. Corrected: medio: <la' re''>4 <sol' re''>4 <la' do''>4 <la' re''>4
+     (bass: first eighth is a headless flag after the tie = tied do', as the first reader deduced. OK)
+A42: OK (checked at system zoom only)
+A43: OK (bass beat 2: two strokes, head just under the 2nd: la/sol not separable, la slightly likelier; beat 4 nothing written)
+A44: OK (checked at system zoom only)
+A45 basso: transcription has si4 mi4 s4 la4, manuscript shows si4 mi4 s4 mi4 (confidence high) — beat 4 has THREE ledger strokes with the head hanging under the third, graphically identical to beat 2 (low mi); it is not la. This also removes the clash with the E chord. Corrected: basso: si4 mi4 s4 mi4
+A46: OK
+A47: OK (bass eighths recounted: re' mi' do' re' si mi' re' mi')
+A48: OK (the beat-2 bass do' is grey/erased: right to leave it out)
+A49: OK (first la' is an open head; "3 0" beside it)
+A50 basso: transcription has sol4 r4 sol4 sol4, manuscript shows sol4 r4 sol4 fad4 (confidence high) — beat 3: two strokes, head hanging under the 2nd (sol); beat 4: three strokes with the head ON the third (fad). The two are clearly different at zoom. Corrected: basso: sol4 r4 sol4 fad4
+A51: OK (verified at zoom, incl. chord do' mi' sol' and low mi)
+A52: OK (bass fad2 fad4: head on the 3rd stroke both times)
+A53: OK (checked at system zoom only)
+A54 basso: transcription has sol4 fad4 sol4 sold4, manuscript shows mi4 fad4 sol4 sold4 (confidence high) — beat 1: three strokes, head hanging UNDER the third (mi); beat 2: head on the third stroke (fad); beat 3: hanging under the 2nd (sol); beat 4: same height with sharp (sold). A rising chromatic bass, each head one step higher than the last. Corrected: basso: mi4 fad4 sol4 sold4
+A55 medio: transcription has la'4 fad'4 mi'4, manuscript shows 3rd note at the same height as the 2nd (fad'?) (confidence low) — heights look equal, but a finger "1" beside it fits mi' better. Undecided; no change proposed.
+A56: OK (8 columns in parallel sixths; the 7th column is written twice, grey + black; bass si la(natural) sol fad8 mi8)
+A57 alto+medio: transcription has alto si'4 on beat 1, manuscript shows si''4 (confidence medium) — on beat 1 there is a stem-up head ABOVE the staff over a ledger stroke, with finger 4 (= si''), and a separate lower si' (3rd line) with its own stem down. Corrected: alto: si''4 fad''4 red''4 dod''8 si'8 / medio: si'4 red''4 fad'4 red'4
+     (bass red' si si si and the beat-4 dyad si + red'(sharp) verified at zoom: OK)
+A58: undecidable as to rhythm, pitches OK — the WRITTEN values are as transcribed (sol''8 si''8 beamed, open sol'', fad''8 mi''8) but the horizontal alignment with the four bass si is one event per quarter. The open <si' mi''> stands under bass 1 and open si' + small mi'' under bass 3. Possible alternative (confidence low): medio: <si' mi''>2 <si' mi''>2. No firm correction.
+A59: OK (checked at system zoom only; beat 1 has mi'' and fad'' as adjacent heads)
+A60 alto+medio: transcription has alto sol''4 on beat 1 and mi'' in the chord, manuscript shows a BEAMED PAIR mi''8 sol''8 on beat 1 (confidence medium) — the "triangle-shaped open head" mi'' and the sol'' are joined by a beam, the same gesture as beat 1 of A58, over the chord si-mi'-si'. Corrected: alto: mi''8 sol''8 si'4 sol'4 fad'8 mi'8 / medio: <mi' si'>4 sol'4 mi'4 s4
+A61 basso: transcription has si2 sol4 fad8 mi8, manuscript shows si4 si4 sol4 fad8 mi8 (confidence high) — in the fragment at the end of system 7 there are TWO bass si with their own stems, one under fad' and one under red'. Corrected: basso: si4 si4 sol4 fad8 mi8
+     alto: fad' and mi' each carry a flag, then sharp + red': 8 8 4 as transcribed is the best reading (medium). Second half (system 8) OK.
+A62: OK (checked at system zoom only)
+A63 medio+basso: transcription has medio beat 2 red'4 and basso s4, manuscript shows a dyad with a ledger stroke through/over the lower head (confidence medium-low) — the figure is the same as beat 4 of A57 (verified there as si + red' with sharp): lower head hanging under the stroke = si (pedal continues), upper = red' with sharp; the small head above is on the sol' line. Corrected: medio: <si' mi''>4 <red' sol'>4 <mi' si'>4 la'8 sol'8 / basso: si4 si4 sol4 fad8 mi8 / alto: sol''4 s4 fad''2
+     Alternative for the sharpened note: dod' (low). Not decidable with certainty.
+A64 basso: transcription has do'2 s4 si8 do'8, manuscript shows do'2 s4 si8 la8 (confidence medium-high) — first eighth hangs under ONE stroke (si); the second sits on a SECOND stroke (la). do' is excluded: it would be on the single stroke. Beat-1 open head pierced by one stroke = do': OK. Corrected: basso: do'2 s4 si8 la8
+     alto/medio: OK
+A65 medio: transcription has si'4 si'4, manuscript shows la'4 la'4 (confidence medium) — both heads sit in the SPACE between 2nd and 3rd line, finger 1. Corrected: medio: la'4 la'4 s2
+A66: OK (bass beat 4 sol by stroke count; fad not excluded — low)
+A67 alto: transcription has mi''4 re''4, manuscript shows mi''4 do''4 (confidence medium-low) — second head lies in the 3rd space rather than on the 4th line; finger 1. Corrected: alto: mi''4 do''4 <mi'' la'' do'''>2
+A68 alto: transcription has r4 si''2 la''4 (rest supplied), manuscript shows do'''4 si''2 la''4 (confidence medium) — a filled stem-up head on the 2nd ledger above the staff stands over the open fad'' on beat 1; it collides with the beam of system 8 above and is easy to miss. Corrected: alto: do'''4 si''2 la''4
+A69 alto: transcription has last quarter fad''4, manuscript shows mi''4 (confidence low-medium) — head centre is clearly below the top line, nearer the 4th space. Corrected: alto: si''4 fad''4 sol''4 mi''4
+A69 medio: transcription has si'8 sol'8 si'8 si'8, manuscript shows si'8 sol'8 la'8 si'8 (confidence medium) — the 7th eighth is below the 3rd line (la', finger 2), in parallel tenths with the bass mi fad sol. Corrected: medio: red''2 si'8 sol'8 la'8 si'8
+A70 medio: transcription has beat 1 si'4, manuscript shows do''4 (confidence medium) — head in the 3rd space, finger 1, over bass la. Beat 4 lower note between mi' and fad' (low: fad' possible). Corrected: medio: do''4 <sol' si'>4 la'4 <mi' si'>4
+A71: OK as far as it can be read (first half full of erased alternatives; bass la2 on the 2nd stroke: medium)
+A72: OK (checked at moderate zoom)
+A73: OK (2nd eighth si'/do'' not separable)
+A74: content OK (one chord si fad' si' red''#), BUT the transcription's "no closing barline" is wrong: the staff has a barline at its right end after the blank space. A thin line also runs from under the chord down through staff 12 with a hook: a "continues" pointer. It is one bar holding one written chord.
+A75: OK (last chord si' mi'' sold'' confirmed; beat 3 fad'' si' re')
+A76: OK
+A77: OK
+A78: OK
+A79: OK
+A80: OK
+A81: OK
+A82: OK (last chord la red'# fad' si', fingers 3 4 2 0: confirmed)
+A83: OK
+A84: OK — bass si2 si4 la4 confirmed at zoom (confidence medium-high): beat 3 filled head hanging under the single stroke on which the open red' sits (si, finger 4); beat 4 two strokes, head on the second (la, finger 2).
+A85: OK (whole notes mi' + low mi, double barline)
+
+SUMMARY
+1) Bar map: CONFIRMED. Page 3 = 35 bars: systems 1-6 three bars each; system 7 = 3 bars + a fragment with no barline after it; system 8 = fragment closed by a barline after two beats + 3 bars; system 9 = 4; system 10 = 3; system 11 = 2 bars + a bar with one chord. The fragment at the end of system 7 is HALF a bar (two bass quarters si si under fad'8 mi'8 red'4), completed by the two beats at the start of system 8: A61 is split. A74 is a real bar (closed by a barline at the staff end) containing only one quarter chord. Page 4 = 11 bars (3, 3, 4, 1). Total 46, A40-A85.
+2) Corrections I am confident about (high): A45 bass beat 4 = low mi; A50 bass beat 4 = fad; A54 bass beat 1 = mi (mi fad sol sold); A61 bass first half = si4 si4. Medium-high: A64 bass last eighths si la; A74 has a closing barline.
+3) Corrections at medium / lower confidence: A41 3rd chord do''; A57 beat 1 si'' on top with si' as inner note; A60 beat 1 = beamed mi''8 sol''8; A65 inner la' la'; A68 beat 1 do''' instead of a supplied rest; A69 medio 7th eighth la'; A70 medio beat 1 do''; A63 beat 2 = si + red' (pedal kept); A67 2nd quarter do''; A69 last top quarter mi''.
+4) Undecidable from the photo: rhythm of A58 (written values vs. alignment); A55 medio 3rd note (fad'/mi'); A63 sharpened note (red'/dod'); A43 bass beat 2 (la/sol); A70 beat 4 lower note (mi'/fad'); A73 2nd eighth (si'/do''); the erased first half of A71's inner voice.
+5) Bars checked only at system-level zoom, not bar by bar: A42, A44, A46, A53, A59, A62, A66, A72. No disagreement seen there, but they are not as strongly verified as the rest.
+6) The first reader's general caution about low notes is justified, but in one direction: all four firm bass errors are cases where a head hanging under / sitting on the third stroke was read a step or more too high or copied from its neighbour. Page 4 has no errors that I could find; its three stated differences from allegro-finale.ly (A75, A82, A84) are all confirmed by the manuscript.

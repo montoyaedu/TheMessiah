@@ -3,6 +3,11 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · README: il tempo, il sacrificio e la fermata.** Scritto il
+  principio che guida le riduzioni: tempo più lento (soprattutto RV 93, primo
+  movimento, e Overture dell'Elijah), note sacrificate, un effetto al posto
+  delle voci ammucchiate; l'RV 93 è tra i più difficili da rendere completo.
+  *Un principio: tempi e partiture non sono ancora stati cambiati.*
 - **2026-11-27 · README: buone pratiche da studiare.** Aggiunta la sezione
   «Da fare: imparare da chi l'ha già fatto»: confrontare i nostri sorgenti con
   i manuali di LilyPond, openLilyLib, Mutopia e le edizioni di manoscritti, e

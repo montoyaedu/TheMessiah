@@ -42,6 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 3–4.** Mappa
+  confermata (Allegro 40–74 e 75–85; la 61 è divisa tra due righi; la 74 è un
+  accordo di un quarto, poi vuoto fino alla stanghetta). La pagina 4 non ha
+  correzioni. Nella pagina 3: **cinque correzioni sicure nel basso** (45, 50,
+  54, 61, 64: note sotto il rigo lette un grado troppo in alto) e **quattordici
+  a media o bassa sicurezza** nelle voci superiori (41, 57, 60, 63, 65, 67–70),
+  applicate ma da rivedere: lì è la parola di un lettore contro l'altro.
+  **Indecidibili sulla foto**: 43, 55, 58, 63, 70, 71, 73. **Viste solo a medio
+  ingrandimento**: 42, 44, 46, 53, 59, 62, 66, 72. Nessuno l'ha ancora suonato.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Sorgente, note (correzioni e sicurezza nei commenti) | [`brani/messiah-overture/music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | Controlli, battuta per battuta | [`controllo-pagine-1-2.txt`](brani/messiah-overture/fonti/manoscritto/controllo-pagine-1-2.txt), [`controllo-pagine-3-4.txt`](brani/messiah-overture/fonti/manoscritto/controllo-pagine-3-4.txt) |
+  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-29 · Messiah, manoscritto: controllo delle pagine 1–2.** Un secondo
   lettore ha confermato la mappa (Grave 12 battute, Allegro 1–39) e la maggior
   parte delle battute. **Sette righe corrette**: Grave 3; Allegro 17 (mancava
@@ -51,12 +66,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   11; Allegro 10 (do o do♯), 18, 24, 31. **Non davvero controllate**: Grave 8
   (medio), 9, 12; Allegro 11 (quarto tempo); le diteggiature. Le pagine 3–4
   aspettano ancora il loro controllo.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Sorgente, note (correzioni nei commenti) | [`brani/messiah-overture/music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | Controllo, battuta per battuta | [`controllo-pagine-1-2.txt`](brani/messiah-overture/fonti/manoscritto/controllo-pagine-1-2.txt) |
-  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-29 · Messiah, Overture: prima lettura dell'intero manoscritto.**
   Le quattro pagine sono trascritte in tre voci: Grave 1–12 e Allegro 1–85
   (pagina 2: 1–39; pagina 3: 40–74; pagina 4: 75–85). **Lette da un solo
@@ -93,11 +102,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
 - **2026-11-27 · README: perché l'RV 93 è difficile.** Corretta la
   spiegazione: le voci si pestano i piedi (anche sul rigo) e il nodo sono i
   bassi veloci con il pollice, non l'estensione. *Solo testo.*
-- **2026-11-27 · README: il tempo, il sacrificio e la fermata.** Scritto il
-  principio che guida le riduzioni: tempo più lento (soprattutto RV 93, primo
-  movimento, e Overture dell'Elijah), note sacrificate, un effetto al posto
-  delle voci ammucchiate; l'RV 93 è tra i più difficili da rendere completo.
-  *Un principio: tempi e partiture non sono ancora stati cambiati.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -108,7 +112,7 @@ edizioni: leggi [lo stato di ogni brano](#i-brani-in-corso) prima di fidarti di 
 <!-- TABELLA-PDF:inizio -->
 | Data | Brano | PDF | Caratteristiche | Per rigenerarlo |
 |---|---|---|---|---|
-| 2026-11-29 | Händel, Messiah, Overture | [overture-manoscritto-bozza](pdf/messiah-overture/overture-manoscritto-bozza.pdf) | Il manoscritto del maestro M. Vercesi come letto, tutte le battute, numerate (bozza: lettura da controllare). | `make build/messiah-overture/overture-manoscritto-bozza.pdf` |
+| 2026-11-29 | Händel, Messiah, Overture | [overture-manoscritto-bozza](pdf/messiah-overture/overture-manoscritto-bozza.pdf) | Il manoscritto del maestro M. Vercesi come letto, tutte le battute, numerate (bozza: letta e controllata, non ancora suonata). | `make build/messiah-overture/overture-manoscritto-bozza.pdf` |
 | 2026-11-29 | Händel, Messiah, Overture | [overture-manoscritto-bozza-voci](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) | Come overture-manoscritto-bozza, con le tre voci colorate (alto rosso, medio blu, basso verde). | `make build/messiah-overture/overture-manoscritto-bozza-voci.pdf` |
 | 2026-11-27 | Vivaldi, Concerto RV 93 | [rv93-primo-chitarra](pdf/vivaldi-rv93/rv93-primo-chitarra.pdf) | Primo movimento, chitarra sola: tutte le voci dell'autografo su un rigo (non ancora chitarristico), tempo ridotto. | `make build/vivaldi-rv93/rv93-primo-chitarra.pdf` |
 | 2026-11-27 | Vivaldi, Concerto RV 93 | [rv93-primo-chitarra-voci](pdf/vivaldi-rv93/rv93-primo-chitarra-voci.pdf) | Come sopra, con le voci colorate: liuto rosso, violino I arancio, violino II blu, basso verde. | `make build/vivaldi-rv93/rv93-primo-chitarra-voci.pdf` |
@@ -321,7 +325,7 @@ esistenti e da far leggere all'assistente prima di ogni lavoro.
 
 | Brano | Stato | Da risolvere |
 |---|---|---|
-| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Manoscritto completo nelle fonti e letto per intero una prima volta (Grave 1–12, Allegro 1–85), in attesa di controllo; le altre edizioni sono ancora le bozze dalle parti d'arco | Controllo indipendente della lettura; poi sostituire le bozze con il testo del manoscritto; diteggiature del maestro M. Vercesi |
+| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Manoscritto completo nelle fonti e letto per intero e controllato da un secondo lettore (Grave 1–12, Allegro 1–85); le altre edizioni sono ancora le bozze dalle parti d'arco | Terzo sguardo dove i due lettori non concordano; prova sullo strumento; poi sostituire le bozze con il testo del manoscritto e riportare le diteggiature; diteggiature del maestro M. Vercesi |
 | **Händel, Messiah n. 2, «Comfort ye»** (`messiah-comfort-ye`) | Battute 1–13 | Battute 14–37 |
 | **Mendelssohn, Elijah, Introduzione e Overture** (`mendelssohn-elijah`) | Recitativo completo; Overture intera, 77 battute; ritmi e altezze verificati; fine confrontata su due edizioni | Voci interne delle battute 39–56; secondo controllo delle 57–77; battuta 71 (sol o sol♯: le edizioni non coincidono); mai provata sullo strumento |
 | **Vivaldi, Concerto RV 93** (`vivaldi-rv93`) | Primo movimento (51 battute) riletto dall'autografo e controllato da un secondo lettore, tutte le voci su un rigo; la prima versione, da un arrangiamento moderno, è stata tolta | Renderlo chitarristico (tempo, note da sacrificare); Largo e terzo movimento |

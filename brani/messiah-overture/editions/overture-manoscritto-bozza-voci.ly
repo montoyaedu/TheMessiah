@@ -8,7 +8,7 @@ coloriVoci = ##t
 
 \header {
   title = "Messiah – Overture"
-  subtitle = "dal manoscritto di M. Vercesi (bozza: lettura da controllare)"
+  subtitle = "dal manoscritto di M. Vercesi (bozza: letta e controllata, non ancora suonata)"
   composer = "G. F. Händel"
   tagline = ""
 }

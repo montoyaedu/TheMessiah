@@ -7,14 +7,15 @@
 % Altezze SCRITTE, come nel manoscritto (notazione di chitarra): suonano
 % un'ottava sotto. Il layer layers/manoscritto.ly le porta ai suoni reali.
 %
-% STATO: pagine 1-2 (Grave, Allegro 1-39) LETTE e CONTROLLATE da un secondo lettore, correzioni segnate; pagine 3-4 (Allegro 40-85) lette da un solo lettore.
+% STATO: LETTO e CONTROLLATO da un secondo lettore per ogni pagina; le correzioni sono nei commenti, con il grado di sicurezza. Dove i due lettori non concordano serve un terzo sguardo (o il chitarrista).
 % Le letture grezze, con il grado di fiducia e le diteggiature lette, sono in
 % fonti/manoscritto/lettura-pagine-1-2.txt e lettura-pagine-3-4.txt.
 %
 % Da sapere:
 % - Grave: dopo la battuta 12 (prima volta) c'e' una doppia stanghetta; la
 %   seconda volta (battuta 13) nel manoscritto non c'e'.
-% - Allegro 74: nel manoscritto c'e' un solo accordo, poi il rigo e' vuoto.
+% - Allegro 74: nel manoscritto c'e' un solo accordo di un quarto, poi il rigo
+%   e' vuoto fino alla stanghetta (tre tempi non scritti).
 % - Allegro 61: e' divisa tra due righi; il ritmo della prima meta' e' incerto.
 % - Battute dubbie: Grave 5, 7, 8, 12; Allegro 11, 26, 30, 39, 45, 58, 60, 61,
 %   63, 64, 69, 71, 72, 73.
@@ -223,19 +224,19 @@ msAllegroAlto = {
     %56
     red''8 si'8 dod''8 red''8 mi''8 fad''8 sol''8 la''8 |
     %57
-    si'4 fad''4 red''4 dod''8 si'8 |
+    si''4 fad''4 red''4 dod''8 si'8 |   % 2o lettore (media sicurezza, serve un terzo sguardo): il primo tempo e' si'' acuto
     %58
     sol''8 si''8 sol''2 fad''8 mi''8 |
     %59
     <mi'' fad''>4 mi''4 red''4 dod''8 si'8 |
     %60
-    sol''4 si'4 sol'4 fad'8 mi'8 |
+    mi''8 sol''8 si'4 sol'4 fad'8 mi'8 |   % 2o lettore (media sicurezza, serve un terzo sguardo): primo tempo due ottavi, come alla 58
     %61
     fad'8 mi'8 red'4 si'4 la'8 sol'8 |
     %62
     s4 fad''4 red''4 dod''8 si'8 |
     %63
-    sol''4 sol'4 fad''2 |
+    sol''4 s4 fad''2 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): vedi il medio
     %64
     sol''4 fad''8 mi''8 la''2 |
     %65
@@ -243,11 +244,11 @@ msAllegroAlto = {
     %66
     s4 si''4 sol''4 fad''8 mi''8 |
     %67
-    mi''4 re''4 <mi'' la'' do'''>2 |
+    mi''4 do''4 <mi'' la'' do'''>2 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): secondo quarto do''
     %68
-    r4 si''2 la''4 |
+    do'''4 si''2 la''4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): sul primo tempo c'e' un do''', non una pausa
     %69
-    si''4 fad''4 sol''4 fad''4 |
+    si''4 fad''4 sol''4 mi''4 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): ultimo quarto mi'' piuttosto che fad''
     %70
     mi''2 red''2 |
     %71
@@ -366,7 +367,7 @@ msAllegroMedio = {
     %40
     <la' do''>4 <sol' si'>4 sol'8 la'8 si'8 do''8 |
     %41
-    <la' re''>4 <sol' re''>4 <la' re''>4 <la' re''>4 |
+    <la' re''>4 <sol' re''>4 <la' do''>4 <la' re''>4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): terzo accordo con do''
     %42
     r8 sol'8 la'8 si'8 <sol' do''>8 do''8 re''8 mi''8 |
     %43
@@ -398,23 +399,23 @@ msAllegroMedio = {
     %56
     fad'8 red'8 mi'8 fad'8 sol'8 la'8 si'8 do''8 |
     %57
-    s4 red''4 fad'4 red'4 |
+    si'4 red''4 fad'4 red'4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): il si' e' una nota interna
     %58
     <si' mi''>4 <si' mi''>2 s4 |
     %59
     si'2 fad'4 red'4 |
     %60
-    <mi' si' mi''>4 sol'4 mi'4 s4 |
+    <mi' si'>4 sol'4 mi'4 s4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): vedi l'alto
     %61
     s2 re'2 |
     %62
     la'2 la'2 |
     %63
-    <si' mi''>4 red'4 <mi' si'>4 la'8 sol'8 |
+    <si' mi''>4 <red' sol'>4 <mi' si'>4 la'8 sol'8 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): secondo tempo come alla 57
     %64
     do''4 sol'4 la'2 |
     %65
-    si'4 si'4 s2 |
+    la'4 la'4 s2 |   % 2o lettore (media sicurezza, serve un terzo sguardo): la' la', non si' si'
     %66
     <sol' si'>4 sol'4 si'2 |
     %67
@@ -422,9 +423,9 @@ msAllegroMedio = {
     %68
     fad''2 mi''2 |
     %69
-    red''2 si'8 sol'8 si'8 si'8 |
+    red''2 si'8 sol'8 la'8 si'8 |   % 2o lettore (media sicurezza, serve un terzo sguardo): settimo ottavo la'
     %70
-    si'4 <sol' si'>4 la'4 <mi' si'>4 |
+    do''4 <sol' si'>4 la'4 <mi' si'>4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): primo tempo do''
     %71
     si'8 sol'8 si'8 la'8 mi'8 la'8 sol'8 la'8 |
     %72
@@ -549,7 +550,7 @@ msAllegroBasso = {
     %44
     do'4 mi'4 <do' mi'>4 si8 la8 |
     %45
-    si4 mi4 s4 la4 |
+    si4 mi4 s4 mi4 |   % 2o lettore (sicuro): quarto tempo mi basso, non la
     %46
     r4 mi'4 do'4 si8 la8 |
     %47
@@ -559,7 +560,7 @@ msAllegroBasso = {
     %49
     fad4 fad4 r4 fad4 |
     %50
-    sol4 r4 sol4 sol4 |
+    sol4 r4 sol4 fad4 |   % 2o lettore (sicuro): terzo tempo sol, quarto fad
     %51
     mi2 s2 |
     %52
@@ -567,7 +568,7 @@ msAllegroBasso = {
     %53
     red'2 si2 |
     %54
-    sol4 fad4 sol4 sold4 |
+    mi4 fad4 sol4 sold4 |   % 2o lettore (sicuro): primo tempo mi: linea che sale
     %55
     la2 lad2 |
     %56
@@ -581,13 +582,13 @@ msAllegroBasso = {
     %60
     si4 si4 si4 si4 |
     %61
-    si2 sol4 fad8 mi8 |
+    si4 si4 sol4 fad8 mi8 |   % 2o lettore (sicuro): due si di un quarto, non una meta'
     %62
     fad4 si4 si2 |
     %63
-    si4 s4 sol4 fad8 mi8 |
+    si4 si4 sol4 fad8 mi8 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): il pedale di si continua
     %64
-    do'2 s4 si8 do'8 |
+    do'2 s4 si8 la8 |   % 2o lettore (sicuro): ultimi due ottavi si la, non si do'
     %65
     re'2. do'8 si8 |
     %66
