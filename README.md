@@ -42,15 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-29 · Messiah, Overture: ritrovato il manoscritto completo.** Nelle
+  fonti ci sono ora le quattro pagine del manoscritto del maestro M. Vercesi
+  (Grave; Allegro in tre pagine, fino all'accordo finale). **Niente è ancora
+  trascritto da queste pagine**: la lettura è in corso, due lettori separati,
+  poi servirà il controllo indipendente. Nella radice del repository sono
+  arrivati anche tre PDF della prima versione del 2023, non ancora sistemati.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Manoscritto, quattro pagine | [`brani/messiah-overture/fonti/manoscritto/`](brani/messiah-overture/fonti/manoscritto) |
+  | Che cosa c'è in ogni pagina | [`brani/messiah-overture/fonti/manoscritto/README.md`](brani/messiah-overture/fonti/manoscritto/README.md) |
 - **2026-11-27 · Licenze decise.** Riduzioni scritte qui e testi: **CC BY-SA
   4.0**; codice: MIT (com'era); fonti: pubblico dominio. La cartella
   dell'Overture del Messiah resta **a diritti riservati del maestro M.
   Vercesi** finché non decide lui. Chi contribuisce accetta la stessa licenza.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Prospetto delle licenze | [`LICENZE.md`](LICENZE.md) |
-  | Regola per chi contribuisce | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 - **2026-11-27 · Inglese, licenze, bozze dei post.** Aggiunti il README in
   inglese (tradotto dall'assistente, **non riletto da un madrelingua**; diario
   e tabella dei PDF restano solo in italiano), un prospetto delle licenze e due
@@ -87,10 +93,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   probabilmente è naturale. La versione per chitarra mette tutte le voci su un
   rigo (ottava sotto, basso compresso sopra il mi, ♩ = 76 scelto da noi) e
   **non è ancora chitarristica**; ogni voce è un layer che si può togliere.
-- **2026-11-27 · Avviso sullo stato.** In testa al README è ora scritto che le
-  trascrizioni create dall'AI non sono ancora state verificate e che il
-  manoscritto del maestro M. Vercesi è trascritto solo in parte. *Nessuna nota
-  è cambiata.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -312,7 +314,7 @@ esistenti e da far leggere all'assistente prima di ogni lavoro.
 
 | Brano | Stato | Da risolvere |
 |---|---|---|
-| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Grave in bozza; Allegro battute 1–38 e le ultime 11 dal manoscritto | Mancano le battute 39–74 dell'Allegro; confronto col manoscritto; diteggiature del maestro M. Vercesi |
+| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Grave in bozza; Allegro battute 1–38 e le ultime 11 dal manoscritto | Trascrivere dal manoscritto, ora completo nelle fonti (lettura in corso); mancano le battute 39–74 dell'Allegro; diteggiature del maestro M. Vercesi |
 | **Händel, Messiah n. 2, «Comfort ye»** (`messiah-comfort-ye`) | Battute 1–13 | Battute 14–37 |
 | **Mendelssohn, Elijah, Introduzione e Overture** (`mendelssohn-elijah`) | Recitativo completo; Overture intera, 77 battute; ritmi e altezze verificati; fine confrontata su due edizioni | Voci interne delle battute 39–56; secondo controllo delle 57–77; battuta 71 (sol o sol♯: le edizioni non coincidono); mai provata sullo strumento |
 | **Vivaldi, Concerto RV 93** (`vivaldi-rv93`) | Primo movimento (51 battute) riletto dall'autografo e controllato da un secondo lettore, tutte le voci su un rigo; la prima versione, da un arrangiamento moderno, è stata tolta | Renderlo chitarristico (tempo, note da sacrificare); Largo e terzo movimento |

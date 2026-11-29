@@ -3,6 +3,10 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · Avviso sullo stato.** In testa al README è ora scritto che le
+  trascrizioni create dall'AI non sono ancora state verificate e che il
+  manoscritto del maestro M. Vercesi è trascritto solo in parte. *Nessuna nota
+  è cambiata.*
 - **2026-11-27 · Ringraziamento.** Aggiunto in testa al README il
   ringraziamento al maestro M. Vercesi. *Nessuna nota è cambiata.*
 - **2026-11-27 · Elijah, finale: voci interne e accordi (battute 57–77).**
