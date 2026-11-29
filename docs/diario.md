@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · Vivaldi RV 93, primo movimento rifatto dall'autografo.**
+  51 battute, quattro parti (liuto, violino I e II, basso), **lette**
+  dall'autografo da un lettore che non ha visto altre edizioni. **Il controllo
+  di un secondo lettore è in corso: per ora niente è da dare per buono.**
+  Battute meno sicure: 35, 38, 46 (liuto), 42–43, 51 (basso), 26 (violino II);
+  nelle 8–9 e 45 un do senza alterazione è scritto alla lettera come do♯ ma
+  probabilmente è naturale. La versione per chitarra mette tutte le voci su un
+  rigo (ottava sotto, basso compresso sopra il mi, ♩ = 76 scelto da noi) e
+  **non è ancora chitarristica**; ogni voce è un layer che si può togliere.
 - **2026-11-27 · Avviso sullo stato.** In testa al README è ora scritto che le
   trascrizioni create dall'AI non sono ancora state verificate e che il
   manoscritto del maestro M. Vercesi è trascritto solo in parte. *Nessuna nota

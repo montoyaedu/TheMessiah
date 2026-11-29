@@ -12,6 +12,17 @@ maestro M. Vercesi** (vedi [LICENZE.md](../../../../LICENZE.md)).
 | `allegro-pagina-1.jpg` | foto precedente della prima pagina dell'Allegro (battute 1–38 circa) |
 | `allegro-finale.jpg`   | foto precedente dell'ultima pagina; ruotata di 90° |
 
-Il manoscritto è completo: quattro pagine. Quali battute stanno su quale rigo
-è ancora da stabilire (lettura in corso); finora nei sorgenti dal manoscritto
-vengono solo le ultime 11 battute, lette dalla foto.
+| `lettura-pagine-1-2.txt` | lettura grezza del Grave e della prima pagina dell'Allegro, battuta per battuta, con fiducia e diteggiature lette (in inglese) |
+| `lettura-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
+
+## Che cosa c'è su ogni pagina
+
+| Pagina | Battute |
+|---|---|
+| 1 | Grave 1–12: tre righi da quattro battute. Dopo la 12 una doppia stanghetta; la seconda volta (battuta 13) non è scritta |
+| 2 | Allegro 1–39, dodici righi (4, 3, 3, 3, 3, 3, 4, 3, 3, 3, 4, 3 battute) |
+| 3 | Allegro 40–74, undici righi; la 61 è divisa tra due righi; la 74 è un solo accordo, poi il rigo è vuoto |
+| 4 | Allegro 75–85: tre righi e l'accordo finale |
+
+La trascrizione è in `music/manoscritto.ly`. È **letta da un solo lettore per
+pagina**; il controllo indipendente è in corso.

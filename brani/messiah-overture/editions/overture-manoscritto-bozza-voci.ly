@@ -1,0 +1,16 @@
+\version "2.24.0"
+
+% Come overture-manoscritto-bozza, con le tre voci colorate (alto rosso, medio blu, basso verde).
+
+\include "../../../impaginazioni/classica.ly"
+coloriVoci = ##t
+\include "../brano.ly"
+
+\header {
+  title = "Messiah – Overture"
+  subtitle = "dal manoscritto di M. Vercesi (bozza: lettura da controllare)"
+  composer = "G. F. Händel"
+  tagline = ""
+}
+
+\manoscrittoScore

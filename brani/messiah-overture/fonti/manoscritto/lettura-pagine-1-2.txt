@@ -1,0 +1,413 @@
+MESSIAH OVERTURE, GUITAR MANUSCRIPT (pencil) - READING OF PAGES 1 (Grave) AND 2 (Allegro moderato, first page)
+================================================================================================
+Conventions
+- Pitches: LilyPond, Italian names, ABSOLUTE, at the WRITTEN pitch of the manuscript (treble staff, guitar notation).
+- music/grave.ly and music/allegro.ly are typed at SOUNDING pitch, so "same as the original" means
+  manuscript = file + one octave. "8va/8vb vs original" below is always meant AFTER that octave shift.
+- read = seen in the manuscript; deduced = filled in from grave.ly/allegro.ly; not verified = neither.
+- Every reading here is a single-reader reading: none has been checked by an independent reader.
+- Time signature: Grave "4/4" written as figures; Allegro "C". Both 4/4. Key signature one sharp on every system.
+- All alto/medio/basso lines below were checked by script (check.py): each sums to 4/4.
+- Noteheads in this hand are short slanted strokes; many bass notes are drawn as a cross "+" on a ledger line
+  (the horizontal stroke is the ledger). Stems are often detached from the heads. Circles round a note are
+  editorial marks of the writer (not harmonics, as far as I can tell).
+
+SYSTEM / BAR MAP
+----------------
+Page 1 (Grave) - 3 systems, 12 bars, bars NOT numbered in the manuscript
+  system 1: G1 G2 G3 G4      (typed caption box covers the top-left corner; G1 partly under it)
+  system 2: G5 G6 G7 G8      (G8 is crowded, with erasures, and runs into the right margin)
+  system 3: G9 G10 G11 G12   then a double barline (two thin strokes, no repeat dots seen) and a
+                             curl/arrow sign in the right margin. No bar 13 (second ending) on the page.
+  Barlines: all clear except the G8/G9 turn (G8 overflows the staff end).
+Page 2 (Allegro) - 12 systems, 39 bars. The writer numbers the first bar of systems 1-8 at the left:
+  1, 5, 8, 11, 14, 17, 20, 24 (these agree with my count).
+  system 1 : A1 A2 A3 A4
+  system 2 : A5 A6 A7          (right ~45% of the staff left blank)
+  system 3 : A8 A9 A10
+  system 4 : A11 A12 A13
+  system 5 : A14 A15 A16
+  system 6 : A17 A18 A19       (right ~35% blank; an asterisk * under the end of A19)
+  system 7 : A20 A21 A22 A23
+  system 8 : A24 A25 A26
+  system 9 : A27 A28 A29
+  system 10: A30 A31 A32
+  system 11: A33 A34 A35 A36
+  system 12: A37 A38 A39       then a barline and ~20% blank staff: the page stops after A39.
+  Barlines: clear everywhere. Only doubt: inside A39 a long slanted stroke after beat 3 could be taken
+  for a barline; I read it as a stem (it starts above the staff and stops mid-staff), which gives one
+  4/4 bar. A39 is NOT in allegro.ly (which stops at 38), so it could not be cross-checked.
+
+================================================================================================
+GRAVE
+================================================================================================
+%G1
+alto: <sol' mi''>4. <mi' do''>8 <sol' si'>4. <fad' la'>8
+medio: si4. la8 si4. si8
+basso: mi2 s2
+dita: 1 near the bass (read); 2,3 under the 2nd chord (read); 1 under beat 3 (read)
+note: alto medium-high, medio medium, basso medium. All read; the start of the bar is close to the caption box. Same as original.
+
+%G2
+alto: <fad' red''>4. dod''16 si'16 <si' sol''>4. <si' sol''>8
+medio: s1
+basso: si4. <sol mi'>8 fad4. mi8
+dita: 2 above dod'' (read); 1 and 3 at <sol mi'> (read); "o" (open) before the beat-3 chord (read); 4 above sol'' (read); 2 at bass fad (read)
+note: alto high, basso high. All read. Sharp before re'' read. Same as original.
+
+%G3
+alto: <mi' dod'' sol''>4. <dod'' fad''>8 <dod'' fad''>4. <lad' dod'' mi''>8
+medio: s1
+basso: lad4. lad8 lad4. fad8
+dita: 3,4 at the last chord (read); 1 at bass fad (read)
+note: alto medium-high, basso high. All read. A possible extra tick at mi' under the 2nd chord (uncertain, not transcribed). Same as original.
+
+%G4
+alto: <fad' si' red''>4. <si' red'' fad''>8 <sol' re'' sol''>4. <re' sol' si''>8
+medio: s1
+basso: si4. si8 si4. sol8
+dita: 3,2 at the 2nd chord (read); 3 at the beat-3 chord (read); 1 at bass si beat 3 (read); 4 at si'' (read)
+note: alto medium, basso high. Read: chord 1; chord 2 has a middle head on the re'' line with no accidental (= red'' by the bar rule; original has only si+fad); chord 3 read as sol' re'' sol'' (sol'' is a tiny dot above the top line: medium; no natural seen before re'': the natural is DEDUCED; original voicing is re'-si'-sol''); chord 4 re' sol' si'' (si'' above one ledger, read; a possible si' tick, uncertain). DIFFERS from original in the voicing of beats 2 and 3.
+
+%G5
+alto: <sol' do'' mi''>4. la''8 sol''4. fad''8
+medio: s2 la'4 dod''4
+basso: do'2 <dod' mi'>4 <la mi'>4
+dita: 4 under la'' (read); 3 near the bass of beat 3 (read). Words: "BARRE' A CERNIERA" with an arrow, written between systems 2 and 3 and joined by a line to the bass do' of this bar (read)
+note: alto high, medio low, basso medium. Read. The melody la''-sol''-fad'' is a real octave ABOVE the grave.ly draft (which has la8 sol4. fad8 sounding), i.e. the manuscript keeps violin I at pitch. The accidental before the beat-3 bass do' looks more like a natural than a sharp: dod' is DEDUCED from the original. Medio la'/dod'' are small heads between the voices, placement uncertain.
+
+%G6
+alto: <la' re'' fad''>4. <fad' la''>8 <fad' si' re''>4. <fad' si' re''>8
+medio: s1
+basso: re'2 si4. si8
+dita: bracket with 1,2,1 at the first chord (= small barre', read); a zigzag after the la'' (finger 3 or a rest: uncertain); letter "a"(?) under the bass re' (uncertain)
+note: alto medium, basso high. Read. First chord la'-re''-fad'' is fuller than the draft (fad4. alone); la''8 is a cross on a ledger line, an octave above the draft (as in G5); the fad' under it is medium.
+
+%G7
+alto: <si' re''>4. mi''8 <la' do''>4. si'8
+medio: mi'4. s8 mi'4 <fad' la'>4
+basso: sold2 la4 fad4
+dita: square "0"/open sign above mi''8 (read); "o" at the last si' (read); 4,2 at <fad' la'> (read); 1 at bass fad (read)
+note: alto high, basso high, medio low. Read. The beat-4 pair fad'-la' under the held chord is what I see but I do not understand it rhythmically (not in the original); mi' on beat 3 is medium.
+
+%G8
+alto: si'2~ si'8. si'16 si'8. si'16
+medio: la'8. la'16 sol'8. fad'16 sol'4 s4
+basso: red'4. si8 mi'4 re'4
+dita: 1 before and 4 below the si'2 (read); in the right margin a small note about mi'/fa' with 2,3 (not understood)
+note: alto medium, medio medium (last sol' faint), basso medium (si8 is a cross; re' has a "6"-shaped open head). Read, and it agrees with the original. NOT UNDERSTOOD and not transcribed: at beat 4 a stack of three short ledger lines with a blob below (a low mi/fa?) with finger 1 and a down stem - possibly a low bass note added at the end of the bar.
+
+%G9
+alto: <sol' do'' mi''>4. fad''8 <la' do'' fad''>4. <si' mi''>16 <la' fad''>16
+medio: s4 <la' do''>4 s2
+basso: do'4 la4 la4. sol16 fad16
+dita: 3 at the eighth of beat 2 (read); 2 at bass sol (read); "p" under the bass sixteenths (read)
+note: alto medium, medio medium, basso high. Read. The eighth at the end of beat 2 sits ON the top line = fad'' as drawn; the original has mi'' there (alternative reading mi''). The lower notes of the two final sixteenth dyads (si', la') are medium/uncertain.
+
+%G10
+alto: <sol' si' sol''>4. <sol' si' sol''>8 <si' re''>4. <fad' si'>8
+medio: s1
+basso: mi4. mi8 re'4. re'8
+dita: 2 at sol'' (read); 1 at <si' re''> (read); 2,3 at <fad' si'> (read); "p" under the first mi (read). Words under the bar: "STOP AL POLLICE" with an arrow to the second bass mi (read)
+note: alto medium, basso high. Read. DIFFERS from the draft in the second half: manuscript <si' re''>4. <fad' si'>8, draft fad4 si4 (sounding). Second chord: top head hook-shaped, sol' medium.
+
+%G11
+alto: <sol' si' mi''>4. <sol' si'>8 <mi' la'>4. <red' fad' si'>8
+medio: s4 la'4 s2
+basso: do'4. do'8 do'4. si8
+dita: 3 at both bass do' (read); bracket with "2" before the beat-3 chord (barre' II? uncertain); "o" (open si') and 3,4 at the last chord (read). An asterisk (*) with a horizontal line under the bar (read)
+note: alto medium-high, basso high, medio low. Read. Sharp before re' read. Medio la' is an extra stem-down head near beat 2 joined by an L-shaped line to the next eighth: position and length uncertain.
+
+%G12
+alto: <red' fad' si'>2 r8. si'16 dod''8. red''16
+medio: s1
+basso: si4. la8 sol4 fad4
+dita: "o" at bass sol (read); 1 at the last bass note (read); a "p" with a long stroke under each bass note (read); letter "a" (read)
+note: alto low-medium, basso medium. Read: open-headed chord (si' clear, sharp + open re', small open head about fa'), dotted-eighth REST, then si'16 dod''8. red''16 (heads smudged). This lead-in is a real octave ABOVE the original (bass si8. si,16 dod8. red16 sounding) and si'8. is replaced by a rest. Last bass note: I see a head under ledger lines between la and sol; fad is DEDUCED. After the bar: double barline without visible dots and a curl-with-arrow sign in the margin (segno-like). First ending only; the second ending (bar 13) is not on this page.
+
+================================================================================================
+ALLEGRO MODERATO (first page)
+================================================================================================
+%A1
+alto: r4 si''4 sol''4 fad''8 mi''8
+medio: s1
+basso: s1
+dita: none
+note: alto high. Read. Quarter rest drawn. Same as original.
+
+%A2
+alto: fad''4 si'4 fad''4 sold''4
+medio: s1
+basso: s1
+dita: "TR" above the sold'' (read)
+note: alto high. Read; sharp read. The grace notes of the typed version are not written, only "TR".
+
+%A3
+alto: la''4 mi''4 la''2~
+medio: s1
+basso: s1
+dita: none
+note: alto high. Read (open head on the ledger, tie).
+
+%A4
+alto: la''8 si''8 sol''8 la''8 fad''8 si''8 la''8 si''8
+medio: s1
+basso: s1
+dita: 3 at fad''; 4 and 1 inside the staff under si''-la''; 3 at the end of the bar (all read); slur marks above
+note: alto high. Read.
+
+%A5
+alto: sol''4 mi''4 si''2~
+medio: r4 mi''4 re''4 dod''8 si'8
+basso: s1
+dita: none
+note: alto high, medio high. Read. One mi'' head serves both voices on beat 2.
+
+%A6
+alto: si''4 la''8 sol''8 la''4 sol''8 fad''8
+medio: dod''4 fad'4 dod''4 red''4
+basso: s1
+dita: none
+note: alto high, medio medium-high. Read. Sharps read before the first dod'' and before red''. The third quarter is a head in the do'' space with no new accidental = dod'' by the bar rule. allegro.ly has "do'" (natural) there: the manuscript does NOT support a natural. Alternative reading si' not fully excluded.
+
+%A7
+alto: sol''2~ sol''8 fad''8 sol''8 mi''8
+medio: mi''4 si'4 mi''2~
+basso: s1
+dita: none
+note: alto high, medio high. Read.
+
+%A8
+alto: s4 si''4~ si''4 lad''4
+medio: fad''8 fad''8 re''8 mi''8 dod''8 fad''8 mi''8 fad''8
+basso: s1
+dita: 2 above lad'' (read); 2 at dod'' (read); 1 at the following mi'' (read); 3 at the end of the bar (read)
+note: alto high, medio medium-high. Read. The first eighth is drawn on the top line like the second (fad''); the original has mi''-fad'' (alternative reading mi''). No separate quarter fad'' for the upper voice on beat 1: it coincides with the first eighth. Sharps before lad'' and dod'' read.
+
+%A9
+alto: si''8 si'8 dod''8 red''8 mi''2~
+medio: red''4 fad'4 si'4 la'8 sol'8
+basso: s4 si4 sol4 fad8 mi8
+dita: "o" beside si' (read); 2 at bass sol and 2 at bass fad (read)
+note: alto medium-high, medio high, basso high. Read. The mi'' half note has an odd open shape. Same as original (third entry in the bass).
+
+%A10
+alto: mi''4 re''8 dod''8 re''4 dod''8 si'8
+medio: la'4 fad'4~ fad'4 mi'4
+basso: fad4 si4 fad4 sold4
+dita: the last mi' is circled, followed by a 2 and a dash (read)
+note: alto medium (the last two eighths are an open/triangular head with a dot and a head under a beam: read as dod''8 si'8, could be a dotted figure), medio high, basso high. Read. Sharp before sold read.
+
+%A11
+alto: do''4. si'8 la'8 sol'8 fad'8 mi'8
+medio: mi'4 <mi' sold'>8 <re' sold'>8 <do' la'>8 si'8 <la' do''>4
+basso: la4 mi4 la2~
+dita: "-2" before the bar and 1 at bass la (read); mi' circled twice (beat 1, light; beat 2, heavy) (read); bold 1 on the do' ledger, 4 with a down-arrow above beat 3, large 3 at the left of beat 3 (read). Words "IV POS" under beat 2 (read)
+note: alto medium, medio low-medium, basso medium. First half read with good confidence. Second half is a dense cluster: I read la'/do'/la on beat 3, si' over sol', then a small do'', a cross at la', fad', mi'; the assignment to voices follows the original (DEDUCED distribution, read pitches). A cross between si and la under beat 4 (bass restruck, or the viola's si) is not transcribed. Thick tie from the bass la into A12.
+
+%A12
+alto: red''4 mi''4~ mi''4 red''4
+medio: <fad' si'>4 mi'8 do''8 la'4 <fad' si'>4
+basso: la8 si8 sol8 la8 fad8 si8 la8 si8
+dita: dashed circle round the beat-1 chord; mi' circled together with a "2" (read); 3 at la' and at bass sol, 2 at bass fad, 1 at bass si (read)
+note: alto high, medio medium, basso medium-high. Read. First bass la is tied from A11.
+
+%A13
+alto: mi''4 si'4 s2
+medio: <mi' si'>4 sol'4~ sol'8 mi'8 fad'8 sol'8
+basso: sol4 mi'4 mi2~
+dita: 1 at mi' (read); 2 at bass sol (read); "p" at bass mi' (read); 3 at fad' (read); "o" at the last sol' (read)
+note: alto high, medio medium-high, basso medium. Read. Bass octaves as written: sol low, mi' in the staff, then the open-headed mi under three ledger lines tied into A14 (original after the octave shift: sol mi mi').
+
+%A14
+alto: la'8 si'8 sol'8 la'8 fad'8 si'8 la'8 si'8
+medio: s1
+basso: mi2 red'2
+dita: 1 at the first la'; 4 and "0" under beat 2; 4, 1, 4 further on (read). "IV POS" stands above beat 2 between systems 4 and 5 (it is the same remark recorded at A11; which bar it belongs to is uncertain)
+note: alto high, basso medium-high. Read. Bass: low open-headed mi (tied from A13), then red' just below the staff (sharp read) - a seventh up instead of the original step down.
+
+%A15
+alto: sol'4 mi'8 fad'8 sol'2~
+medio: r2 r8 sol'8 la'8 si'8
+basso: mi4 s2.
+dita: "o" beside the first sol' (read); 1 at mi', 3 at fad', 3 at the half note sol' (read); "o" and a 4-like sign under the three entering eighths (uncertain)
+note: alto high, medio high, basso medium. Read. The entry sol'-la'-si' starts on the same sol' that the other voice holds (as in the original).
+
+%A16
+alto: do''8 re''8 si'8 do''8 la'8 re''8 do''8 re''8
+medio: sol'2 fad'2
+basso: s1
+dita: 4 at si'; 3/1, 2, 4 further on (read, positions approximate)
+note: alto high, medio medium-high. Read. A small open head with a slur near fa' under beat 2 is unclear (tie mark or "o").
+
+%A17
+alto: s4 re''4 sol''2~
+medio: <sol' si'>4 si'8 la'8 si'8 si'8 do''8 re''8
+basso: s2 r8 sol8 la8 si8
+dita: 2 above re'' (read); 3,1 at si'-la' (read); the sol'' is a cross inside a circle (read)
+note: alto medium-high, medio medium, basso medium. Read. Also an open half-note sol' under beat 3 (not in the lines above). The last three eighths share one beam with the bass: si'-do''-re'' over sol-la-si in parallel tenths, i.e. the viola line is an octave ABOVE the original.
+
+%A18
+alto: sol''2 fad''2
+medio: mi''8 fad''8 re''8 mi''8 do''4 la'4
+basso: do'8 re'8 si8 do'8 la8 re'8 do'8 re'8
+dita: 2 at fad'' (read); 3 at la' (read); 1 at bass si, 3 and 4 at the bass do' (read)
+note: alto medium (the tied sol''2 is NOT rewritten - only a hook that may be a tie: DEDUCED; fad''2 is a D-shaped open head on the top line: read), medio medium-high, basso medium-high. The inner line mi''-fad''-re''-mi''-do'' is an octave ABOVE the original viola (tenths with the bass continue).
+
+%A19
+alto: <re'' sol''>4 re''4 si''4 la''8 sol''8
+medio: s4 si'4 <sol' re''>2
+basso: si4 sol4 s2
+dita: 4,3 at the first chord; re'' circled on beats 1 and 2 (read); 1 at both bass notes (read); 4 at si'' and 1 at sol'' (read). Asterisk (*) under the end of the bar (read)
+note: alto medium, medio medium, basso medium-high. Read. Beat 2: the original violin I re''' is NOT written; the manuscript has re'' (circled). Beat 3: a head above one ledger line, drawn rather high (si''; do''' not excluded).
+
+%A20
+alto: la''4 re''4 re''4 re''4
+medio: <fad' re''>4 si'4 la'4 sol'8 fad'8
+basso: s4 sol'4 fad'4 mi'8 re'8
+dita: 2 at the first circled re''; re'' circled on beats 2, 3, 4 (read); 3,4 at the last eighths (read)
+note: alto medium-high, medio medium, basso medium. Read. The re'' is RESTRUCK on every beat (original: tied). The lowest head of beat 1 lies between fa' and sol' (fad' expected). Bass answer at the same octave as the original.
+
+%A21
+alto: re''4 mi''4 do''4 si'8 la'8
+medio: <mi' sol'>4 <la' do''>4 s2
+basso: s4 la2 s4
+dita: 1 at mi', "o" beside sol' (read); 1,3 and "p" at the beat-2 chord (read); "0" at the bass la (read); 2 at do'' (read); 4 at si' (read)
+note: alto medium-high, medio medium, basso medium. Read. Bass la is an open head (half note) on the second ledger line, an octave below the original.
+
+%A22
+alto: si'4 mi'4 <si' mi''>2
+medio: s1
+basso: s4 la4 sol4 fad8 mi8
+dita: 4 and 3 near the first si' (read); 3 at bass sol (read)
+note: alto medium-high, basso medium. Read. The bass subject la-sol-fad-mi is written with ledger lines, a real octave BELOW the original (which has it at la' sol' fad' mi' in written pitch).
+
+%A23
+alto: <lad' dod''>4 <si' re'' fad''>4 re''4 dod''8 si'8
+medio: s1
+basso: fad4 si4 s2
+dita: large "II" above beat 1 (barre' II, read); 2 at bass fad (read); 3 at the beat-2 chord (read); 2 at re'' (read); 1 at dod'', 3 at si' (read)
+note: alto medium, basso medium. Read: heads in the la' and do'' spaces on beat 1 with NO accidentals visible - both sharps are DEDUCED from the original (the dod of beat 4 likewise). The barline before the bar looks double with a b-like sign after it (not understood). A blob on the do' ledger at beat 3 (half rest or open head) is not transcribed. Bass fad under three ledger lines (low).
+
+%A24
+alto: dod''4 fad'4 dod''4 red''4
+medio: s4 re'4 fad'4 si'8 lad'8
+basso: s4 si4 la4 sol8 fad8
+dita: 3 at the first dod'' (read); 2 at beat 2 (read); 3 and 1 at beat 3 (read); "o" at bass la (read); 4 at the upper right (read). Bar number "24" written by the copyist at the left
+note: alto high, medio low-medium, basso medium. Read. Sharps read before dod'', red'' and lad'. Medio re' on beat 2 is doubtful (original mi'); a triangle/4-like sign under it is not understood. Bass si-la-sol-fad a real octave BELOW the original.
+
+%A25
+alto: mi''4 si'4 mi''2~
+medio: si'4. la'8 s2
+basso: sol4. fad'8 mi'8 re'8 dod'8 si8
+dita: 3 at bass sol (read); 1 at mi''2 (read); 4,2,3 under the bass eighths (read)
+note: alto high, medio medium, basso medium. Read. Bass starts on the LOW sol (dotted), then jumps up to fad' and continues at the original octave. The second-violin eighths of the second half (sol' fad' mi' re') are NOT written; a small open circle at sol' above the bass mi' is either that sol' or an open-string sign. Sharp before dod' read.
+
+%A26
+alto: mi''8 fad''8 re''8 mi''8 dod''8 fad''8 mi''8 fad''8
+medio: <fad' dod''>4 <fad' si'>4 <fad' si'>4 lad'4
+basso: lad4 si4 s4 fad4
+dita: 1 above the first fad'' (read); "o" above beat 3 (read); 4 at lad' (read); slur arc above
+note: alto high, medio medium, basso low-medium. Read. Sharps read at dod'', lad (bass) and lad'. Beat 3 of the bass: an open rho-shaped head just below the staff that I cannot place (original fad'): left as a spacer = ILLEGIBLE. Last bass fad is low, under ledger lines.
+
+%A27
+alto: red''8 sol''8 fad''8 sol''8 red''8 sol''8 fad''8 sol''8
+medio: si'4 <si' red''>4 <si' red''>4 <si' red''>4
+basso: si4 si2 si4
+dita: "p" beside the half-note bass si, which is lightly circled (read)
+note: alto high, medio medium, basso medium-high. Read. Sharp before the first red'' read. The original has rests on beat 3 in the inner parts; the manuscript writes the dyad on every beat with a tie arc from beat 2 to 3. An eighth-rest-like sign above the last sol'' (not understood).
+
+%A28
+alto: mi''8 la''8 sol''8 la''8 mi''8 la''8 sol''8 la''8
+medio: <mi' la'>2 <mi' la'>2
+basso: do'2 dod'2
+dita: "[" bracket and 2 at the first chord (read); 3 at the second chord (read); 3 and 2 in the staff under the eighths (read)
+note: alto high, medio high, basso high. Read. Two open-headed three-note chords (la' mi' do' and la' mi' dod', sharp clear): the inner movement of the original (eighths dod'-si-dod') is NOT written.
+
+%A29
+alto: fad''8 si''8 la''8 si''8 fad''8 si''8 la''8 si''8
+medio: la'4 si'4 la'2
+basso: re'2 red'2
+dita: 1,4 then 3,4,1 at the eighths (read); "o" beside the bass re' (open 4th string, read); "o" and "p" at si' (read); 2 at la'2, 1 at red' (read)
+note: alto high, medio medium, basso medium-high. Read. Sharp before red' read. Under the bass re' there is a heavy cross on a double ledger about la (cancelled note or a low la: not understood, not transcribed).
+
+%A30
+alto: sol''8 do'''8 si''8 do'''8 sol''8 do'''8 si''8 do'''8
+medio: si'4 do''4 s8 mi''8 re''8 mi''8
+basso: mi2 s4 mi'4
+dita: 1 at beat 2 (read); "p" and a bracket before the inner eighths; finger pairs 3/1, 4/3, 4/1 over them (read); 2 at bass mi' (read)
+note: alto high, medio low-medium, basso medium. Read. Beside the si' of beat 1 a round head is scribbled out. The beat-2 head lies between do'' and re'' (original mi''). Bass mi is an open head under three ledger lines; the mi' is placed under beats 3-4 (exact beat uncertain).
+
+%A31
+alto: la''8 re'''8 do'''8 re'''8 la''8 re'''8 do'''8 re'''8
+medio: re''2 re''4 s4
+basso: fad'2 s4 fad'4
+dita: 3,4,1 at the eighths (read); 1,2 at the open-headed dyad (read); "p" and 1 at the beat-3 re'' (read)
+note: alto high, medio medium, basso medium. Read. The inner eighths of the original (fad'' mi'' fad'') are NOT written. Beat-3 re'' has a scribbled/filled head.
+
+%A32
+alto: si''4 do'''8 si''8 la''8 sol''8 fad''8 mi''8
+medio: re''4 mi''8 re''8 do''8 si'8 la'8 do''8
+basso: sol'2 la2
+dita: bracket with 4/3 at beat 1; 1 at sol'; 4,1,4,3,2,1,3,2 along the thirds; "o" at the last mi'' (all read, order approximate)
+note: alto high, medio medium-high, basso medium. Read. Parallel thirds as in the original. Bass la is an open head under ledger lines, an octave below the original.
+
+%A33
+alto: re''4 mi''8 re''8 do''8 si'8 la'8 sol'8
+medio: sol'2 s2
+basso: si4 do'8 si8 la8 sol8 fad8 mi8
+dita: 2 at bass si (read); 1 near the end of the bass run (read)
+note: alto high, medio medium, basso medium (faint, on ledger lines). Read. The bass run is a real octave BELOW the original.
+
+%A34
+alto: fad'4 la'4 fad'4 mi'8 re'8
+medio: s1
+basso: re'1
+dita: 3 at fad' (read); "o" and 4 at the bass re' (open 4th string, read)
+note: alto medium (the beat-2 la' is rubbed/smudged), basso medium-high (open head; length DEDUCED as a whole note). Read.
+
+%A35
+alto: si'4 re''4 si'4 la'8 sol'8
+medio: sol'2 s2
+basso: re'2 re'2
+dita: 2 at re'' (read); 1 at the last eighths (read)
+note: alto high, medio medium, basso medium-high. Read. The bass re' is written again at beat 3 (open head, stem down).
+
+%A36
+alto: la'4 la''4 fad''4 mi''8 re''8
+medio: fad'2 la'4 sol'8 fad'8
+basso: re'2 s2
+dita: 2 and 3 at the beat-1 chord (read)
+note: alto high, medio medium-high, basso medium. Read. Beat 1: la' over two open heads fad' and re'. Last beats in parallel sixths (as in the original).
+
+%A37
+alto: si''4 re'''4 si''4 la''8 sol''8
+medio: <sol' si'>2 s2
+basso: re'2 re'2
+dita: 4 at si'' and 4 at re''' (read); bracket and 1 at the last eighths (read)
+note: alto high, medio medium-high, basso medium-high. Read. Three open heads (si' sol' re') under beat 1; open re' again at beat 3.
+
+%A38
+alto: la''4 re''4 sol''2~
+medio: <fad' re''>4 fad'4 <sol' re''>4 do''8 si'8
+basso: s4 re'4 si4 la8 sol8
+dita: 4 at la'', 1 at re'' (read); 2 and 3 at beat 2 (read)
+note: alto high, medio medium-high, basso medium. Read. Bass si-la-sol under ledger lines, a real octave BELOW the original; the last sol is drawn rather high (medium). The tie of sol'' into A39 is DEDUCED from A39 (no clear arc).
+
+%A39
+alto: sol''4 fad''8 mi''8 fad''4 mi''8 re''8
+medio: do''4 <la' re''>4 <la' do''>4 sol'4
+basso: la4 re'8 do'8 la4 si4
+dita: none read
+note: alto medium, medio low-medium, basso low-medium. Read only - this bar is NOT in allegro.ly, nothing could be deduced or cross-checked. Between beats 1 and 2 there is an extra sign (an open head on the top line with a flagged stem and a hook) that I left out; if it is a note the bar has five beats. A small dot follows the first sol''. Rhythm chosen by analogy with A6. After the bar: barline, blank staff, end of page.
+
+================================================================================================
+REMARKS, SIGNS AND WORDS (all read)
+================================================================================================
+Grave: "BARRE' A CERNIERA" + arrow (to G5 bass); "STOP AL POLLICE" + arrow (G10, second bass mi); "p" (thumb)
+  under most bass notes of G9-G12; asterisk under G11; double barline and curl/arrow sign after G12; typed
+  caption box at the top left.
+Allegro: pencil names above system 1 (I read "...MANN  KLOPSTOCK, DAVID..." - uncertain, not musical);
+  "TR" (A2); "IV POS" (A11/A14); "II" (A23); asterisk under A19; bar numbers 1, 5, 8, 11, 14, 17, 20, 24.
+No harmonics signs and no circled string numbers were identified with confidence: the circles I saw enclose
+noteheads (A10-A12, A17, A19-A20), not figures.

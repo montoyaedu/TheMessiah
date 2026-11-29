@@ -9,6 +9,7 @@
 \include "music/grave.ly"
 \include "music/allegro.ly"
 \include "music/allegro-finale.ly"
+\include "music/manoscritto.ly"
 \include "armonia/accordi.ly"
 \include "armonia/grave.ly"
 \include "armonia/allegro.ly"
@@ -16,6 +17,7 @@
 \include "layers/grave-voci.ly"
 \include "layers/allegro-voci.ly"
 \include "layers/allegro-finale-voci.ly"
+\include "layers/manoscritto.ly"
 \include "partiture.ly"
 
 % La tonalita' viene ripetuta all'inizio di ogni sezione nei file di

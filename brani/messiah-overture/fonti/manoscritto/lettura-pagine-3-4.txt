@@ -1,0 +1,424 @@
+READING OF THE PENCIL MANUSCRIPT - Messiah Overture for guitar, Allegro, pages 3 and 4
+(sources: "Messiah Overture for guitar-3.pdf", "-4.pdf"; embedded photos 3024x4032 extracted with pdfimages)
+All pitches are WRITTEN pitch (guitar notation, treble staff; sounding pitch is an octave lower), absolute octaves, do' = middle C.
+Bar numbers %A<n> = bars of the Allegro (A75..A85 = Overture 88..98).
+Every voice line was checked by script (check.py) to total exactly 4/4: 46 bars x 3 voices, all OK.
+
+STATUS OF THIS READING
+- "read" = seen in the photo; "deduced" = filled in from Handel's text where the pencil is unclear. Every bar says which.
+- Single reader, no independent check yet: by the project's own rule these readings are NOT to be taken as good
+  until a second reader has checked them.
+- The string parts in music/allegro.ly stop at bar 38, so for A40-A74 there was NO typed original to compare with.
+  Where I say "as Handel" for those bars I mean only the fugue subject (bars 1-4 of allegro.ly) transposed, not a
+  bar-by-bar comparison. For A75-A85 the only comparison text is allegro-finale.ly (itself a reading of this manuscript).
+- Low notes: the ledger lines under the staff are drawn as short, crowded strokes; a measured position is off by up
+  to a step. I named low notes by COUNTING strokes (on 1st = do', hanging under 1st = si, on 2nd = la, hanging
+  under 2nd = sol, on 3rd = fad, hanging under 3rd = mi). Bass notes marked MEDIUM/LOW may be a step off.
+- Open note-heads inside eighth-note groups are used by the writer for "eighth that is also held"; I give them in
+  the eighth-note line and say so.
+
+=====================================================================
+1. MAP OF SYSTEMS AND BARS
+=====================================================================
+PAGE 3 ("...guitar-3.pdf"): 12 staves; 11 carry music, the 12th is blank. 35 bars = A40-A74.
+(x = pixel column of barlines in the 3024-px-wide photo)
+  system  1: A40 A41 A42          barlines x~1150, 1880; ends 2670
+  system  2: A43 A44 A45          barlines x~1265, 2075; ends 2680 (a faint streak at 1735 is NOT a barline)
+  system  3: A46 A47 A48          barlines x~1177, 1982; ends 2690
+  system  4: A49 A50 A51          barlines x~1218, 1960; ends 2715
+  system  5: A52 A53 A54          barlines x~1235, 1990; ends 2695 (faint double strokes at 1190-1215: not a barline)
+  system  6: A55 A56 A57          barlines x~1260, 2075; ends 2700
+  system  7: A58 A59 A60 + first half of A61    barlines x~1130, 1800, 2400; NO barline at the end of the system
+  system  8: second half of A61, A62 A63 A64    barlines x~960, 1580, 2235; ends 2745 with barline
+  system  9: A65 A66 A67 A68      barlines x~1070, 1615, 2205; ends 2695
+  system 10: A69 A70 A71          barlines x~1165, 2085; ends 2690
+  system 11: A72 A73 A74          barlines x~1175, 1930; A74 is ONE chord, then the staff is blank (no closing barline)
+  system 12: blank staff
+PAGE 4 ("...guitar-4.pdf"): 3 systems + final chord. 11 bars = A75-A85.
+  system  1: A75 A76 A77          barlines x~1215, 1925; ends 2740
+  system  2: A78 A79 A80          barlines x~1235, 1855; ends 2590
+  system  3: A81 A82 A83 A84      barlines x~1160, 1710, 2285; ends 2850
+  system  4: A85 (two whole notes + double barline), rest of the staff blank; staves below unused
+
+Uncertain barlines / bar division:
+  - A61 is split between systems 7 and 8 (two beats each). The first half is squeezed into ~280 px at the end of
+    system 7; its rhythm is my reading (see the bar). If that fragment were a full bar the page would hold 36 bars.
+  - A74 is not a complete bar in the manuscript (one chord, three beats unwritten).
+  - Everything else: barlines clear.
+
+How the numbering was anchored:
+  - START: the last system of the previous page ("-2.pdf") has 3 bars; allegro.ly bar 38 has the head of the subject
+    in the bass (re4 re' si la8 sol). Page 3 opens with the bass do'4 sol4 do'2~ (3rd bar of that subject entry) and the
+    next bar has the bass eighths do' re' si do' la re' do' re' (its 4th bar, the "tail"), while the top has
+    fad'' sol''~sol'' fad'' (the same countersubject as bar 12). So page 3, bar 1 = A40, bar 2 = A41.
+    This rests on the subject's shape, not on a typed original for bars 39-41: MEDIUM-HIGH confidence, and it assumes
+    page 2 really ends with A39 (I only looked at its last system for continuity, I did not count that page).
+  - END: page 4 matches allegro-finale.ly bar for bar (Overture 88-98) and ends on the final chord, so page 4 = A75-A85.
+  - CHECK: page 3 has 35 bars between the two anchors, exactly A40..A74. The two anchors agree, so no bar of
+    Handel's 85 seems to be cut or added on these pages (given the split A61 and the stub A74 counted as bars).
+
+=====================================================================
+2. BARS
+=====================================================================
+
+%A40   (page 3; Overture bar 53)
+alto: mi''4. re''8 mi''8 fad''8 sol''8 la''8
+medio: <la' do''>4 <sol' si'>4 sol'8 la'8 si'8 do''8
+basso: do'4 sol4 do'2~
+dita: read: 3 on re''(8th), 3 on sol'', 4 on la'', 0 (open) by si', 1 on do''(inner), 2 on bass do'2, 2 by bass sol; square bracket before fad'' (barre' sign, no numeral legible). uncertain: none
+note: alto HIGH (read). medio MEDIUM (read; the three inner notes under fad''-sol''-la'' are la' si' do'' in parallel sixths). basso MEDIUM: do' and do'2 read, 2nd note cramped on sloppy ledger strokes: sol (alt. la); sol is also what Handel's subject gives (answer in the bass, bar 3 of the subject: do sol do~) = deduced support. Tie to A41 read.
+
+%A41   (page 3; Overture bar 54)
+alto: fad''4 sol''4~ sol''4 fad''4
+medio: <la' re''>4 <sol' re''>4 <la' re''>4 <la' re''>4
+basso: do'8 re'8 si8 do'8 la8 re'8 do'8 re'8
+dita: read: chord1 la'=1 re''=3 fad''=2; sol''=4; chord3 la'=2, (1?) on middle note; chord4 re''=3; bass si=1, do'=2, la=0 (open), do'=2, last re'=0 (open); square bracket before 4th chord. uncertain: the '1' in chord 3
+note: alto HIGH (read; 4-3 suspension sol''~sol'' fad''). medio MEDIUM: middle note of 3rd chord re'' (alt. dod''). basso HIGH for eighths 2-8 (read: tail of the subject in the bass); 1st eighth: only the tie from A40 is clear, the notehead do' is DEDUCED from tie + Handel's figure.
+
+%A42   (page 3; Overture bar 55)
+alto: <re'' sol''>2 s2
+medio: r8 sol'8 la'8 si'8 <sol' do''>8 do''8 re''8 mi''8
+basso: <si sol'>2 mi'4 re'8 do'8
+dita: read: 4 near re''(7th eighth). uncertain: -
+note: alto HIGH (read: half-note chord, open heads si-sol'-re''-sol''). medio MEDIUM-HIGH (read; eighths beamed 3+4; 5th and 6th eighths both look like do'' - 6th could be re''). basso HIGH (read: si half, mi' quarter, re' do' eighths beamed below).
+
+%A43   (page 3; Overture bar 56)
+alto: fa''8 sol''8 mi''8 fa''8 re''8 sol''8 fa''8 sol''8
+medio: do''4 s4 sol'4 <sol' si'>4
+basso: re'4 la4 si4 r4
+dita: read: NATURAL sign on the first fa''; square bracket before first note (barre'?); 1 on 4th eighth fa''; 4 on sol''(6th); 2 on bass si; '-1' / '7'-like signs next to the first bass note (finger 1 with shift line, or eighth rest: uncertain)
+note: alto HIGH (read: tail of the subject on fa NATURAL = C major; matches Handel's figure). medio MEDIUM (read: do'' under 1st note; sol'; quarter <sol' si'> stem down on beat 4). basso LOW-MEDIUM: 1st note just under the bottom line = re' (alt. mi'), 2nd = la (2 ledger strokes), 3rd = si; beat 4 nothing seen (rest supplied).
+
+%A44   (page 3; Overture bar 57)
+alto: <do'' mi''>4 s2.
+medio: r8 mi'8 fad'8 sold'8 la'8 la'8 si'8 do''8
+basso: do'4 mi'4 <do' mi'>4 si8 la8
+dita: read: 1 on bass do'; 4 on mi'(2nd eighth); sharps on fad' and sold'; 3 on sold'; '2-2' with slide line on bass si-la. uncertain: -
+note: alto HIGH (read). medio MEDIUM-HIGH (read: rising scale mi' fad' sold' la' la' si' do'' in eighths, beamed 3+4; the 5th eighth la' is drawn with an OPEN head = also held as half note). basso MEDIUM: do' read; beat 2 mi' (stem-down head on bottom line next to fad', partly hidden: read+supported by the identical bass of A46 = head of the subject in A minor); beat 3 <do' mi'> read; si8 la8 read (alt. do' si).
+
+%A45   (page 3; Overture bar 58)
+alto: re''8 mi''8 do''8 re''8 si'8 mi''8 re''8 mi''8
+medio: la'2 <mi' sold'>2
+basso: si4 mi4 s4 la4
+dita: read: 4 on re''(1st), 1 on do''(3rd), 4 on re''(4th), 3 on la'(half), 2 on bass si, sharp on sold'; after the end of the staff a 'Y'/'+'-like sign (custos or reminder). uncertain: 1 near last bass note
+note: alto HIGH (read: tail figure in A minor). medio MEDIUM (read: la' open half; beat 3 <mi' sold'> with sold' open head and sharp). basso LOW: si (beat 1) and low mi (beat 2, three ledger strokes) read; beat 3 nothing separate seen; beat 4 a low note on two ledger strokes read as la (alt. sol/si) - doubtful, clashes with the E chord. Handel's subject would give si mi si dod': NOT confirmed by the manuscript.
+
+%A46   (page 3; Overture bar 59)
+alto: do''8 mi''8 fad''8 sold''8 la''2~
+medio: s2 r8 mi''8 re''8 do''8
+basso: r4 mi'4 do'4 si8 la8
+dita: read: 3 under fad'', sharp + 4 under sold'', 2 above la'', 3 on mi''(6th), 2 on re''(7th), 3 on do''(8th); 2 on bass mi'; 1 on bass do'; 1 before si; small 'o' above bass la (open 5th string); a natural-like/'P' sign before first do''; '+'-like sign before the barline. uncertain: the 'P' sign
+note: alto HIGH (read: rising do'' mi'' fad'' sold'' then la'' drawn with OPEN head inside the eighth group = held half, tied into A47). medio MEDIUM-HIGH (read: mi'' re'' do'' after the la''). basso MEDIUM-HIGH (read: mi' do' si8 la8 = head of the subject in A minor; first do'' has also a down stem, i.e. it doubles as beat 1 of the low voice; mi' could be re').
+
+%A47   (page 3; Overture bar 60)
+alto: la''2 sold''2
+medio: si'2. si'4
+basso: re'8 mi'8 do'8 re'8 si8 mi'8 re'8 mi'8
+dita: read: sharp + 4 on sold''; 1 on si'(dotted half); bass 1 on si(5th eighth), 2 on mi'(6th), 1 on last mi'. uncertain: -
+note: alto HIGH (read: la'' half tied from A46, sold'' half). medio MEDIUM (read: si' open dotted head, then a filled si' on beat 4). basso MEDIUM-HIGH (read: eighths beamed in pairs below = tail of the subject in A minor; 4th eighth re' least clear).
+
+%A48   (page 3; Overture bar 61)
+alto: la''8 mi''8 re''8 mi''8 do''8 mi''8 re''8 mi''8
+medio: do''2 la'4 s4
+basso: do'4 s4 la4 do'4
+dita: read: 4 on la''; 0 on mi''(2nd); 4 on re''(3rd); the re'' of the 7th eighth is CIRCLED; 3 near the faint do''; 2 on bass do'. uncertain: meaning of the circle (string number without digit? correction?)
+note: alto HIGH (read). medio LOW-MEDIUM: a faint (erased?) open do'' under beat 1; la' quarter stem down on beat 3 read. basso MEDIUM (read: do' beat 1, smudged do' on beat 2 not transcribed, la beat 3 on two ledger strokes, do' beat 4).
+
+%A49   (page 3; Overture bar 62)
+alto: la'8 re''8 do''8 re''8 la'8 re''8 do''8 re''8
+medio: re'2 <re' la'>4 la'4
+basso: fad4 fad4 r4 fad4
+dita: read: '3 0' before first la'; the 2nd eighth re'' is CIRCLED; 2 on bass fad; '1 0 2' under the end of the bar (may belong to system 5). uncertain: circle meaning
+note: alto HIGH (read: figure low-high-step-high twice, as in Handel's sequence). medio MEDIUM (read: re' open half; re'+la' on beat 3; la' on beat 4). basso MEDIUM: three sloppy ledger strokes with head on the third = fad (alt. sol); position on beats 1, 2 and 4.
+
+%A50   (page 3; Overture bar 63)
+alto: si'8 re''8 do''8 re''8 si'8 re''8 do''8 re''8
+medio: <re' sol'>4 sol'4 s2
+basso: sol4 r4 sol4 sol4
+dita: read: none clear. uncertain: -
+note: alto HIGH (read). medio MEDIUM (read: re' open (half) + sol' on beat 1, sol' stem down on beat 2). basso MEDIUM (read: sol = head hanging under 2 ledger strokes, on beats 1, 3, 4).
+
+%A51   (page 3; Overture bar 64)
+alto: sol'8 do''8 si'8 do''8 sol'8 do''8 si'8 do''8
+medio: s2 <do' mi'>2
+basso: mi2 s2
+dita: read: none. uncertain: -
+note: alto HIGH (read; 1st and 5th eighth sol' drawn open = held). medio MEDIUM-HIGH (read: half-note chord do' mi' (sol') open heads, stem down, beat 3). basso MEDIUM (read: low mi, open head under three ledger strokes, beat 1).
+
+%A52   (page 3; Overture bar 65)
+alto: la'8 do''8 si'8 do''8 la'8 do''8 si'8 do''8
+medio: s4 re'4 re'4 fad'4
+basso: fad2 fad4 s4
+dita: read: '1 0 2' above the second half; 4/sharp-like sign and 1 next to the fad' of beat 4. uncertain: all three
+note: alto HIGH (read). medio LOW-MEDIUM (read: re' stem down beat 2, re' beat 3, fad' beat 4 - sizes/positions sloppy). basso MEDIUM (read: open head (half) on three ledger strokes = fad, alt. sol; again filled on beat 3).
+
+%A53   (page 3; Overture bar 66)
+alto: fad'8 si'8 la'8 si'8 red'8 si'8 la'8 si'8
+medio: s1
+basso: red'2 si2
+dita: read: sharp on red' (both chords); 1 and 3 by first chord; 0 under first si' (open 2nd string); 4 on la'(3rd eighth); 1, 2 by second chord; 3 on la'(7th). uncertain: a vertical stroke after the 2nd chord
+note: alto MEDIUM-HIGH (read: fad' and red' are the open-head tops of two half-note chords, the other eighths si' la' si'). basso MEDIUM (read: half-note dyads <red' fad'> and <si red'>, open heads; lower notes given here, upper ones are the 1st/5th eighths of alto).
+
+%A54   (page 3; Overture bar 67)
+alto: sol'8 si'8 la'8 si'8 mi'8 mi''8 re''8 mi''8
+medio: mi'4 red'4 mi'4 si'4
+basso: sol4 fad4 sol4 sold4
+dita: read: 2 on bass sol; 3 on la'(3rd eighth); sharp + 1 on red'; 2 by bass beat 2; 1 by mi'(5th eighth); 6-like NATURAL on re''(7th eighth); 1 above it; sharp + 2 on bass sold; 3 near si'(beat 4). uncertain: -
+note: alto MEDIUM-HIGH (read; re'' has an explicit natural). medio MEDIUM (read: mi', red' with sharp, mi', si'). basso MEDIUM/LOW: sol (2 strokes, hanging) read on beats 1 and 3; beat 2 low note fad (alt. la); beat 4 sold with sharp read.
+
+%A55   (page 3; Overture bar 68)
+alto: dod''8 fad''8 mi''8 fad''8 dod''8 fad''8 mi''8 fad''8
+medio: la'4 fad'4 mi'4 s4
+basso: la2 lad2
+dita: read: square bracket at start; sharp on dod''; 4 on mi''(3rd), 4 on fad''(4th), 3 on dod''(5th), 4 on fad''(6th), 1 on mi''(7th); 3 on fad'(medio); 1 on mi'(medio); sharp + 2 on bass lad; a crossed-out circled 3 under beat 4. Below this system, Roman 'VII' and 'II' are written but they belong to system 7. uncertain: -
+note: alto HIGH (read). medio MEDIUM (read). basso MEDIUM-HIGH (read: la open half on 2nd ledger, then lad open half with sharp).
+
+%A56   (page 3; Overture bar 69)
+alto: red''8 si'8 dod''8 red''8 mi''8 fad''8 sol''8 la''8
+medio: fad'8 red'8 mi'8 fad'8 sol'8 la'8 si'8 do''8
+basso: si4 la4 sol4 fad8 mi8
+dita: read: square bracket at start; 4 on bass si; sharp on red'' (chord), sharp+3 on red'(2nd eighth), sharp on dod''; 4 on sol''/la'' (two '4'); NATURAL + 3 on the last do''; natural on bass la; 2 on sol, 2 on fad. uncertain: double blobs at the 7th eighth (correction or fingering)
+note: alto MEDIUM-HIGH (read: after the first chord, seven eighths rising in parallel sixths with medio; 4th eighth written re'' with no new accidental = red'' by the sharp earlier in the bar). medio MEDIUM-HIGH (read; last note do'' with natural). basso MEDIUM (read: si, la natural, sol, fad8 mi8 beamed).
+
+%A57   (page 3; Overture bar 70)
+alto: si'4 fad''4 red''4 dod''8 si'8
+medio: s4 red''4 fad'4 red'4
+basso: red'4 si4 si4 si4
+dita: read: 2 on bass red' (sharp); 2 above fad''; sharp on red''; sharp on dod''; sharp before the low dyad of beat 4. uncertain: -
+note: alto HIGH (read: head of the subject on si: si' fad'' red'' dod''8 si'8). medio MEDIUM (read: red'' under fad''; fad' (alt. mi') on beat 3; small red' on beat 4). basso MEDIUM (read: red' with sharp, then si three times (head hanging under first ledger; alt. la for beat 2)).
+
+%A58   (page 3; Overture bar 71)
+alto: sol''8 si''8 sol''2 fad''8 mi''8
+medio: <si' mi''>4 <si' mi''>2 s4
+basso: si4 si4 si4 si4
+dita: read: 'VII' with a long vertical bracket at the start (barre' VII); 2 near beat 3; small 'o' under the last mi'' (open 1st string). uncertain: -
+note: alto MEDIUM-HIGH (read: sol''8 si''8 beamed, sol'' open half, fad''8 mi''8). medio MEDIUM: <si' mi''> open heads on beat 1 and again si' open + small mi'' on beat 2 - the note values written do not add up exactly; rhythm here is my arrangement of what is drawn. basso HIGH (read: four si quarters, pedal). NOT Handel's continuation of the subject: E minor 6/4 over the dominant pedal.
+
+%A59   (page 3; Overture bar 72)
+alto: <mi'' fad''>4 mi''4 red''4 dod''8 si'8
+medio: si'2 fad'4 red'4
+basso: si4 si4 si4 si4
+dita: read: 'II' with bracket at the start (barre' II); 4 above mi''(beat 2); sharp on red''; sharp on dod''; sharp on low red'. uncertain: -
+note: alto MEDIUM-HIGH (read: fad'' mi'' red'' dod''8 si'8; on beat 1 a filled mi'' is also attached under fad''). medio MEDIUM (read: si' open half; fad' on beat 3; red' on beat 4). basso HIGH (read: si pedal).
+
+%A60   (page 3; Overture bar 73)
+alto: sol''4 si'4 sol'4 fad'8 mi'8
+medio: <mi' si' mi''>4 sol'4 mi'4 s4
+basso: si4 si4 si4 si4
+dita: read: 2 left of first chord; 3 and 4 under fad' mi'; slur from the last mi' across the barline. uncertain: triangle-shaped open head (mi'') in the first chord
+note: alto MEDIUM (read: top notes of three descending quarter chords, then fad'8 mi'8). medio MEDIUM-LOW (read; first chord cluttered by the bass stems of system 6). basso HIGH (read: si pedal).
+
+%A61   (page 3; Overture bar 74)
+alto: fad'8 mi'8 red'4 si'4 la'8 sol'8
+medio: s2 re'2
+basso: si2 sol4 fad8 mi8
+dita: read: sharp on red'; (new system) 2 and 4 left of the chord, 0-like open head. uncertain: two headless up-stems in the first half
+note: BAR SPLIT ACROSS SYSTEMS 7 and 8 (system 7 ends without barline, system 8 has a barline after two beats). First half (end of system 7, very cramped): fad' mi' red'(sharp) over si - pitches MEDIUM, rhythm LOW (8 8 4 is my reading; 4 4 2 would overflow). Second half (start of system 8) MEDIUM-HIGH: chord sol - re'(open) - si', then la'8 sol'8 over bass fad8 mi8 (three ledger strokes) beamed below.
+
+%A62   (page 3; Overture bar 75)
+alto: s4 fad''4 red''4 dod''8 si'8
+medio: la'2 la'2
+basso: fad4 si4 si2
+dita: read: 3 with a slanted line above the first la'; square bracket before beat 2; sharp on red''; sharp on dod''; 3 under si'(last eighth); tie/slur arc under the end of the bar. uncertain: -
+note: alto HIGH (read: fad'' red'' dod''8 si'8). medio MEDIUM (read: la' open head without stem on beat 1, la' open half on beat 3). basso MEDIUM (read: fad (3 strokes) beat 1, si beat 2, si open half beat 3).
+
+%A63   (page 3; Overture bar 76)
+alto: sol''4 sol'4 fad''2
+medio: <si' mi''>4 red'4 <mi' si'>4 la'8 sol'8
+basso: si4 s4 sol4 fad8 mi8
+dita: read: 4 on fad''(half); 2 and 3 by the chord of beat 3; 1 on la'; sharp on beat-2 low note. uncertain: -
+note: alto MEDIUM (read: sol'' quarter chord top; fad'' open half on the top line). medio LOW-MEDIUM: beat 2 is a small sol' with a sharpened note on/under the first ledger (red', alt. dod') - LOW; beat 3 si' open + small mi'; la'8 sol'8 beamed MEDIUM-HIGH. basso MEDIUM (read: si; sol (alt. la); fad8 mi8 beamed below).
+
+%A64   (page 3; Overture bar 77)
+alto: sol''4 fad''8 mi''8 la''2
+medio: do''4 sol'4 la'2
+basso: do'2 s4 si8 do'8
+dita: read: check-mark sign after the first bass note; small dot after do''. uncertain: all
+note: alto MEDIUM (read: sol'' (drawn open) fad''8 mi''8 beamed, la'' open with ledger). medio MEDIUM (read: do'' open stem down, sol' filled, la' open). basso LOW: open head with a stroke through on beat 1 read as do' (alt. la/si); two eighths beamed below on beat 4 read si do' (very uncertain). System 8 ends with a barline.
+
+%A65   (page 3; Overture bar 78)
+alto: fad''4 sol''8 fad''8 <fad'' si''>4 mi''8 re''8
+medio: si'4 si'4 s2
+basso: re'2. do'8 si8
+dita: read: 2 before fad''; 1 on si'(medio); square bracket before beat 3; 3 on mi'', 3 on re''; 2 and 2 on bass do' si. uncertain: -
+note: alto MEDIUM-HIGH (read). medio MEDIUM (read: two si' quarters stem down; alt. la'). basso MEDIUM-HIGH (read: re' open dotted half, do'8 si8 beamed below).
+
+%A66   (page 3; Overture bar 79)
+alto: s4 si''4 sol''4 fad''8 mi''8
+medio: <sol' si'>4 sol'4 si'2
+basso: mi'4 s4 mi4 sol4
+dita: read: 1 on mi'(beat 1); 3 (with slash) above beat 1; squiggle under si'' (3 or quarter rest); 1 on si'(half); 4 on sol''; 4 on fad'', 2 on mi''; 1 under bass beat 4. uncertain: squiggle; one head of the first chord is circled/overwritten
+note: alto MEDIUM-HIGH (read: si'' sol'' fad''8 mi''8 = head of the subject in E minor in the top octave). medio MEDIUM (read: beat 1 chord mi' sol' si' with thick/overwritten heads; sol' on beat 2; si' open half on beat 3). basso MEDIUM/LOW: mi' (bottom of chord) read; low mi (3 strokes, hanging) beat 3; beat 4 sol (2 strokes hanging, alt. fad).
+
+%A67   (page 3; Overture bar 80)
+alto: mi''4 re''4 <mi'' la'' do'''>2
+medio: s1
+basso: la4 mi'4 do'4 si8 la8
+dita: read: 4 near beat 1; 1 on re''; 3 on bass mi'; chord: 4 left, 2 right, 3 below; 1 on bass do'. uncertain: which note each chord digit belongs to
+note: alto MEDIUM (read: mi'' (measured between mi'' and re''), re'', then half-note chord of three open heads mi'' la'' do''' with ledger strokes). basso MEDIUM-HIGH (read: la, mi', do', si8 la8 = head of the subject in A minor in the bass).
+
+%A68   (page 3; Overture bar 81)
+alto: r4 si''2 la''4
+medio: fad''2 mi''2
+basso: re'2 do'2
+dita: read: 1 on fad''; 4 under si''; 3 on mi''; 4 on la''; 2 on bass do'. uncertain: -
+note: alto MEDIUM-HIGH (read: open si'' entering on beat 2 (syncopation), filled la'' on beat 4; rest on beat 1 supplied). medio MEDIUM-HIGH (read: open halves fad'' and mi'', stems down). basso MEDIUM-HIGH (read: open halves re' and do'). Handel's 2nd bar of the subject (si mi si dod') is NOT in the bass here.
+
+%A69   (page 3; Overture bar 82)
+alto: si''4 fad''4 sol''4 fad''4
+medio: red''2 si'8 sol'8 si'8 si'8
+basso: si2 mi'8 mi8 fad8 sol8
+dita: read: square bracket at start; sharp + 2 on red''; 4 on sol''; 2 on mi'; 2 on si'(7th eighth); 1 on bass fad; 3 on bass sol; right-hand letters 'm p' and 'a' under the bar (first appearance of p-i-m-a letters), a '+'/'r'-like tick on the long stem. uncertain: the tick
+note: alto MEDIUM (read: si'' sitting on the la'' ledger, fad'', sol''; last quarter is a small head on/just under the top line: fad'' (alt. mi'')). medio MEDIUM (read: red'' open half with sharp; then si', sol', si', si' over the bass eighths). basso MEDIUM (read: si open half; four eighths beamed below with long stems: mi' mi fad sol).
+
+%A70   (page 3; Overture bar 83)
+alto: mi''2 red''2
+medio: si'4 <sol' si'>4 la'4 <mi' si'>4
+basso: la8 si8 sol8 la8 fad8 si8 la8 si8
+dita: read: 4 on bass la; 1 on mi''; 1 above beat 2; square bracket before beat 3; sharp + 4 on red''; 3 and 2 on beat 4. uncertain: -
+note: alto MEDIUM-HIGH (read: open halves mi'', red'' with sharp). medio LOW-MEDIUM (small heads: si'; sol'+si'; la'; small open si' + mi'). basso MEDIUM-HIGH (read by ledger-stroke count: la si sol la / fad si la si, beamed 4+4 = tail of the subject in E minor in the bass, as Handel).
+
+%A71   (page 3; Overture bar 84)
+alto: mi''4 s4 do''2
+medio: si'8 sol'8 si'8 la'8 mi'8 la'8 sol'8 la'8
+basso: sol4 fad4 la2
+dita: read: right-hand letters a (mi''), m (si'), m, a over the first half; 2 on bass sol; 3 inside the first eighth group; 1 above the last eighth; a '+' sign before beat 3. uncertain: '+' (rest? correction?)
+note: alto MEDIUM (read: mi'' beat 1; do'' open half beat 3). medio LOW-MEDIUM: first half sol' si' la' after the chord's si' (several ghost stems = corrections); second half mi' la' sol' la' MEDIUM (beamed below, rising beam). basso MEDIUM/LOW (read: sol; fad (3 strokes); la open half with a stroke through - alt. si).
+
+%A72   (page 3; Overture bar 85)
+alto: fad'8 la'8 sol'8 la'8 si'2
+medio: s2 re'8 sol'8 fad'8 sol'8
+basso: re'4 fad4 sol4 sol4
+dita: read: 3 and 4 by the first bass note; 1 under the 4th eighth; 2 on bass fad; 3 on bass sol; 4 above the second half; right-hand 'p' under the last bass note ('m p ... a' above the bar belong to A69). uncertain: 3/4 pair
+note: alto MEDIUM (read: fad' la' sol' la' beamed above; si' open half). medio LOW-MEDIUM (read: re' in the chord; eighths sol' fad' sol' beamed below, with a faint extra mi' before the last). basso MEDIUM (read: re'; fad (3 strokes); sol (2 strokes, hanging) on beats 3 and 4).
+
+%A73   (page 3; Overture bar 86)
+alto: si'8 do''8 si'8 do''8 la'8 fad''8 mi''8 fad''8
+medio: s4 sol'4 s8 la'8 sol'8 la'8
+basso: <do' mi'>2 do'2
+dita: read: right-hand 'p' under both bass notes, 'a' twice under the first half; 2 before la'(5th eighth); 3 on bass do'(beat 3); square bracket around the last three eighths. uncertain: -
+note: alto MEDIUM-LOW for the first half (si' do'' si' do'': the 2nd could be si', the 4th re''), MEDIUM for the second (la' then fad'' mi'' fad'' in sixths with medio). medio MEDIUM (read: sol' quarter under the 3rd eighth; la' sol' la' under the last three). basso MEDIUM-HIGH (read: open half dyad do'-mi', then open do').
+
+%A74   (page 3; Overture bar 87)
+alto: <fad' si' red''>4 s2.
+medio: s1
+basso: si4 s2.
+dita: read: sharp on red''. uncertain: -
+note: INCOMPLETE IN THE MANUSCRIPT: after the barline only ONE quarter chord (si - fad' - si' - red'' = B major, same chord as A82) is written; no further notes, no closing barline; the rest of staff 11 and the whole staff 12 are blank. Chord MEDIUM-HIGH (read). The other three beats are NOT written (spacers supplied only to fill the bar; nothing deduced). Handel has the head of the subject here; the page turn follows.
+
+%A75   (page 4; Overture bar 88)
+alto: fad''4 s4 fad''4 sold''4
+medio: s4 <sol' si'>4 si'4 <si' mi''>4
+basso: r4 mi'4 re'4 do'8 si8
+dita: read: 3 on fad''(beat 1); 3 on fad''(beat 3); sharp on sold'', 3 on sold'', 4 on mi'', 2 on si'; 1 on bass do'. uncertain: -
+note: alto HIGH (read). medio MEDIUM-HIGH (read). basso HIGH (read: mi' re' do'8 si8; beat 1 empty). DIFFERS from allegro-finale.ly: last chord is si' mi'' sold'' (E major), not si re' sold'; beat 3 inner note is si' only (re' is the bass).
+
+%A76   (page 4; Overture bar 89)
+alto: la''4 mi''8 re''8 la''2~
+medio: mi''4 s4 do''2
+basso: do'4. si8 la8 sol8 fad8 mi8
+dita: read: 2 on re''; 4 on la''(half), 3 on do''(half); 1 by bass si. uncertain: the 1
+note: alto HIGH, medio HIGH, basso HIGH (read; the four low eighths are counted on ledger strokes: la sol fad mi). Agrees with allegro-finale.ly.
+
+%A77   (page 4; Overture bar 90)
+alto: la''8 si''8 sol''8 la''8 fad''8 si''8 la''8 si''8
+medio: si'4 si'4 s4 red''4
+basso: red'4 mi4 si4 si4
+dita: read: 4 on si''(2nd), 1 on sol''(3rd), 2 on la''(4th), 4 on la''(7th), 1? on last si''; 0 on both si' (open 2nd string); 2 on red''; 2 on bass red'; tall square bracket before beat 3 (barre', no numeral). uncertain: the 1 on the last si''
+note: alto HIGH (read: tail of the subject, tied from A76). medio MEDIUM-HIGH (read). basso MEDIUM-HIGH (read: red' mi si si). Agrees with allegro-finale.ly, including its doubtful open si' quarters (confirmed by the two '0').
+
+%A78   (page 4; Overture bar 91)
+alto: mi''2~ mi''8 mi''8 re''8 mi''8
+medio: la'8 la'8 sold'8 la'8 <mi' si'>2
+basso: do'4 mi'4 sold2
+dita: read: 3 on bass do'; 2 on bass mi'; sharp + 4 on bass sold; sharp on sold'(medio); 2 on mi'(half); accidental-like sign + 3 on re''; a '1'-like sign (or eighth rest) before the first la'. uncertain: sign before re'' (natural?) and the '1'
+note: alto HIGH, medio HIGH (2nd eighth la' confirmed: the '?' of allegro-finale.ly is resolved as la'), basso HIGH (read). Agrees with allegro-finale.ly.
+
+%A79   (page 4; Overture bar 92)
+alto: do''8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 sold'8 mi''8 re''8 mi''8
+medio: s1
+basso: <la mi'>2 <si re'>2
+dita: read: sharp on sold'. uncertain: -
+note: alto HIGH (read; sold' is drawn as an open head on the beam = also held). basso HIGH (read: open half dyads). Agrees with allegro-finale.ly.
+
+%A80   (page 4; Overture bar 93)
+alto: la'8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 si'8 mi''8 re''8 mi''8
+medio: s1
+basso: <do' mi'>2 <sold mi'>2
+dita: read: 4 on the dyads of eighths 2-4 (three '4'); 4 before si'(5th); sharp + 3 on bass sold, 1 on mi'. uncertain: faint 2/1 by the first bass dyad
+note: alto HIGH, basso HIGH (read). Agrees with allegro-finale.ly.
+
+%A81   (page 4; Overture bar 94)
+alto: do''8 re''8 do''8 si'8 la'8 sol'8 do''8 mi'8
+medio: s2. fad'4
+basso: <la mi' la'>2 <do' mi'>2
+dita: read: 1 on la'(5th), 1 on do''(7th), 2 on mi'(8th); 4 on fad'; 3 and 2 on <do' mi'>. uncertain: -
+note: alto HIGH, medio HIGH, basso HIGH (read). Agrees with allegro-finale.ly.
+
+%A82   (page 4; Overture bar 95)
+alto: <fad' si' red''>2 r4 <fad' si'>4
+medio: s1
+basso: si2 r4 <la red'>4
+dita: read: sharp on red''; 2 on fad'; quarter rest on beat 3; last chord: 3 on la, sharp + 4 on red', 2 on fad', 0 on si' (open). uncertain: -
+note: alto HIGH, basso HIGH (read; all first-chord heads open). DIFFERS from allegro-finale.ly only in the last chord: the manuscript has la - red' - fad' - si' (finale.ly has no fad').
+
+%A83   (page 4; Overture bar 96)
+alto: mi''4. re''16 do''16 si'4 la'4
+medio: si'4 s2.
+basso: <sol mi'>2. <la mi'>4
+dita: read: 4? on re''(16th), 1 on do''(16th); 3 on bass sol, 2 on mi'; beat 4: 1 on mi', 2 by la'; square natural-like sign before la'; slide line after the last chord toward A84. uncertain: 4 on re''; the square sign
+note: alto HIGH (read). medio MEDIUM (si' filled under mi'' on beat 1). basso HIGH (read: dotted open dyad sol-mi', then la-mi'): the '?' of allegro-finale.ly on beat 4 is confirmed as la + mi' (+ la' melody).
+
+%A84   (page 4; Overture bar 97)
+alto: sol'4. la'8 fad'4. mi'8
+medio: mi'2 red'2
+basso: si2 si4 la4
+dita: read: 1 on la'; 1 on fad' with a CIRCLED 4 (4th string); 4 on last mi'; '-1' on medio mi'; sharp + 3 on red'; 2 on bass si(half), 4 on si(quarter), 2 on la. uncertain: -
+note: alto HIGH, medio HIGH (read). basso MEDIUM: si half, then two more quarters: si and a note on two ledger strokes read la. DIFFERS from allegro-finale.ly, which has a whole-note si.
+
+%A85   (page 4; Overture bar 98)
+alto: s1
+medio: s1
+basso: <mi mi'>1
+dita: read: nothing. uncertain: -
+note: basso HIGH (read: final chord = two whole notes, low mi under three ledger lines and mi' on the bottom line, then double barline). Agrees with allegro-finale.ly (mi + mi, there at sounding pitch). The 4th system of the page carries only this bar (no key signature drawn), the rest is blank.
+
+
+=====================================================================
+3. SIGNS, WORDS, PAGE STRUCTURE
+=====================================================================
+- No tempo words, dynamics or titles on these two pages. The only letters are right-hand fingerings p / m / a,
+  which appear only from system 10 of page 3 (A69-A73). "m p" under A69 could be mistaken for a dynamic "mp":
+  with the "a" beside it and the a/m/p letters in A71-A73 I read them as right-hand fingers (MEDIUM confidence).
+- Barre' / position marks: Roman "VII" with a long bracket at A58 and "II" with bracket at A59 (written in the gap
+  under system 6). Square brackets WITHOUT numeral at A40 (before fad''), A41 (4th chord), A43, A55, A56, A62,
+  A65, A69, A70, A73, A77: probably barre' brackets, numeral not written.
+- String number in a circle: only one sure case, circled 4 at A84 (fad'). Circled NOTE-HEADS (not digits) at
+  A48 (re'', 7th eighth) and A49 (re'', 2nd eighth); a crossed-out circled 3 under A55. Meaning of the circled heads unknown.
+- Open-string "0": A40, A41, A46 (small o over bass la), A48, A53, A58, A77 (twice), A82.
+- No harmonics, no ornaments, no fermata on the final chord seen.
+- Key signature (one sharp) at the start of every system except the final-chord system of page 4.
+- After the end of system 2 (A45) a small "Y"/"+"-like sign in the margin; a check-mark after the first bass note of A64.
+
+=====================================================================
+4. DIFFERENCES FROM allegro-finale.ly (A75-A85 = its bars 88-98; compare an octave apart: it is at sounding pitch)
+=====================================================================
+  A75 (88): last chord is si' mi'' sold'' (E major) in the manuscript; finale.ly has si re' sold' (its "?"). Beat 3 inner = si' only.
+  A77 (90): its doubtful open si quarters are confirmed (two "0" fingerings).
+  A78 (91): its doubtful 2nd eighth is la': confirmed.
+  A82 (95): last chord has an extra fad' (la red' fad' si').
+  A83 (96): its doubtful beat-4 chord la + mi' is confirmed.
+  A84 (97): bass is si2 si4 la4 in the manuscript (la = MEDIUM), not a whole-note si.
+  A76, A79, A80, A81, A85: no disagreement.
+
+=====================================================================
+5. NOTABLE DEPARTURES FROM HANDEL SEEN IN THE MANUSCRIPT (A40-A74; judged against the subject only, see STATUS)
+=====================================================================
+  - A44-A47: the bass carries head and tail of the subject in A minor (A44 and A46 both read as "x mi' do' si8 la8",
+    A47 = tail re' mi' do' re' si mi' re' mi'), i.e. the head appears twice and bars 2-3 of the subject are not literal.
+  - A57-A63: over a long si pedal the top voice has the head of the subject on si (A57, A59, A62: fad'' red''/mi''
+    dod''8 si'8) alternating with E minor 6/4 chords (A58, A60, A63) - the subject is not continued into its 2nd bar.
+  - A66-A70: head of the subject in the TOP octave (si'' sol'' fad''8 mi''8, written up to do'''), answered by the head
+    in A minor in the bass (A67), then half-note suspensions (A68) instead of the subject's 2nd-3rd bars; the tail
+    returns in the bass at A70.
+  - A74: the bar is left as a single B major chord.

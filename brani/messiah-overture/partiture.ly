@@ -139,3 +139,22 @@ overtureScoreDoppioRigo = \score {
     }
   >>
 }
+
+% Il manoscritto intero, come letto: Grave (12 battute scritte) e Allegro.
+% Un numero su ogni battuta, per il confronto con le pagine. I numeri
+% dell'Allegro ripartono da 1, come nel manoscritto.
+manoscrittoScore = \score {
+  \new Staff \with {
+    \clef "treble_8"
+    \consists Merge_rests_engraver
+  } {
+    \override Score.BarNumber.break-visibility = ##(#f #t #t)
+    \tempo \markup "Grave"
+    \msGraveNotazione
+    \bar "||" \break
+    \set Score.currentBarNumber = #1
+    \tempo \markup "Allegro moderato"
+    \msAllegroNotazione
+    \bar "|."
+  }
+}
