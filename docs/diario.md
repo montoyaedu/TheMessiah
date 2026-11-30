@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Messiah: PDF di confronto col manoscritto.** Un solo PDF, 15
+  pagine: per ognuno dei 30 righi il ritaglio della pagina a matita, sotto le
+  stesse battute come le abbiamo lette (altezza scritta, tre voci a colori), e
+  per ogni battuta le diteggiature e le parole lette, le osservazioni del primo
+  lettore e le correzioni del secondo. **Le diteggiature sono trascritte a
+  parole, non ancora incise**; le note dei lettori sono in inglese. Le fasce
+  dei righi sono misurate a mano: qualche ritaglio può tagliare un segno ai
+  bordi. In testa alla pagina 2 del manoscritto si legge anche un'annotazione
+  con due nomi (sembra «Tilmann Hopstock, David Russell»), non interpretata.
 - **2026-11-29 · Messiah, manoscritto: controllo delle pagine 3–4.** Mappa
   confermata (Allegro 40–74 e 75–85; la 61 è divisa tra due righi; la 74 è un
   accordo di un quarto, poi vuoto fino alla stanghetta). La pagina 4 non ha

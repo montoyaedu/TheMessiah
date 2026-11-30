@@ -1,59 +1,50 @@
 #!/usr/bin/env python3
 """Confronto tra il manoscritto dell'Overture del Messiah e la nostra lettura.
 
-Uso (dalla radice):  python3 strumenti/confronto_manoscritto.py
-Scrive docs/revisione/messiah-manoscritto-confronto.pdf
+Uso (dalla radice):
+  python3 strumenti/confronto_manoscritto.py              # versione di lavoro, con le note dei lettori
+  python3 strumenti/confronto_manoscritto.py --maestro    # versione pulita, da condividere
 
-Per ogni rigo del manoscritto mette, dall'alto in basso:
-  1. il ritaglio della pagina (con tutto quello che c'e' scritto a matita);
-  2. le stesse battute incise dalla nostra lettura, ALL'ALTEZZA SCRITTA come nel
-     manoscritto, tre voci a colori (alto rosso, medio blu, basso verde), con il
-     layer delle diteggiature e delle annotazioni (dita/manoscritto.ly);
-  3. per ogni battuta: le diteggiature e le parole lette dal primo lettore, le
-     sue osservazioni, e le correzioni del secondo lettore.
-Le fasce dei righi sono misurate a mano sulle quattro pagine (vedi PAGINE).
+Scrive in docs/revisione/:
+  messiah-manoscritto-confronto.pdf        (di lavoro)
+  messiah-manoscritto-per-il-maestro.pdf   (--maestro)
+
+Per ogni rigo del manoscritto: sopra il ritaglio della pagina, sotto le stesse
+battute incise dalla nostra lettura, ALL'ALTEZZA SCRITTA, con il layer delle
+diteggiature e delle annotazioni (dita/manoscritto.ly). Ogni battuta incisa e'
+larga quanto la battuta nella foto e sta esattamente sotto di lei: le posizioni
+di righi e stanghette sono in fonti/manoscritto/geometria.json (misurate sulle
+pagine rese a 220 dpi; frazioni della larghezza e dell'altezza).
+Nella versione di lavoro seguono, battuta per battuta, le note dei lettori.
 Richiede poppler (pdftoppm), LilyPond e Pillow.
 """
-import os, re, subprocess, sys, tempfile, textwrap
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+import json, os, re, subprocess, sys, tempfile, textwrap
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
 
 BRANO = "brani/messiah-overture"
 MS = BRANO + "/fonti/manoscritto/"
 LY = BRANO + "/music/manoscritto.ly"
 DITA = BRANO + "/dita/manoscritto.ly"
-OUT = "docs/revisione/messiah-manoscritto-confronto.pdf"
+GEO = MS + "geometria.json"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FONTB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+DPI = 200                      # pagine A4 del PDF
+W, H, M = 1654, 2339, 70
+SBORDO_PX = int(14 * DPI / 25.4)
+ALT_MM = 46                    # altezza della striscia incisa
+RIGO_MM = 21                   # distanza del centro del rigo dal bordo alto della striscia
+SBORDO_MM = 14                 # margine ai lati di ogni battuta, per le scritte che sporgono
+NOMI_PAG = ["Pagina 1, Grave", "Pagina 2, Allegro", "Pagina 3, Allegro", "Pagina 4, Allegro"]
 
-
-def bande(centri, sopra=52, sotto=50):
-    return [(c - sopra, c + sotto) for c in centri]
-
-# Per ogni pagina: file, margini orizzontali (per mille), fasce verticali dei
-# righi (per mille dell'altezza), battute di ogni rigo (sezione, da, a).
-PAGINE = [
-    dict(file="Messiah Overture for guitar-1.pdf", x=(20, 995), nome="Pagina 1, Grave",
-         righi=[(235, 445), (425, 625), (600, 890)],
-         battute=[("G", 1, 4), ("G", 5, 8), ("G", 9, 12)],
-         extra=dict(box=(830, 85, 995, 235), testo="In alto a destra, sopra il primo rigo (il riquadro col titolo non e' riportato):")),
-    dict(file="Messiah Overture for guitar-2.pdf", x=(55, 935), nome="Pagina 2, Allegro",
-         righi=[(55, 165)] + bande([185, 255, 330, 400, 470, 545, 620, 690, 760, 832, 900]),
-         battute=[("A", a, b) for a, b in ((1, 4), (5, 7), (8, 10), (11, 13), (14, 16), (17, 19),
-                                             (20, 23), (24, 26), (27, 29), (30, 32), (33, 36), (37, 39))]),
-    dict(file="Messiah Overture for guitar-3.pdf", x=(75, 925), nome="Pagina 3, Allegro",
-         righi=bande([150, 222, 292, 362, 432, 500, 570, 640, 705, 775, 845], 50, 48),
-         battute=[("A", a, b) for a, b in ((40, 42), (43, 45), (46, 48), (49, 51), (52, 54), (55, 57),
-                                             (58, 61), (62, 64), (65, 68), (69, 71), (72, 74))],
-         avvisi={6: "La battuta 61 comincia in fondo a questo rigo e finisce all'inizio del successivo.",
-                 7: "Il rigo comincia con la seconda meta' della battuta 61 (incisa nel rigo sopra)."}),
-    dict(file="Messiah Overture for guitar-4.pdf", x=(100, 915), nome="Pagina 4, Allegro",
-         righi=[(98, 198), (175, 272), (245, 345), (325, 405)],
-         battute=[("A", 75, 77), ("A", 78, 80), ("A", 81, 84), ("A", 85, 85)]),
-]
+# La battuta 61 dell'Allegro e' divisa tra due righi: le due meta', a mano.
+META = {
+    "A61a": dict(Alto=("fad'8 mi'8 red'4", "s8 s8 s4"), Medio=("s2", "s2"), Basso=("si4 si4", "s4 s4")),
+    "A61b": dict(Alto=("si'4 la'8 sol'8", "s4^\\markup \\translate #'(-2 . 0) \\dito \"0?\" s8 s8"),
+                 Medio=("re'2", "s2\\sx 2"), Basso=("sol4 fad8 mi8", "s4\\sx 4 s8 s8")),
+}
 
 
 def leggi_letture():
-    """dita e osservazioni del primo lettore, per battuta."""
     d = {}
     for f in ("lettura-pagine-1-2.txt", "lettura-pagine-3-4.txt"):
         cur = None
@@ -80,80 +71,154 @@ def leggi_ly(percorso=LY, suffisso=""):
     return voci
 
 
-def incidi(voci, dita, sez, da, a, tmp, k):
+def incidi_battute(lavori, voci, dita, tmp):
+    """lavori: lista di (etichetta, larghezza_px, primo_del_rigo). Ritorna le immagini, alte uguali."""
     colori = {"Alto": "red", "Medio": "blue", "Basso": "darkgreen"}
     ordine = {"Alto": "\\voiceOne", "Medio": "\\voiceThree", "Basso": "\\voiceTwo"}
-    ly = '\\version "2.24.0"\n\\language "italiano"\n\\include "%s/lib/opzioni.ly"\n\\include "%s/lib/chitarra.ly"\n' % (os.getcwd(), os.getcwd())
-    ly += "\\paper { indent = 0 tagline = ##f line-width = 180\\mm ragged-right = ##f }\n"
-    for v in ("Alto", "Medio", "Basso"):
-        note, segni = [], []
-        for n in range(da, a + 1):
-            b = voci[(sez, n, v)][0]
-            if n == a:
-                b = re.sub(r"~(\s*)$", r"\1", b).replace("~>", ">")
-            note.append(b + " |")
-            segni.append(dita.get((sez, n, v), ("s1", ""))[0] + " |")
-        ly += "cfr%s = { \\key mi \\minor \\time 4/4 %s }\n" % (v, "\n  ".join(note))
-        ly += "cfr%sDita = { %s }\n" % (v, "\n  ".join(segni))
-    ly += "\\score { \\new Staff <<\n"
-    for v in ("Alto", "Medio", "Basso"):
-        ly += ("  \\new Voice { %s \\set Score.currentBarNumber = #%d "
-               "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s "
-               "\\voce \"cfr%s\" }\n") % (ordine[v], da, colori[v], colori[v], colori[v], v)
-    ly += ">> \\layout { \\context { \\Score \\override BarNumber.break-visibility = ##(#t #t #t) \\override BarNumber.font-size = #1 } } }\n"
-    f = os.path.join(tmp, "s%d.ly" % k); open(f, "w", encoding="utf-8").write(ly)
-    r = subprocess.run(["lilypond", "-dno-point-and-click", "--png", "-dcrop", "-dresolution=170", "-o", os.path.join(tmp, "s%d" % k), f],
+    mm = lambda px: px * 25.4 / DPI
+    largo = max(mm(l[1]) for l in lavori) + 2 * SBORDO_MM
+    ly = ['\\version "2.24.0"', '\\language "italiano"',
+          '\\include "%s/lib/opzioni.ly"' % os.getcwd(), '\\include "%s/lib/chitarra.ly"' % os.getcwd(),
+          "#(set-global-staff-size 15)",
+          "\\paper { paper-width = %.2f\\mm paper-height = %d\\mm indent = 0 tagline = ##f" % (largo, ALT_MM),
+          "  left-margin = 14\\mm right-margin = 0 top-margin = 0 bottom-margin = 0 ragged-bottom = ##t print-page-number = ##f",
+          "  top-system-spacing = #'((basic-distance . %.1f) (minimum-distance . %.1f) (padding . -200) (stretchability . 0)) }"
+          % ((RIGO_MM / 25.4 * 72 / (15 / 4.0),) * 2)]
+    for k, (et, px, primo) in enumerate(lavori):
+        sez, resto = et[0], et[1:]
+        meta = et if et in META else None
+        n = int(re.match(r"\d+", resto).group())
+        for v in ("Alto", "Medio", "Basso"):
+            if meta:
+                note, segni = META[meta][v]
+            else:
+                note = re.sub(r"~(\s*)$", r"\1", voci[(sez, n, v)][0]).replace("~>", ">")
+                segni = dita.get((sez, n, v), ("s1", ""))[0]
+            ly.append("b%s%s = { \\key mi \\minor %s }" % (lettere(k), v, note))
+            ly.append("b%s%sDita = { %s }" % (lettere(k), v, segni))
+        vis = "" if primo else "\\omit Staff.Clef \\omit Staff.KeySignature "
+        tempo = ""
+        if et == "G1":
+            tempo = "\\numericTimeSignature \\time 4/4 "
+        elif et == "A1":
+            tempo = "\\time 4/4 "
+        else:
+            vis += "\\omit Staff.TimeSignature "
+        if meta:
+            tempo += "\\set Timing.measureLength = #(ly:make-moment 2/4) "
+        fine = '\\bar "|."' if et == "A85" else ('\\bar "||"' if et == "G12" else "")
+        if et == "A61a":
+            fine = '\\bar ""'
+        ly.append("\\score { \\new Staff \\with { %s } <<" % vis)
+        for v in ("Alto", "Medio", "Basso"):
+            ly.append("  \\new Voice { %s %s \\set Score.currentBarNumber = #%d "
+                      "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s "
+                      "\\voce \"b%s%s\" %s }" % (ordine[v], tempo, n, colori[v], colori[v], colori[v], lettere(k), v, fine))
+        ly.append(">> \\layout { line-width = %.2f\\mm ragged-right = ##f ragged-last = ##f" % mm(px))
+        ly.append("  \\context { \\Score \\omit BarNumber"
+                  " \\override SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/8) } } }")
+        ly.append("\\pageBreak")
+    f = os.path.join(tmp, "battute.ly"); open(f, "w", encoding="utf-8").write("\n".join(ly[:-1]) + "\n")
+    r = subprocess.run(["lilypond", "-dno-point-and-click", "--png", "-dresolution=%d" % DPI, "-o", os.path.join(tmp, "battute"), f],
                        capture_output=True, text=True)
-    p = os.path.join(tmp, "s%d.cropped.png" % k)
-    if r.returncode or not os.path.exists(p):
-        sys.exit("LilyPond: rigo %d (%s %d-%d)\n%s" % (k, sez, da, a, r.stderr[-1500:]))
-    return Image.open(p).convert("RGB")
+    if r.returncode:
+        sys.exit("LilyPond:\n" + "\n".join(l for l in r.stderr.splitlines() if "error" in l.lower())[-3000:])
+    out = []
+    for k, (et, px, primo) in enumerate(lavori):
+        p = os.path.join(tmp, "battute-page%d.png" % (k + 1)) if len(lavori) > 1 else os.path.join(tmp, "battute.png")
+        im = Image.open(p).convert("RGB")
+        out.append(im.crop((0, 0, min(im.width, px + 2 * SBORDO_PX), im.height)))
+    return out
+
+
+def lettere(k):
+    return chr(97 + k // 26) + chr(97 + k % 26)
+
+
+def taglia_bianco(im, margine=6):
+    """toglie le fasce bianche sopra e sotto una striscia."""
+    bb = ImageOps.invert(im.convert("L")).point(lambda p: 255 if p > 40 else 0).getbbox()
+    if not bb:
+        return im
+    return im.crop((0, max(0, bb[1] - margine), im.width, min(im.height, bb[3] + margine)))
 
 
 def main():
+    maestro = "--maestro" in sys.argv
+    out_pdf = "docs/revisione/messiah-manoscritto-%s.pdf" % ("per-il-maestro" if maestro else "confronto")
+    geo = json.load(open(GEO, encoding="utf-8"))
     letture, voci = leggi_letture(), leggi_ly()
     dita = leggi_ly(DITA, "Dita") if os.path.exists(DITA) else {}
-    W, H, M = 1654, 2339, 70            # A4 a 200 dpi
     ft = ImageFont.truetype(FONTB, 34); fb = ImageFont.truetype(FONTB, 24)
     fn = ImageFont.truetype(FONT, 20); fs = ImageFont.truetype(FONT, 17); fsb = ImageFont.truetype(FONTB, 17)
-    pagine = []
-
-    def nuova():
-        p = Image.new("RGB", (W, H), "white")
-        return p, ImageDraw.Draw(p), M
-
-    pag, d, y = nuova()
-    d.text((M, y), "Messiah, Overture: il manoscritto e la nostra lettura", font=ft, fill="black"); y += 54
-    intro = [
-        "Per ogni rigo: sopra il manoscritto del maestro M. Vercesi, sotto le stesse battute come le abbiamo lette, all'altezza",
-        "scritta (alto rosso, medio blu, basso verde), poi battuta per battuta le diteggiature e le parole lette e i dubbi.",
-        "«dita» e «lettore 1» sono le note del primo lettore, in inglese come le ha scritte; «CORRETTO» e' il secondo lettore.",
-        "Dita, corde, barre' e parole a matita sono incisi sulle note (layer dita/manoscritto.ly): letti da UN solo lettore,",
-        "con «?» dove incerti. Le note sono controllate da un secondo lettore; nessuno ha ancora suonato niente.",
-        "Nel Grave la seconda volta (battuta 13) non e' scritta; la battuta 74 dell'Allegro e' un solo accordo.",
-    ]
-    for r in intro:
-        d.text((M, y), r, font=fn, fill=(40, 40, 40)); y += 28
-    y += 16
+    la = W - 2 * M
 
     with tempfile.TemporaryDirectory() as tmp:
-        k = 0
-        for P in PAGINE:
-            src = os.path.join(tmp, "pag")
+        # 1. ritagli e posizioni delle stanghette
+        righi, lavori = [], []
+        for np_, P in enumerate(geo["pages"]):
+            src = os.path.join(tmp, "pag%d" % np_)
             subprocess.run(["pdftoppm", "-r", "220", "-png", "-singlefile", MS + P["file"], src], check=True)
             foto = Image.open(src + ".png").convert("RGB")
             fw, fh = foto.size
-            for i, ((y0, y1), (sez, da, a)) in enumerate(zip(P["righi"], P["battute"])):
-                k += 1
-                rit = foto.crop((fw * P["x"][0] // 1000, fh * y0 // 1000, fw * P["x"][1] // 1000, fh * y1 // 1000))
-                rit = ImageOps.autocontrast(rit, cutoff=1)
-                la = W - 2 * M
-                rit = rit.resize((la, int(rit.height * la / rit.width)))
-                inc = incidi(voci, dita, sez, da, a, tmp, k)
-                lb = min(la, int(inc.width * 0.95)); inc = inc.resize((lb, int(inc.height * lb / inc.width)))
-                # testo delle battute
-                righe = []
-                for n in range(da, a + 1):
+            cx0, cx1 = P["crop_x0"] * fw, P["crop_x1"] * fw
+            scala = la / (cx1 - cx0)
+            for ns, S in enumerate(P["systems"]):
+                rit = foto.crop((int(cx0), int(S["y0"] * fh), int(cx1), int(S["y1"] * fh)))
+                rit = ImageOps.autocontrast(rit, cutoff=1).resize((la, int((S["y1"] - S["y0"]) * fh * scala)))
+                xs = [int(round((x * fw - cx0) * scala)) for x in S["x"]]
+                extra = None
+                if ns == 0 and P.get("extra"):
+                    e = P["extra"]
+                    extra = ImageOps.autocontrast(foto.crop((int(e[0] * fw), int(e[1] * fh), int(e[2] * fw), int(e[3] * fh))), cutoff=1)
+                    extra = extra.resize((int(extra.width * scala), int(extra.height * scala)))
+                primo = len(lavori)
+                for i, et in enumerate(S["segments"]):
+                    lavori.append((et, max(60, xs[i + 1] - xs[i]), i == 0))
+                righi.append(dict(pag=np_, n=ns, rit=rit, xs=xs, seg=S["segments"], primo=primo, extra=extra))
+        # 2. tutte le battute in una sola passata di LilyPond
+        strisce = incidi_battute(lavori, voci, dita, tmp)
+
+        # 3. impaginazione
+        pagine = []
+        def nuova():
+            p = Image.new("RGB", (W, H), "white")
+            return p, ImageDraw.Draw(p), M
+        pag, d, y = nuova()
+        d.text((M, y), "Messiah, Overture: il manoscritto e l'incisione", font=ft, fill="black"); y += 54
+        if maestro:
+            intro = ["Trascrizione per chitarra del maestro M. Vercesi. Per ogni rigo: sopra il manoscritto, sotto la stessa musica incisa,",
+                     "battuta sotto battuta, con le diteggiature e i segni come sono stati letti. E' una bozza da correggere: dove la",
+                     "lettura e' incerta c'e' un «?», e i segni non capiti sono descritti tra parentesi. Colori: voce alta rossa, voce",
+                     "di mezzo blu, basso verde. Nel Grave manca la seconda volta; la battuta 74 dell'Allegro ha un solo accordo."]
+        else:
+            intro = ["Per ogni rigo: sopra il manoscritto del maestro M. Vercesi, sotto le stesse battute come le abbiamo lette, ognuna",
+                     "larga quanto nella foto (alto rosso, medio blu, basso verde), con il layer di dita e annotazioni (un lettore, non",
+                     "controllato; «?» = incerto). Poi battuta per battuta: «dita» e «lettore 1» sono le note del primo lettore, in inglese;",
+                     "«CORRETTO» e' il secondo lettore. Nessuno ha ancora suonato niente."]
+        for r in intro:
+            d.text((M, y), r, font=fn, fill=(40, 40, 40)); y += 28
+        y += 16
+        for R in righi:
+            sez = R["seg"][0][0]
+            num = [int(re.match(r"\d+", s[1:]).group()) for s in R["seg"]]
+            # striscia incisa: le battute affiancate sotto le loro stanghette
+            alt = strisce[R["primo"]].height
+            tela = Image.new("RGB", (la + 2 * SBORDO_PX, alt), "white")
+            for i in range(len(R["seg"])):
+                b = strisce[R["primo"] + i]
+                pezzo = Image.new("RGB", tela.size, "white")
+                pezzo.paste(b, (R["xs"][i], 0))          # la battuta comincia SBORDO_PX dentro l'immagine
+                tela = ImageChops.darker(tela, pezzo)
+            bb = ImageOps.invert(tela.convert("L")).point(lambda q: 255 if q > 40 else 0).getbbox()
+            alto_y = max(0, (bb[1] if bb else 0) - 24)
+            dn = ImageDraw.Draw(tela)
+            for i, et in enumerate(R["seg"]):
+                dn.text((SBORDO_PX + R["xs"][i] + 4, alto_y), et[1:], font=fsb, fill=(110, 110, 110))
+            striscia = taglia_bianco(tela.crop((SBORDO_PX - min(SBORDO_PX, M - 10), 0, tela.width - SBORDO_PX + min(SBORDO_PX, M - 10), alt)))
+            righe = []
+            if not maestro:
+                for n in sorted(set(num)):
                     L = letture.get((sez, n), {})
                     righe.append((fsb, (0, 0, 0), "Battuta %d" % n))
                     for t in textwrap.wrap("dita: " + L.get("dita", "(niente)"), 170):
@@ -165,38 +230,33 @@ def main():
                         if nota:
                             for t in textwrap.wrap("CORRETTO, %s: %s" % (v.lower(), nota), 165):
                                 righe.append((fsb, (170, 0, 0), "   " + t))
-                avviso = P.get("avvisi", {}).get(i)
-                extra = P.get("extra") if i == 0 else None
-                ex = None
-                if extra:
-                    x0, yy0, x1, yy1 = extra["box"]
-                    ex = ImageOps.autocontrast(foto.crop((fw * x0 // 1000, fh * yy0 // 1000, fw * x1 // 1000, fh * yy1 // 1000)), cutoff=1)
-                    ex = ex.resize((int(ex.width * 0.6), int(ex.height * 0.6)))
-                alt = 40 + rit.height + 10 + inc.height + 12 + 23 * len(righe) + 30 + (30 if avviso else 0) + ((ex.height + 40) if ex else 0)
-                if y + alt > H - M and y > M + 10:
+            ex = R["extra"]
+            blocco = 36 + R["rit"].height + 6 + striscia.height + (23 * min(len(righe), 12) if righe else 0) + 30 + ((ex.height + 36) if ex else 0)
+            if y + blocco > H - M and y > M + 10:
+                pagine.append(pag); pag, d, y = nuova()
+            nome = "%s, rigo %d: %s %d-%d" % (NOMI_PAG[R["pag"]], R["n"] + 1, "Grave" if sez == "G" else "Allegro", min(num), max(num))
+            d.text((M, y), nome, font=fb, fill=(0, 70, 140)); y += 36
+            if ex:
+                d.text((M, y), "In alto a destra, sopra il primo rigo:", font=fs, fill=(40, 40, 40)); y += 24
+                pag.paste(ex, (M, y)); y += ex.height + 12
+            pag.paste(R["rit"], (M, y))
+            y += R["rit"].height + 6
+            pag.paste(striscia, (M - min(SBORDO_PX, M - 10), y)); y += striscia.height + 8
+            for font, col, t in righe:
+                if y + 23 > H - M:
                     pagine.append(pag); pag, d, y = nuova()
-                nome = "%s, rigo %d: %s %d-%d" % (P["nome"], i + 1, "Grave" if sez == "G" else "Allegro", da, a)
-                d.text((M, y), nome, font=fb, fill=(0, 70, 140)); y += 36
-                if ex:
-                    d.text((M, y), extra["testo"], font=fs, fill=(40, 40, 40)); y += 26
-                    pag.paste(ex, (M, y)); y += ex.height + 12
-                if avviso:
-                    d.text((M, y), avviso, font=fsb, fill=(170, 0, 0)); y += 28
-                pag.paste(rit, (M, y)); y += rit.height + 10
-                pag.paste(inc, (M, y)); y += inc.height + 12
-                for font, col, t in righe:
-                    if y + 23 > H - M:
-                        pagine.append(pag); pag, d, y = nuova()
-                    d.text((M, y), t, font=font, fill=col); y += 23
-                y += 10
-                d.line([M, y, W - M, y], fill=(190, 190, 190), width=2); y += 20
-    pagine.append(pag)
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    pagine[0].save(OUT, save_all=True, append_images=pagine[1:], resolution=200, quality=80)
-    print("scritto", OUT, "pagine", len(pagine), "righi", k)
-    if len(sys.argv) > 1:
-        for n in sys.argv[2:]:
-            pagine[int(n) - 1].resize((W // 2, H // 2)).save(os.path.join(sys.argv[1], "cfr-%s.png" % n))
+                d.text((M, y), t, font=font, fill=col); y += 23
+            y += 8
+            d.line([M, y, W - M, y], fill=(190, 190, 190), width=2); y += 22
+        pagine.append(pag)
+    os.makedirs(os.path.dirname(out_pdf), exist_ok=True)
+    pagine[0].save(out_pdf, save_all=True, append_images=pagine[1:], resolution=DPI, quality=82)
+    print("scritto", out_pdf, "pagine", len(pagine), "righi", len(righi), "battute", len(lavori))
+    anteprime = [a for a in sys.argv[1:] if a.isdigit()]
+    cart = [a for a in sys.argv[1:] if os.path.isdir(a)]
+    if cart:
+        for n in anteprime:
+            pagine[int(n) - 1].resize((W // 2, H // 2)).save(os.path.join(cart[0], "cfr-%s%s.png" % ("m" if maestro else "", n)))
 
 
 if __name__ == "__main__":

@@ -42,6 +42,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Confronto col manoscritto: battuta sotto battuta (in corso).**
+  Lo strumento del confronto è riscritto: ogni battuta incisa è larga quanto la
+  battuta nella foto e sta sotto di lei, e c'è una **versione pulita per il
+  maestro**, senza le note dei lettori. **Stato provvisorio**: le posizioni di
+  righi e stanghette in `geometria.json` sono per ora a intervalli uguali, non
+  misurate; la misura sulle pagine è in corso. Il PDF per il maestro che c'è
+  adesso **non è ancora allineato e non va condiviso**.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Script | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) (`--maestro` per la versione pulita) |
+  | Misure (provvisorie) | [`geometria.json`](brani/messiah-overture/fonti/manoscritto/geometria.json) |
+  | PDF per il maestro (provvisorio) | [`docs/revisione/messiah-manoscritto-per-il-maestro.pdf`](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) |
 - **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
   Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
   cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»
@@ -53,13 +66,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   sola; in tre accordi è cerchiata una nota sola e noi cerchiamo l'accordo.
   Restano a parole i segni senza equivalente o non capiti (frecce, cerchi
   tratteggiati, il segno dopo il Grave 12, «4 — 4 — 4» alla 80, e altri).
-
-  | Che cosa | Dove |
-  |---|---|
-  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | Che cosa resta a parole, e perché | [`pagine 1–2`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-1-2.txt), [`pagine 3–4`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-3-4.txt) |
-  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | Tabella dei segni | [`docs/segni-chitarra.md`](docs/segni-chitarra.md) |
 - **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
   Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
   (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino
@@ -115,15 +121,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   non collocati è elencata a parte. **Le pagine 3–4 (Allegro 40–85) sono ancora
   in lettura: lì il layer è vuoto.** Per poter attaccare i segni, la nota in più
   della battuta 17 è stata scritta nell'accordo dell'alto.
-- **2026-11-30 · Messiah: PDF di confronto col manoscritto.** Un solo PDF, 15
-  pagine: per ognuno dei 30 righi il ritaglio della pagina a matita, sotto le
-  stesse battute come le abbiamo lette (altezza scritta, tre voci a colori), e
-  per ogni battuta le diteggiature e le parole lette, le osservazioni del primo
-  lettore e le correzioni del secondo. **Le diteggiature sono trascritte a
-  parole, non ancora incise**; le note dei lettori sono in inglese. Le fasce
-  dei righi sono misurate a mano: qualche ritaglio può tagliare un segno ai
-  bordi. In testa alla pagina 2 del manoscritto si legge anche un'annotazione
-  con due nomi (sembra «Tilmann Hopstock, David Russell»), non interpretata.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
