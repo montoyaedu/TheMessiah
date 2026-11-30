@@ -115,7 +115,7 @@ def incidi_battute(lavori, voci, dita, tmp):
                       "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s "
                       "\\voce \"b%s%s\" %s }" % (ordine[v], tempo, n, colori[v], colori[v], colori[v], lettere(k), v, fine))
         ly.append(">> \\layout { line-width = %.2f\\mm ragged-right = ##f ragged-last = ##f" % mm(px))
-        ly.append("  \\context { \\Score \\omit BarNumber"
+        ly.append("  \\context { \\Score \\omit BarNumber \\override TextScript.extra-spacing-width = #'(+inf.0 . -inf.0)"
                   " \\override SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/8) } } }")
         ly.append("\\pageBreak")
     f = os.path.join(tmp, "battute.ly"); open(f, "w", encoding="utf-8").write("\n".join(ly[:-1]) + "\n")
