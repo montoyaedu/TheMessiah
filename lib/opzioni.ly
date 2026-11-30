@@ -154,6 +154,30 @@ seIntavolatura =
                      (ly:music-property ev 'elements)))
        (set! (ly:music-property ev 'articulations) '())))
 
+% ---------------------------------------------------------------------
+% Caratteri per i segni di diteggiatura scritti come \markup (letture
+% incerte, segni tra i righi), perche' abbiano lo stesso aspetto di quelli
+% standard di LilyPond:
+%   \dito "3"  \dito "3?"   cifra nel carattere delle diteggiature; il "?"
+%                           (lettura incerta) piccolo accanto
+%   \destra "p"             lettera della mano destra (p i m a)
+%   \trillo ""  \trillo "?" il segno di trillo
+#(define-markup-command (dito layout props s) (string?)
+   (let* ((incerto (and (> (string-length s) 0)
+                        (char=? (string-ref s (1- (string-length s))) #\?)))
+          (cifra (if incerto (substring s 0 (1- (string-length s))) s)))
+     (interpret-markup layout props
+       (if incerto
+           (markup #:finger cifra #:hspace 0.1 #:fontsize -4 #:italic "?")
+           (markup #:finger cifra)))))
+#(define-markup-command (destra layout props s) (string?)
+   (interpret-markup layout props (markup #:fontsize -2 #:italic s)))
+#(define-markup-command (trillo layout props s) (string?)
+   (interpret-markup layout props
+     (if (string=? s "")
+         (markup #:musicglyph "scripts.trill")
+         (markup #:musicglyph "scripts.trill" #:hspace 0.2 #:fontsize -4 #:italic s))))
+
 % Dito scritto a sinistra o a destra della nota, come nei manoscritti:
 % nel layer si scrive  s4\sx 3  (a sinistra)  oppure  s4\dx 3  (a destra).
 % Sopra e sotto si ottengono con  s4^3  e  s4_3 .

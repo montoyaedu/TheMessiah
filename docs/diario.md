@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-29 · Messiah, Overture: prima lettura dell'intero manoscritto.**
+  Le quattro pagine sono trascritte in tre voci: Grave 1–12 e Allegro 1–85
+  (pagina 2: 1–39; pagina 3: 40–74; pagina 4: 75–85). **Lette da un solo
+  lettore per pagina; il controllo indipendente è in corso: non è ancora una
+  versione di cui fidarsi.** Battute dubbie: Grave 5, 7, 8, 12; Allegro 11, 26,
+  30, 39, 45, 58, 60, 61, 63, 64, 69, 71–73. Nel manoscritto manca la seconda
+  volta del Grave (battuta 13) e la 74 dell'Allegro è un solo accordo. Per le
+  battute 40–74 non abbiamo ancora l'originale di Händel con cui confrontare.
+  Le edizioni esistenti (bozze dalle parti d'arco) non sono state toccate.
 - **2026-11-29 · Messiah, Overture: ritrovato il manoscritto completo.** Nelle
   fonti ci sono ora le quattro pagine del manoscritto del maestro M. Vercesi
   (Grave; Allegro in tre pagine, fino all'accordo finale). **Niente è ancora

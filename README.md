@@ -42,6 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
+  del manoscritto una parte dei segni era scritta come diteggiatura standard e
+  una parte come testo libero (le letture incerte, i segni tra i righi), con
+  caratteri diversi. Ora le cifre delle dita usano sempre il carattere delle
+  diteggiature, anche con il «?»; le lettere p i m a hanno un carattere loro;
+  «TR» è inciso con il **segno di trillo**; la «o» del manoscritto (corda a
+  vuoto) è incisa come 0. Le parole del maestro restano in tondo come sono
+  scritte; le nostre descrizioni tra parentesi in corsivo. *Cambia solo
+  l'aspetto: nessuna lettura è stata rivista.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Comandi `\dito`, `\destra`, `\trillo` | [`lib/opzioni.ly`](lib/opzioni.ly) |
+  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
+  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-11-30 · Messiah, manoscritto: posizione dei segni, legature, gambi.**
   Il layer ora tiene il **lato** di circa 330 dita come sulla pagina (27 restano
   neutre, quasi tutte in accordi con cifre su lati diversi), **8 archi di
@@ -54,13 +69,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   **Da decidere sulle note**: cinque archi sembrano legature di valore che
   mancano (Allegro 20→21, 27, 62→63, 66→67, 69→70) e sei punti sono segnati
   «voce da rivedere» (Grave 11; Allegro 9, 17–18, 58, 66, 78).
-
-  | Che cosa | Dove |
-  |---|---|
-  | Layer (dita, lati, archi, gambi) | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | Segni non collocati, archi e voci da rivedere | [`pagine 1–2`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-1-2.txt), [`pagine 3–4`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-3-4.txt) |
-  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-30 · Diteggiature: posizione come nel manoscritto.** Nella libreria
   comune ci sono ora i comandi per mettere un dito **a sinistra o a destra**
   della nota (`\sx`, `\dx`; per gli accordi `\ditaSx`, `\ditaDx`), oltre a sopra
@@ -114,15 +122,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   11; Allegro 10 (do o do♯), 18, 24, 31. **Non davvero controllate**: Grave 8
   (medio), 9, 12; Allegro 11 (quarto tempo); le diteggiature. Le pagine 3–4
   aspettano ancora il loro controllo.
-- **2026-11-29 · Messiah, Overture: prima lettura dell'intero manoscritto.**
-  Le quattro pagine sono trascritte in tre voci: Grave 1–12 e Allegro 1–85
-  (pagina 2: 1–39; pagina 3: 40–74; pagina 4: 75–85). **Lette da un solo
-  lettore per pagina; il controllo indipendente è in corso: non è ancora una
-  versione di cui fidarsi.** Battute dubbie: Grave 5, 7, 8, 12; Allegro 11, 26,
-  30, 39, 45, 58, 60, 61, 63, 64, 69, 71–73. Nel manoscritto manca la seconda
-  volta del Grave (battuta 13) e la 74 dell'Allegro è un solo accordo. Per le
-  battute 40–74 non abbiamo ancora l'originale di Händel con cui confrontare.
-  Le edizioni esistenti (bozze dalle parti d'arco) non sono state toccate.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
