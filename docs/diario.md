@@ -3,6 +3,9 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · README: perché l'RV 93 è difficile.** Corretta la
+  spiegazione: le voci si pestano i piedi (anche sul rigo) e il nodo sono i
+  bassi veloci con il pollice, non l'estensione. *Solo testo.*
 - **2026-11-27 · README: il tempo, il sacrificio e la fermata.** Scritto il
   principio che guida le riduzioni: tempo più lento (soprattutto RV 93, primo
   movimento, e Overture dell'Elijah), note sacrificate, un effetto al posto
