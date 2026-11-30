@@ -77,3 +77,39 @@ interpretati;  s4 (49-51) media (pochi segni);  s5 (52-54) media: 53-54 buone, 5
 s7 (58-60) alta per VII e II, media per la 60;  s8 (61b-64) media;  s9 (65-68) medio-alta (66 e 67 1o tempo dubbie);
 s10 (69-71) alta per le cifre, media per le lettere p-i-m-a;  s11 (72-74) media: lettere "p" chiare, cifre della 72 dubbie.
 Pagina 4:  s1 (75-77) alta;  s2 (78-80) medio-alta;  s3 (81-84) alta (83 4o tempo media);  s4 (85) nessun segno.
+
+SECONDO PASSAGGIO: LATO E ORIENTAMENTO DEI SEGNI, LEGATURE, GAMBI
+Lato delle dita (riletto sui ritagli ingranditi per tutte le battute): ^N / _N = sopra / sotto la testa, \sx / \dx = a sinistra /
+a destra; per una cifra in diagonale ho scelto il lato piu' vicino (scelta mia, approssimata). Negli accordi \ditaSx / \ditaDx.
+Rimaste NEUTRE (-N) perche' la foto non permette di dire il lato o perche' le cifre stanno su lati diversi dello stesso accordo:
+- A55 basso lad (2); A69 basso sol (3); A67 accordo <mi'' la'' do'''> (4 a sinistra, 2 in alto a destra, 3 sotto: lati misti);
+  A70 <mi' si'> (3 sopra, 2 sotto a destra); A75 <si' mi''> (4 a sinistra, 2 a destra); A80 <sold mi'> (1 a sinistra, 3 sotto a
+  destra); A81 <do' mi'> e A83 <sol mi'> (2 a sinistra, 3 sotto a destra); A82 ultimo accordo dell'alto <fad' si'> (2 e o).
+Parole, lettere e parentesi: le quadre di barre' e i segni scritti a sinistra della nota sono spostati a sinistra con \translate
+(approssimato: nel manoscritto la quadra abbraccia l'accordo in verticale, qui e' solo un "[" sopra il rigo). "VII" e "II" stanno
+nel manoscritto fra i sistemi 6 e 7, sopra-sinistra della quadra: resi "VII [" e "II [" sopra il rigo. Non ho visto scritte
+inclinate in modo netto: nessun \rotate. Trattini di dito guida resi con "—" (A44, A56, A80, A82, A83); quelli di A55 e A75 solo qui.
+Collocazioni APPROSSIMATE nel PDF di prova: "1 0 2" (A52: sta fra i sistemi, qui sopra l'8o ottavo); "3 m p" e "a" (A69: stanno
+sotto il rigo fra i sistemi 10 e 11); "4 — 4 — 4" (A80: LilyPond li sfalsa in verticale); il 3 cerchiato cancellato (A55: reso
+con cerchio + "(cancellato)", senza il tratto); "(linea con uncino)" di A74 e "↓→" di A73 sono descrizioni, non disegni;
+il 4 cerchiato di A84 nel manoscritto sta SOTTO il rigo, a sinistra della nota: qui e' lasciato sopra (\4), perche' messo sotto (_\4) finisce sovrapposto alla testa nel PDF di prova.
+
+LEGATURE (archi). Codificata UNA sola: A73 alto, arco sotto dal 2o al 4o ottavo (do''-si'-do''), disegnato fra le due "a" della
+mano destra: potrebbe essere un segno legato alle lettere piu' che una legatura di frase (incerto).
+Archi NON codificati:
+- legature di valore che le note non hanno (da decidere): A62->63 grande arco sotto il rigo dalla minima si del basso verso la
+  battuta 63 (si2 -> si4?); A66->67 trattino/arco dall'ultimo mi''8 al mi''4 seguente; A69->70 arco sopra la stanghetta
+  (mi''4 -> mi''2).
+- A60: arco sotto il basso fra 3o e 4o tempo e arco dall'ultimo mi' oltre la stanghetta: estremi non chiari.
+- A62: arco sotto la fine della battuta (forse lo stesso arco del basso di cui sopra).
+- A63: "( ^ )" a matita sotto il rigo a fine battuta; A74: archetto sopra la testa del si basso; A43: archetto/"^" fra 6o e 7o ottavo.
+- Gli archi di A40->41 (basso), A41 (sol''), A46->47, A76->77, A78 sono legature di valore gia' presenti nelle note.
+
+GAMBI. Segnati solo i casi netti in cui il medio ha il gambo (o la travatura) IN GIU' nel manoscritto: A45 la'2; A47 si'2.;
+A65 la'4 la'4; A68 fad''2 e mi''2; A69 red''2; A71 tutta la battuta (travature sotto); A72 seconda meta' (re' sol' fad' sol');
+A78 prima meta' (la' la' sold' la'). Alto e basso: nessuna differenza netta trovata.
+Non segnati, da rivedere:
+- A64 la'2 del medio e A70 red''2 dell'alto: gambo probabilmente in giu', non abbastanza chiaro.
+- "voce da rivedere": A58 gli accordi <si' mi''> del medio e A66 il primo <sol' si'> sembrano su un unico gambo in giu' col basso;
+  A78 <mi' si'>2 del medio sta sullo stesso gambo del sold basso.
+- Molti gambi delle note interne di un quarto non si distinguono a questa risoluzione: NON controllati uno per uno.

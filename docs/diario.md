@@ -3,6 +3,12 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-29 · Messiah, Overture: ritrovato il manoscritto completo.** Nelle
+  fonti ci sono ora le quattro pagine del manoscritto del maestro M. Vercesi
+  (Grave; Allegro in tre pagine, fino all'accordo finale). **Niente è ancora
+  trascritto da queste pagine**: la lettura è in corso, due lettori separati,
+  poi servirà il controllo indipendente. Nella radice del repository sono
+  arrivati anche tre PDF della prima versione del 2023, non ancora sistemati.
 - **2026-11-27 · Licenze decise.** Riduzioni scritte qui e testi: **CC BY-SA
   4.0**; codice: MIT (com'era); fonti: pubblico dominio. La cartella
   dell'Overture del Messiah resta **a diritti riservati del maestro M.

@@ -6,13 +6,60 @@ Convenzioni usate nei markup: "o" = lo zero/cerchietto di corda a vuoto quando n
 "[" = parentesi quadra disegnata a sinistra dell'accordo (piccolo barre'?); "(nota cerchiata)" = testa di nota
 dentro un cerchio a matita (significato non chiaro: non e' un numero di corda; forse nota tenuta / stessa nota ribattuta).
 
-AVVISO SULLA PROVA: msAllegroBasso da A18 in poi NON si puo' verificare. In lib/opzioni.ly la funzione "foglie"
-mette in fila i due rami del costrutto simultaneo di A17 basso (s2 << {r8 sol8 la8 si8} \\ {sol'2} >> conta 3/2
-invece di 1), quindi da A18 tutti gli istanti del basso risultano spostati di una minima: nel PDF di prova i segni
-del basso A18-A39 cadono due quarti PRIMA (es. la "p" di A26 terzo tempo esce sul primo) o danno
-"nessuna nota in questo istante" (13 avvisi: A18 x2, A20, A21, A22, A24 x2, A25, A28, A30, A31, A32, A38; gli altri segni del basso cadono su una nota sbagliata senza avviso).
-Le righe "basso:" qui sopra hanno il ritmo giusto (uguale a manoscritto.ly); non ho aggirato il difetto.
-Lo stesso spostamento colpira' il basso di A40-85.
+SECONDO PASSAGGIO (lato dei segni, legature, gambi) - sempre un solo lettore, non controllato.
+Prova: compilazione pulita (solo i due "unterminated tie" attesi). Il vecchio spostamento del basso da A18 non c'e' piu'.
+LATO DELLE DITA: ^N/_N = sopra/sotto, \sx/\dx = a sinistra/destra della testa, come sulla pagina; per le cifre in
+diagonale ho preso il lato piu' vicino. Sono rimasti NEUTRI (-N), perche' nell'accordo le cifre stanno su lati diversi
+e il comando vale per tutto l'accordo: G2 basso <sol mi'> (1 a sinistra del mi', 3 a destra-sotto del sol);
+G4 2o accordo (3 a sinistra del red'', 2 a destra-sotto del si'); G7 medio <fad' la'> (2 a sinistra, 4 a destra);
+A19 primo accordo (4 a sinistra del sol'', 3 a destra del re''); A38 medio <fad' re''> (1 a sinistra del re'',
+2 sotto a destra del fad').
+APPROSSIMAZIONI DI POSIZIONE:
+- Molte cifre della voce alta/media stanno, nel manoscritto, subito SOTTO la testa, dentro il rigo; "_N" le manda
+  sotto tutto il rigo (A4, A14-A17, A23, A28-A30, A35...). Dove cosi' finivano accanto al basso ho usato il lato
+  diagonale piu' vicino (G5 la'' "4": \dx).
+- G2 "o": sulla pagina e' a SINISTRA dell'accordo, all'altezza del sol'; qui e' sotto il rigo. G4 "3" del 3o tempo:
+  sulla pagina a destra del re'' (nota di mezzo), qui sotto il rigo. G4 "4?": a sinistra del si''.
+- "BARRE / 5 CORDE": due righe nel margine alto a destra, dentro un cerchio (non reso), la freccia sale dal segno
+  ad arco; qui e' sopra il 2o accordo di G4. "BARRE' / A CERNIERA": due righe sotto l'inizio del rigo 2, a sinistra
+  della nota, unite al do' da una linea con punta di freccia (linea non resa). "STOP AL / POLLICE": due righe sotto
+  il rigo 3, freccia in giu' dal secondo mi. Tutte le scritte sono in stampatello, quasi orizzontali: nessuna
+  rotazione applicata (non ho visto inclinazioni nette).
+- "TILMANN HOPSTOCK, DAVID RUSSELL": in testa alla pagina 2, da sinistra (sopra la chiave) fino a prima del "TR" di A2.
+  Il layer non accetta segni sull'istante della pausa iniziale (da' "nessuna nota in questo istante"): la scritta e'
+  appesa alla prima nota di A1 e spostata a sinistra con \hspace, cosi' parte dall'inizio del rigo.
+- Abbreviazioni usate per non impilare i testi: "(cerch.)" = testa di nota cerchiata; "(arco)" = segno ad arco con asta.
+- "IV POS", "II", gli asterischi e le parentesi "[" sono al loro posto solo in orizzontale (sopra/sotto la nota giusta).
+LEGATURE (archi) codificate: 7.
+- G5 la''->sol'' (arco sotto, corto: media sicurezza).
+- A14: quattro archetti a coppie di crome: la'-si' (sopra), sol'-la' (sotto), fad'-si' (sopra), la'-si' (sopra).
+- A15 medio: arco lungo sotto le tre crome d'entrata sol'-la'-si' (arriva alla stanghetta: forse prosegue al do'' di A16).
+- A19->A20: arco sotto che parte tra la'' e sol'' (ultime crome di A19), passa a capo e arriva al la'' di A20:
+  l'ho fatto partire dal sol'' (inizio incerto).
+Archi NON codificati (estremi incerti o voci diverse):
+- A4: tre archetti spezzati/tratteggiati sopra le crome (sopra il si'' , tra la'' e fad'', tra fad'' e si''/la'').
+- A13: archetto sotto fad'-sol' finali che arriva alla stanghetta. A15: due archetti sopra la' e si' d'entrata.
+- A16: due archetti sopra le prime tre crome (do''-re'', re''-si'?). A26: arco grande a quarto di cerchio dalla 2a
+  alla 4a croma. A29: arco sopra tra il 4o e il 5o ottavo. A27->A28: arco che scende dall'ultimo sol'' verso il mi''.
+  A36: linea sottile sotto la seconda meta' della battuta.
+Legature DI VALORE disegnate che le note non hanno (non codificate): A20->A21 re''-re'' (arco sopra, attraverso la
+stanghetta); A27 tra gli accordi <si' red''> del 2o e 3o tempo (arco sotto).
+GAMBI: 25 passaggi (righe di voce) con direzione diversa dal nostro default.
+- A1-A4 alto: tutto con gambi in giu' (voce sola). A5: sol'' e mi'' in giu', si''2 in su; medio in giu'.
+  A6, A7, A8 medio: in giu' (due voci, quella sotto ha i gambi in giu').
+- A14: la'-si' iniziali travati sotto (gambi in giu'), poi sol'-la' e le quattro crome seguenti travate sopra.
+- A15 alto: mi' fad' travati sotto e sol'2 col gambo in giu'. A16 medio: sol'2 e fad'2 in giu'.
+- A17 medio: accordo <sol' si'> e si'-la' (travati sotto) in giu'. A18 medio: le quattro crome e il do'' in giu'
+  (gambi in comune con il basso), la' in su. A19 medio: <sol' re''>2 in giu'. A20 medio: tutto in giu'.
+- A28, A29 medio: minime/semiminime in giu', unite al basso. A30 medio: in giu'. A31 medio: re''2 e re''4 in giu'.
+  A32 medio: le sei crome in giu' (travatura sotto). A37: si''4 del 3o tempo e la''-sol'' (travati sotto) in giu';
+  medio <sol' si'>2 in giu' col re'. A38 medio: do''-si' travati sotto.
+- G11 medio: la' col gambo in giu', unito da un tratto a "L" alla croma seguente (voce da rivedere: forse due crome travate).
+Gambi NON determinati: nelle battute fitte a tre voci (G8, G12, A9-A13, A21-A26, A33-A36) il medio condivide spesso
+il gambo con l'alto o col basso e dalla foto non lo distinguo: lasciato il default. Grave: alto in su e basso in giu'
+come il nostro default, salvo G11.
+Voce da rivedere: A9 primo tempo, red'' (medio) e si' (alto, 2a croma) sembrano uniti da una travatura sotto;
+A17/A18: le crome del medio hanno gambi in giu' che scendono fino alla travatura del basso (scritte come bicordi col basso).
 
 SEGNI NON ATTACCATI A UNA NOTA
 - Pag. 2, in testa, a matita in stampatello: "TILMANN HOPSTOCK, DAVID RUSSELL" (nomi di chitarristi; messo su A1).
