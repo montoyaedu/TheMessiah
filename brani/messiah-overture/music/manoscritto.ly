@@ -144,7 +144,7 @@ msAllegroAlto = {
     %16
     do''8 re''8 si'8 do''8 la'8 re''8 do''8 re''8 |
     %17
-    s4 re''4 sol''2~ |
+    s4 re''4 <sol' sol''~>2 |   % 2o lettore: sul terzo tempo c'e' anche un sol' di meta' (nel manoscritto col gambo in giu'; qui scritto nell'accordo dell'alto)
     %18
     sol''2 fad''2 |
     %19
@@ -494,7 +494,7 @@ msAllegroBasso = {
     %16
     s1 |
     %17
-    s2 << { r8 sol8 la8 si8 } \\ { sol'2 } >> |   % 2o lettore: sul terzo tempo c'e' anche un sol' di meta', che mancava
+    s2 r8 sol8 la8 si8 |
     %18
     do'8 re'8 si8 do'8 la8 re'8 do'8 re'8 |
     %19

@@ -42,6 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Messiah, manoscritto: layer delle diteggiature, pagine 1–2.**
+  Dita, barré, parole e segni a matita del Grave e dell'Allegro 1–39 sono ora
+  un layer (`dita/manoscritto.ly`) inciso sulle note, nella bozza e nel PDF di
+  confronto. **Letti da un solo lettore, non controllati**; «?» dove incerti;
+  i segni non interpretati sono descritti tra parentesi; una decina di segni
+  non collocati è elencata a parte. **Le pagine 3–4 (Allegro 40–85) sono ancora
+  in lettura: lì il layer è vuoto.** Per poter attaccare i segni, la nota in più
+  della battuta 17 è stata scritta nell'accordo dell'alto.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Layer delle diteggiature | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
+  | Segni non collocati | [`segni-non-collocati-pagine-1-2.txt`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-1-2.txt) |
+  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
+  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-30 · Messiah: PDF di confronto col manoscritto.** Un solo PDF, 15
   pagine: per ognuno dei 30 righi il ritaglio della pagina a matita, sotto le
   stesse battute come le abbiamo lette (altezza scritta, tre voci a colori), e
@@ -51,13 +66,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   dei righi sono misurate a mano: qualche ritaglio può tagliare un segno ai
   bordi. In testa alla pagina 2 del manoscritto si legge anche un'annotazione
   con due nomi (sembra «Tilmann Hopstock, David Russell»), non interpretata.
-
-  | Che cosa | Dove |
-  |---|---|
-  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | Script che lo genera | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
-  | Sorgente delle note | [`brani/messiah-overture/music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | Fonte | [`brani/messiah-overture/fonti/manoscritto/`](brani/messiah-overture/fonti/manoscritto) |
 - **2026-11-29 · Messiah, manoscritto: controllo delle pagine 3–4.** Mappa
   confermata (Allegro 40–74 e 75–85; la 61 è divisa tra due righi; la 74 è un
   accordo di un quarto, poi vuoto fino alla stanghetta). La pagina 4 non ha
@@ -102,13 +110,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   fuori dal repository.** Le licenze di partiture e testi sono solo una
   *proposta*; la trascrizione del maestro M. Vercesi resta a diritti riservati
   finché non decide lui.
-- **2026-11-27 · Vivaldi RV 93, primo movimento: controllo del secondo lettore.**
-  Un lettore indipendente ha confrontato le 51 battute con l'autografo: la
-  lettura regge, con **quattro correzioni** applicate (40: levare dei violini;
-  42: basso; 10: ultimo ottavo del violino II; 8–9: do naturale nel basso,
-  *dedotto*). **Non coperto**: 18 battute viste solo a medio ingrandimento, le
-  legature, e nessuna prova sullo strumento. **Indecidibili sulla scansione**:
-  26 (violino II), 35, 45 e 49 (liuto).
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

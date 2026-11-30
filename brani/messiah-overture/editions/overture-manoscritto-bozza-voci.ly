@@ -4,6 +4,7 @@
 
 \include "../../../impaginazioni/classica.ly"
 coloriVoci = ##t
+\include "../dita/manoscritto.ly"
 \include "../brano.ly"
 
 \header {

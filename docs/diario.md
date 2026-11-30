@@ -3,6 +3,13 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · Vivaldi RV 93, primo movimento: controllo del secondo lettore.**
+  Un lettore indipendente ha confrontato le 51 battute con l'autografo: la
+  lettura regge, con **quattro correzioni** applicate (40: levare dei violini;
+  42: basso; 10: ultimo ottavo del violino II; 8–9: do naturale nel basso,
+  *dedotto*). **Non coperto**: 18 battute viste solo a medio ingrandimento, le
+  legature, e nessuna prova sullo strumento. **Indecidibili sulla scansione**:
+  26 (violino II), 35, 45 e 49 (liuto).
 - **2026-11-27 · README: perché l'RV 93 è difficile.** Corretta la
   spiegazione: le voci si pestano i piedi (anche sul rigo) e il nodo sono i
   bassi veloci con il pollice, non l'estensione. *Solo testo.*

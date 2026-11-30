@@ -1,0 +1,94 @@
+=== NOTE ===
+Lettura di un solo lettore (pagine 1 e 2 del manoscritto), NON ancora controllata da un lettore indipendente.
+Tutto quello che e' scritto come dito (-N) e' LETTO sulla pagina; i "?" sono letture o attribuzioni dubbie;
+niente e' dedotto, salvo dove e' detto. Nessun numero di corda cerchiato trovato: i cerchi racchiudono teste di nota.
+Convenzioni usate nei markup: "o" = lo zero/cerchietto di corda a vuoto quando non so a quale nota dell'accordo va;
+"[" = parentesi quadra disegnata a sinistra dell'accordo (piccolo barre'?); "(nota cerchiata)" = testa di nota
+dentro un cerchio a matita (significato non chiaro: non e' un numero di corda; forse nota tenuta / stessa nota ribattuta).
+
+AVVISO SULLA PROVA: msAllegroBasso da A18 in poi NON si puo' verificare. In lib/opzioni.ly la funzione "foglie"
+mette in fila i due rami del costrutto simultaneo di A17 basso (s2 << {r8 sol8 la8 si8} \\ {sol'2} >> conta 3/2
+invece di 1), quindi da A18 tutti gli istanti del basso risultano spostati di una minima: nel PDF di prova i segni
+del basso A18-A39 cadono due quarti PRIMA (es. la "p" di A26 terzo tempo esce sul primo) o danno
+"nessuna nota in questo istante" (13 avvisi: A18 x2, A20, A21, A22, A24 x2, A25, A28, A30, A31, A32, A38; gli altri segni del basso cadono su una nota sbagliata senza avviso).
+Le righe "basso:" qui sopra hanno il ritmo giusto (uguale a manoscritto.ly); non ho aggirato il difetto.
+Lo stesso spostamento colpira' il basso di A40-85.
+
+SEGNI NON ATTACCATI A UNA NOTA
+- Pag. 2, in testa, a matita in stampatello: "TILMANN HOPSTOCK, DAVID RUSSELL" (nomi di chitarristi; messo su A1).
+- Pag. 1, margine alto a destra, dentro un cerchio: "BARRE 5 CORDE"; una freccia vi arriva dal segno ad arco sopra
+  il 2o accordo di G4. Un asterisco grande sta sopra la stanghetta G3/G4, accanto a un identico segno ad arco
+  sopra l'ultimo accordo di G3. Il "segno ad arco con asta" (un arco tipo corona con un tratto verticale in mezzo)
+  lo interpreto come segno di barre' (dedotto dalla freccia), non come corona.
+- Asterischi: G3/G4 (sopra), G11 (grande, sotto il rigo, con una linea orizzontale, circa sotto il 3o tempo),
+  tra i righi 6 e 7 dell'Allegro (sotto la fine di A19 = sopra il 2o tempo di A23: l'ho messo su A23, accordo
+  si-re-fad con "II", per analogia con gli altri che stanno su accordi di si con barre'; il primo lettore lo dava ad A19).
+  Margine sinistro del rigo 9 (A27): cerchio con asterisco, cancellato con una X. Margine sinistro del rigo 10 (A30):
+  cerchio con asterisco, leggero, non cancellato. Probabile rimando comune ("BARRE 5 CORDE"?): non verificato.
+- G1: sotto il "2 3" del secondo accordo c'e' un segno a freccia/"k" rivolto in su (verso G1 o testa di freccia dal
+  la'' di G5?): non interpretato.
+- G5-G6: tre "a" minuscole sotto il rigo: sotto l'ultima croma di G5, sotto la stanghetta G5/G6 (non codificata),
+  sotto il re' di G6 (questa sottolineata). Lettera chiara, senso non chiaro (anulare? o legate a "BARRE' A CERNIERA").
+- G6: dopo il primo accordo due piccoli zigzag sul rigo (punti di valore mal scritti? pausa?): non codificati.
+- G8, 4o tempo: accanto a una nota aggiunta molto grave (tre tagli e una testa sotto: mi/fa?), non presente nella
+  trascrizione, c'e' un "1" e sotto un altro segno (1 o 4): l'ho messo come "1?" sul re' del basso.
+  Margine destro di G8: piccola diade con "2" e "3" impilati (appunto a margine): non codificata.
+- G12: dopo la doppia stanghetta, in alto a destra: tratto obliquo con punta di freccia che sale verso un ricciolo
+  simile a una "a" corsiva / alfa; a sinistra un piccolo segno tipo "1" o "4". Significato ignoto (rimando? ripresa?).
+- Tra i righi 3 e 4 dell'Allegro, sopra la freccia del "4" di A11: una "i" minuscola (indice m.d.?) (messa nel markup).
+- "IV POS" (IV sopra- e sottolineato): scritto tra i righi 4 e 5, sopra la 3a-4a croma di A14 e sotto il 2o tempo
+  di A11. L'ho dato ad A14 perche' le dita di A14 (la'=4, fad'=1, red' basso=3) sono da IV posizione (deduzione).
+- A4: archi tratteggiati (legature) sopra le prime crome e un trattino curvo tra fad'' e si'': non codificati.
+- A9: tra il "2" del sol e il fad del basso c'e' un trattino (forse scivolamento del dito 2, forse taglio addizionale).
+- A10-A11: "2 —" dopo il mi' cerchiato di A10 e "— 2" prima del mi' cerchiato di A11: dito 2 tenuto/guida.
+  A11: anche un grande cerchio tratteggiato leggero intorno alle note del 3o tempo e mezzo.
+- A15: sotto il si' (ultima croma) una testa bianca sul rigo del sol' con trattini ai lati: la leggo come il sol'
+  tenuto riscritto, non come "o"; non codificata. A14: sotto il sol' (3a croma) un "4" barrato e sotto "o".
+- A18: dopo il fad'' un grosso segno tipo bequadro in cerchio tratteggiato (alterazione, non diteggiatura).
+- A20, 4o tempo: un piccolo segno tipo "2"/"ɔ" a sinistra del sol' (non codificato).
+- A22: il "3" sotto il primo tempo e' secondo me una pausa di semiminima (stessa forma della pausa di A1), non un dito.
+  Idem forse lo "3?" sotto il 3o tempo di A26.
+- A23: dopo l'ultima nota un tratto a "L" (fine rigo). A29: sotto il 1o tempo un segno "≠" (tagli cancellati?) e,
+  sotto il 4o si'', un debole "II"/"π" (cancellato?): non codificati.
+- A30: all'inizio una testa di nota scarabocchiata/annerita a sinistra del si'. Il "3" sopra il 3o ottavo sta dentro
+  la travatura (dito? sul si'' o sul do'''). Al 3o tempo "p" e "3" stanno a sinistra della travatura delle crome interne.
+- A39: debole parentesi quadra prima dell'accordo del 2o tempo (accanto al bequadro): incerta.
+
+ATTRIBUZIONI DA CONTROLLARE (cifra letta bene, nota incerta)
+- G1 "2 3" sotto il 2o accordo (2 sopra, 3 sotto; non so a quali note); "1" di G1 primo tempo: tra si e mi grave (dato al si).
+- G2 "o" a sinistra dell'accordo del 3o tempo, all'altezza del sol' (corda a vuoto: si'? sol?); "4" = sol''.
+- G4: "3" e "2" del 2o accordo = red'' e si'; "3" del 3o tempo = re''; ultimo accordo: segno tipo "9"/"4"/"a" accanto al si''.
+- G8: "1" a sinistra del si' (alto) e "4" sotto il red' (basso): potrebbe essere l'inverso (1 = red', 4 = si').
+- G9 "TR?": due lettere tipo "TR" o "π" sopra l'accordo del 3o tempo (poco chiare).
+- G10: "1" tra il secondo mi e il re' del basso (dato al re' con "?"); "2 3" finali = fad' (alto) e re' (basso).
+- G11 ultimo accordo: "o" (si' a vuoto?), "3" (red'), forse un piccolissimo "1" accanto al fad' (non codificato),
+  "4" (dato al si del basso); "[ 2" con un secondo "2" sbavato sotto: parentesi tra il 3o tempo e l'ultimo accordo.
+- G12: "p" in fondo al gambo di ogni nota del basso (la prima e' solo un tratto spesso: "p?"); "o" e "a" presso il sol
+  (il sol grave non e' una corda a vuoto: "o?" forse altro); "1?" nel rigo presso do#''.
+- A4: 3-4-1-3 scritti a destra dei gambi delle ultime quattro crome.
+- A11: "1" tra il la del basso e il 2o tempo (dato al la); "3" a sinistra del 4o tempo (dato al fad');
+  "4" con freccia in giu' sopra l'ultima croma e "1" grosso sul mi' (cambio 4->1? letto, non capito).
+- A16: i "4" sotto do''/re''/do'' sono chiusi in alto (potrebbero essere "9"/"1" mal fatti; il primo e' minuscolo);
+  "1?" e "2?" del secondo mezzo sono molto leggeri.
+- A19: "4" tra si'' e la'' (dato al la''); "4" a destra del si' del 2o tempo (potrebbe essere del re'' cerchiato).
+- A21: 3o tempo, sotto il do'': una testa/zero aperta e un "2" (ho messo "2?" sul do'' e "o?" sul la del basso,
+  come il primo lettore); "p" sotto l'accordo del 2o tempo.
+- A23: "2" e "3" del 2o accordo sono deboli, dentro un cerchio tratteggiato (forse cancellati).
+- A24: accanto al si del basso (2o tempo) un "2" a sinistra e un "4" sotto.
+- A26: "4? 2" = fad' (debole) e dod'' del primo accordo; "4?" finale tra mi'' e lad' (dato al lad').
+- A30: i tre "4" delle crome alte: i primi due sono piu' chiari/grigi dell'ultimo.
+- A32: nelle terze discendenti le cifre stanno tra una coppia e l'altra; le ho date cosi': do'''4/mi''1, la''4/do''3,
+  sol''1/si'2, fad''3/la'2, mi''0/do''1(?). La parentesi "[" grande abbraccia tutto il primo tempo (4, 3 e 1).
+- A33: "1" tra fad e mi del basso (dato al fad). A34: "4" accanto al re' intero (dito; non cerchiato, non corda).
+- A35: "2" sotto il re'' (lontano dalla nota). A36: "2" a destra del fad', "3" sotto il re'.
+- A37: i "4" su si'' e re''' sono aperti (tipo "h"); "1?" debole sotto il si'' del 3o tempo.
+- A38: "2" tra il 1o e il 2o tempo, in basso (dato al fad' del 1o tempo), "3" al re' del basso.
+
+FIDUCIA PER RIGO
+Grave rigo 1 (G1-4): media (foto scura; G1 e G4 fine incerti). Rigo 2 (G5-8): media; G8 bassa.
+Rigo 3 (G9-12): media; G12 bassa (basso con p/o/a sovrapposti, alto confuso).
+Allegro rigo 1 (A1-4): alta. Rigo 2 (A5-7): alta (nessun segno). Rigo 3 (A8-10): alta. Rigo 4 (A11-13): media
+(A11 affollata), A12-13 alta. Rigo 5 (A14-16): media (A16 bassa-media). Rigo 6 (A17-19): alta. Rigo 7 (A20-23):
+medio-alta (A21 media). Rigo 8 (A24-26): media (A26 medio-bassa). Rigo 9 (A27-29): alta. Rigo 10 (A30-32): media
+(cifre chiare, attribuzione nelle terze incerta). Rigo 11 (A33-36): medio-alta. Rigo 12 (A37-39): medio-alta.
+Battute senza segni: A3, A5, A6, A7 (viste, niente); A39 solo una parentesi dubbia.

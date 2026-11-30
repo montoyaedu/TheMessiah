@@ -7,7 +7,8 @@ Scrive docs/revisione/messiah-manoscritto-confronto.pdf
 Per ogni rigo del manoscritto mette, dall'alto in basso:
   1. il ritaglio della pagina (con tutto quello che c'e' scritto a matita);
   2. le stesse battute incise dalla nostra lettura, ALL'ALTEZZA SCRITTA come nel
-     manoscritto, tre voci a colori (alto rosso, medio blu, basso verde);
+     manoscritto, tre voci a colori (alto rosso, medio blu, basso verde), con il
+     layer delle diteggiature e delle annotazioni (dita/manoscritto.ly);
   3. per ogni battuta: le diteggiature e le parole lette dal primo lettore, le
      sue osservazioni, e le correzioni del secondo lettore.
 Le fasce dei righi sono misurate a mano sulle quattro pagine (vedi PAGINE).
@@ -19,6 +20,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 BRANO = "brani/messiah-overture"
 MS = BRANO + "/fonti/manoscritto/"
 LY = BRANO + "/music/manoscritto.ly"
+DITA = BRANO + "/dita/manoscritto.ly"
 OUT = "docs/revisione/messiah-manoscritto-confronto.pdf"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FONTB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -66,33 +68,38 @@ def leggi_letture():
     return d
 
 
-def leggi_ly():
-    testo = open(LY, encoding="utf-8").read()
+def leggi_ly(percorso=LY, suffisso=""):
+    testo = open(percorso, encoding="utf-8").read()
     voci = {}
     for sez, pref in (("G", "msGrave"), ("A", "msAllegro")):
         for v in ("Alto", "Medio", "Basso"):
-            i = testo.index("\n" + pref + v + " = {"); j = testo.index("\n}", i)
+            i = testo.index("\n" + pref + v + suffisso + " = {"); j = testo.index("\n}", i)
             for m in re.finditer(r"\n    %(\d+)\n    ([^\n]*)", testo[i:j]):
                 riga, _, nota = m.group(2).partition("|")
                 voci[(sez, int(m.group(1)), v)] = (riga.strip(), nota.strip().lstrip("% ").strip())
     return voci
 
 
-def incidi(voci, sez, da, a, tmp, k):
+def incidi(voci, dita, sez, da, a, tmp, k):
     colori = {"Alto": "red", "Medio": "blue", "Basso": "darkgreen"}
     ordine = {"Alto": "\\voiceOne", "Medio": "\\voiceThree", "Basso": "\\voiceTwo"}
-    ly = '\\version "2.24.0"\n\\language "italiano"\n'
+    ly = '\\version "2.24.0"\n\\language "italiano"\n\\include "%s/lib/opzioni.ly"\n' % os.getcwd()
     ly += "\\paper { indent = 0 tagline = ##f line-width = 180\\mm ragged-right = ##f }\n"
-    ly += "\\score { \\new Staff <<\n"
     for v in ("Alto", "Medio", "Basso"):
-        corpo = ["\\key mi \\minor \\time 4/4 \\set Score.currentBarNumber = #%d" % da,
-                 "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s" % ((colori[v],) * 3)]
+        note, segni = [], []
         for n in range(da, a + 1):
             b = voci[(sez, n, v)][0]
             if n == a:
-                b = re.sub(r"~(\s*)$", r"\1", b)
-            corpo.append(b + " |")
-        ly += "  \\new Voice { %s %s }\n" % (ordine[v], "\n    ".join(corpo))
+                b = re.sub(r"~(\s*)$", r"\1", b).replace("~>", ">")
+            note.append(b + " |")
+            segni.append(dita.get((sez, n, v), ("s1", ""))[0] + " |")
+        ly += "cfr%s = { \\key mi \\minor \\time 4/4 %s }\n" % (v, "\n  ".join(note))
+        ly += "cfr%sDita = { %s }\n" % (v, "\n  ".join(segni))
+    ly += "\\score { \\new Staff <<\n"
+    for v in ("Alto", "Medio", "Basso"):
+        ly += ("  \\new Voice { %s \\set Score.currentBarNumber = #%d "
+               "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s "
+               "\\voce \"cfr%s\" }\n") % (ordine[v], da, colori[v], colori[v], colori[v], v)
     ly += ">> \\layout { \\context { \\Score \\override BarNumber.break-visibility = ##(#t #t #t) \\override BarNumber.font-size = #1 } } }\n"
     f = os.path.join(tmp, "s%d.ly" % k); open(f, "w", encoding="utf-8").write(ly)
     r = subprocess.run(["lilypond", "-dno-point-and-click", "--png", "-dcrop", "-dresolution=170", "-o", os.path.join(tmp, "s%d" % k), f],
@@ -105,6 +112,7 @@ def incidi(voci, sez, da, a, tmp, k):
 
 def main():
     letture, voci = leggi_letture(), leggi_ly()
+    dita = leggi_ly(DITA, "Dita") if os.path.exists(DITA) else {}
     W, H, M = 1654, 2339, 70            # A4 a 200 dpi
     ft = ImageFont.truetype(FONTB, 34); fb = ImageFont.truetype(FONTB, 24)
     fn = ImageFont.truetype(FONT, 20); fs = ImageFont.truetype(FONT, 17); fsb = ImageFont.truetype(FONTB, 17)
@@ -120,8 +128,8 @@ def main():
         "Per ogni rigo: sopra il manoscritto del maestro M. Vercesi, sotto le stesse battute come le abbiamo lette, all'altezza",
         "scritta (alto rosso, medio blu, basso verde), poi battuta per battuta le diteggiature e le parole lette e i dubbi.",
         "«dita» e «lettore 1» sono le note del primo lettore, in inglese come le ha scritte; «CORRETTO» e' il secondo lettore.",
-        "Le diteggiature NON sono ancora incise nella partitura: qui sono solo trascritte a parole. La lettura e' stata",
-        "controllata da un secondo lettore, ma nessuno l'ha ancora suonata: dove i due non concordano decide chi suona.",
+        "Dita, corde, barre' e parole a matita sono incisi sulle note (layer dita/manoscritto.ly): letti da UN solo lettore,",
+        "con «?» dove incerti. Le note sono controllate da un secondo lettore; nessuno ha ancora suonato niente.",
         "Nel Grave la seconda volta (battuta 13) non e' scritta; la battuta 74 dell'Allegro e' un solo accordo.",
     ]
     for r in intro:
@@ -141,7 +149,7 @@ def main():
                 rit = ImageOps.autocontrast(rit, cutoff=1)
                 la = W - 2 * M
                 rit = rit.resize((la, int(rit.height * la / rit.width)))
-                inc = incidi(voci, sez, da, a, tmp, k)
+                inc = incidi(voci, dita, sez, da, a, tmp, k)
                 lb = min(la, int(inc.width * 0.95)); inc = inc.resize((lb, int(inc.height * lb / inc.width)))
                 # testo delle battute
                 righe = []

@@ -3,6 +3,7 @@
 % Il manoscritto del maestro M. Vercesi come letto, tutte le battute, numerate (bozza: letta e controllata, non ancora suonata).
 
 \include "../../../impaginazioni/classica.ly"
+\include "../dita/manoscritto.ly"
 \include "../brano.ly"
 
 \header {
