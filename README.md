@@ -42,6 +42,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
+  Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
+  (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino
+  di dito guida esiste già in LilyPond. C'è una tabella dei segni con i
+  riferimenti ai manuali. **Provati su esempi brevi; nel manoscritto non sono
+  ancora applicati**: è in corso la rilettura dei punti dove c'era una
+  descrizione a parole («(arco)», «[», «—»), per decidere caso per caso se è
+  un barré, una legatura di frase o una parentesi.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Comandi nuovi | [`lib/chitarra.ly`](lib/chitarra.ly) |
+  | Tabella dei segni e riferimenti | [`docs/segni-chitarra.md`](docs/segni-chitarra.md) |
 - **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
   del manoscritto una parte dei segni era scritta come diteggiatura standard e
   una parte come testo libero (le letture incerte, i segni tra i righi), con
@@ -51,12 +64,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   vuoto) è incisa come 0. Le parole del maestro restano in tondo come sono
   scritte; le nostre descrizioni tra parentesi in corsivo. *Cambia solo
   l'aspetto: nessuna lettura è stata rivista.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Comandi `\dito`, `\destra`, `\trillo` | [`lib/opzioni.ly`](lib/opzioni.ly) |
-  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-11-30 · Messiah, manoscritto: posizione dei segni, legature, gambi.**
   Il layer ora tiene il **lato** di circa 330 dita come sulla pagina (27 restano
   neutre, quasi tutte in accordi con cifre su lati diversi), **8 archi di
@@ -113,15 +120,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   applicate ma da rivedere: lì è la parola di un lettore contro l'altro.
   **Indecidibili sulla foto**: 43, 55, 58, 63, 70, 71, 73. **Viste solo a medio
   ingrandimento**: 42, 44, 46, 53, 59, 62, 66, 72. Nessuno l'ha ancora suonato.
-- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 1–2.** Un secondo
-  lettore ha confermato la mappa (Grave 12 battute, Allegro 1–39) e la maggior
-  parte delle battute. **Sette righe corrette**: Grave 3; Allegro 17 (mancava
-  un sol di metà), 21 e 26 (basso), 25 (medio), 39 (fa naturale: il maestro
-  scrive il bequadro con un segno suo, che il primo lettore non aveva
-  riconosciuto). **Indecidibili sulla foto**: Grave 5 (do o do♯ nel basso), 8,
-  11; Allegro 10 (do o do♯), 18, 24, 31. **Non davvero controllate**: Grave 8
-  (medio), 9, 12; Allegro 11 (quarto tempo); le diteggiature. Le pagine 3–4
-  aspettano ancora il loro controllo.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -383,6 +381,7 @@ Preludio n. 1 di Villa-Lobos.
 - [docs/cronologia-chat.md](docs/cronologia-chat.md): la conversazione con
   l'assistente, per risalire alle scelte (istantanea, solo testo).
 - [brani/README.md](brani/README.md): come è fatta la cartella di un brano.
+- [docs/segni-chitarra.md](docs/segni-chitarra.md): come si incidono i segni della chitarra classica.
 - [LICENZE.md](LICENZE.md): le licenze. In breve: codice MIT; riduzioni scritte qui e testi CC BY-SA 4.0;
   fonti di pubblico dominio; l'Overture del Messiah a diritti riservati del
   maestro M. Vercesi.

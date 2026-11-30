@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 1–2.** Un secondo
+  lettore ha confermato la mappa (Grave 12 battute, Allegro 1–39) e la maggior
+  parte delle battute. **Sette righe corrette**: Grave 3; Allegro 17 (mancava
+  un sol di metà), 21 e 26 (basso), 25 (medio), 39 (fa naturale: il maestro
+  scrive il bequadro con un segno suo, che il primo lettore non aveva
+  riconosciuto). **Indecidibili sulla foto**: Grave 5 (do o do♯ nel basso), 8,
+  11; Allegro 10 (do o do♯), 18, 24, 31. **Non davvero controllate**: Grave 8
+  (medio), 9, 12; Allegro 11 (quarto tempo); le diteggiature. Le pagine 3–4
+  aspettano ancora il loro controllo.
 - **2026-11-29 · Messiah, Overture: prima lettura dell'intero manoscritto.**
   Le quattro pagine sono trascritte in tre voci: Grave 1–12 e Allegro 1–85
   (pagina 2: 1–39; pagina 3: 40–74; pagina 4: 75–85). **Lette da un solo

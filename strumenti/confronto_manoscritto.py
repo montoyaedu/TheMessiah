@@ -83,7 +83,7 @@ def leggi_ly(percorso=LY, suffisso=""):
 def incidi(voci, dita, sez, da, a, tmp, k):
     colori = {"Alto": "red", "Medio": "blue", "Basso": "darkgreen"}
     ordine = {"Alto": "\\voiceOne", "Medio": "\\voiceThree", "Basso": "\\voiceTwo"}
-    ly = '\\version "2.24.0"\n\\language "italiano"\n\\include "%s/lib/opzioni.ly"\n' % os.getcwd()
+    ly = '\\version "2.24.0"\n\\language "italiano"\n\\include "%s/lib/opzioni.ly"\n\\include "%s/lib/chitarra.ly"\n' % (os.getcwd(), os.getcwd())
     ly += "\\paper { indent = 0 tagline = ##f line-width = 180\\mm ragged-right = ##f }\n"
     for v in ("Alto", "Medio", "Basso"):
         note, segni = [], []
