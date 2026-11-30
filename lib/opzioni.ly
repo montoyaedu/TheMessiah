@@ -154,6 +154,37 @@ seIntavolatura =
                      (ly:music-property ev 'elements)))
        (set! (ly:music-property ev 'articulations) '())))
 
+% Dito scritto a sinistra o a destra della nota, come nei manoscritti:
+% nel layer si scrive  s4\sx 3  (a sinistra)  oppure  s4\dx 3  (a destra).
+% Sopra e sotto si ottengono con  s4^3  e  s4_3 .
+% Negli accordi il lato vale per tutto l'accordo e si sceglie prima dello
+% spazio con \ditaSx, \ditaDx o \ditaSuGiu (vale finche' non si cambia).
+ditaSx    = \set fingeringOrientations = #'(left)
+ditaDx    = \set fingeringOrientations = #'(right)
+ditaSuGiu = \set fingeringOrientations = #'(up down)
+sx = #(define-event-function (n) (integer?)
+        (make-music 'FingeringEvent 'digit n 'tweaks (list (cons 'lato -1))))
+dx = #(define-event-function (n) (integer?)
+        (make-music 'FingeringEvent 'digit n 'tweaks (list (cons 'lato 1))))
+
+#(define (colloca-dito! s nota in-accordo)
+   ;; trasforma il segnaposto 'lato in una posizione accanto alla testa della
+   ;; nota (rigo in chiave di violino; vale anche dopo \transpose di un'ottava
+   ;; con la chiave "treble_8")
+   (let* ((tw (ly:music-property s 'tweaks))
+          (lato (and (pair? tw) (assq-ref tw 'lato)))
+          (p (ly:music-property nota 'pitch)))
+     (if lato
+         (set! (ly:music-property s 'tweaks)
+               (append
+                (if (and (ly:pitch? p) (not in-accordo))
+                    (list (cons 'X-offset (if (< lato 0)
+                                              (if (zero? (ly:pitch-alteration p)) -1.25 -2.35)
+                                              1.45))
+                          (cons 'Y-offset (- (/ (- (ly:pitch-steps p) 6) 2.0) 0.55)))
+                    '())
+                (filter (lambda (c) (not (eq? (car c) 'lato))) tw))))))
+
 #(define (aggiungi-segni! nota nuovi)
    (if (music-is-of-type? nota 'event-chord)
        (let* ((note (filter (lambda (e) (music-is-of-type? e 'note-event))
@@ -164,6 +195,7 @@ seIntavolatura =
               (dai (lambda (lista)
                      (for-each
                       (lambda (n s)
+                        (if (music-is-of-type? s 'fingering-event) (colloca-dito! s n #t))
                         (set! (ly:music-property n 'articulations)
                               (append (ly:music-property n 'articulations) (list s))))
                       (list-head note (min (length note) (length lista)))
@@ -171,8 +203,10 @@ seIntavolatura =
          (dai dita) (dai corde)
          (set! (ly:music-property nota 'elements)
                (append (ly:music-property nota 'elements) altri)))
-       (set! (ly:music-property nota 'articulations)
-             (append (ly:music-property nota 'articulations) nuovi))))
+       (begin
+         (for-each (lambda (s) (if (music-is-of-type? s 'fingering-event) (colloca-dito! s nota #f))) nuovi)
+         (set! (ly:music-property nota 'articulations)
+               (append (ly:music-property nota 'articulations) nuovi)))))
 
 voce =
 #(define-music-function (nome) (string?)

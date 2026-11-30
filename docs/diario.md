@@ -3,6 +3,10 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · Licenze decise.** Riduzioni scritte qui e testi: **CC BY-SA
+  4.0**; codice: MIT (com'era); fonti: pubblico dominio. La cartella
+  dell'Overture del Messiah resta **a diritti riservati del maestro M.
+  Vercesi** finché non decide lui. Chi contribuisce accetta la stessa licenza.
 - **2026-11-27 · Inglese, licenze, bozze dei post.** Aggiunti il README in
   inglese (tradotto dall'assistente, **non riletto da un madrelingua**; diario
   e tabella dei PDF restano solo in italiano), un prospetto delle licenze e due

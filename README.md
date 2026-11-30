@@ -42,6 +42,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Diteggiature: posizione come nel manoscritto.** Nella libreria
+  comune ci sono ora i comandi per mettere un dito **a sinistra o a destra**
+  della nota (`\sx`, `\dx`; per gli accordi `\ditaSx`, `\ditaDx`), oltre a sopra
+  e sotto (`^`, `_`); le scritte si possono inclinare e spostare. **Provati su
+  esempi, non ancora applicati al manoscritto**: la rilettura della posizione
+  di ogni segno è in corso. Annotato nelle fonti che il manoscritto è nato in
+  tempo reale durante le lezioni e che i nomi in testa alla pagina 2 rimandano
+  al trillo su due corde (informazione del chitarrista, non letta sulla pagina).
+
+  | Che cosa | Dove |
+  |---|---|
+  | Comandi nuovi | [`lib/opzioni.ly`](lib/opzioni.ly) (cerca `sx =`) |
+  | Nota sul manoscritto | [`brani/messiah-overture/fonti/manoscritto/README.md`](brani/messiah-overture/fonti/manoscritto/README.md) |
 - **2026-11-30 · Messiah, manoscritto: layer delle diteggiature completo.**
   Aggiunte le pagine 3–4: 42 battute su 46 dell'Allegro 40–85 hanno segni (dita,
   «VII» e «II» con parentesi alle 58–59, p-m-a alle 69–73, la corda 4 cerchiata
@@ -52,13 +65,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   toccano le note** e che non ho cambiato: Allegro 67, primo tempo (una testa
   acuta con un 4 che non corrisponde al mi scritto) e 41, basso (forse una pausa
   di ottavo all'inizio invece del do legato).
-
-  | Che cosa | Dove |
-  |---|---|
-  | Layer delle diteggiature | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | Segni non collocati | [`pagine 1–2`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-1-2.txt), [`pagine 3–4`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-3-4.txt) |
-  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | PDF | [bozza dal manoscritto](pdf/messiah-overture/overture-manoscritto-bozza.pdf) · [voci colorate](pdf/messiah-overture/overture-manoscritto-bozza-voci.pdf) |
 - **2026-11-30 · Messiah, manoscritto: layer delle diteggiature, pagine 1–2.**
   Dita, barré, parole e segni a matita del Grave e dell'Allegro 1–39 sono ora
   un layer (`dita/manoscritto.ly`) inciso sulle note, nella bozza e nel PDF di
@@ -109,10 +115,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   trascritto da queste pagine**: la lettura è in corso, due lettori separati,
   poi servirà il controllo indipendente. Nella radice del repository sono
   arrivati anche tre PDF della prima versione del 2023, non ancora sistemati.
-- **2026-11-27 · Licenze decise.** Riduzioni scritte qui e testi: **CC BY-SA
-  4.0**; codice: MIT (com'era); fonti: pubblico dominio. La cartella
-  dell'Overture del Messiah resta **a diritti riservati del maestro M.
-  Vercesi** finché non decide lui. Chi contribuisce accetta la stessa licenza.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

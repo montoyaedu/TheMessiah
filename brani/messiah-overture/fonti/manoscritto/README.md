@@ -3,6 +3,13 @@
 Trascrizione per chitarra di M. Vercesi, a matita. **Diritti riservati del
 maestro M. Vercesi** (vedi [LICENZE.md](../../../../LICENZE.md)).
 
+Il manoscritto è stato scritto **in tempo reale, durante le lezioni**: per questo
+i segni sono rapidi, a volte tra un rigo e l'altro, e vanno letti come appunti
+di lavoro più che come una bella copia. I nomi in testa alla seconda pagina
+(«Tilmann Hopstock, David Russell») rimandano alla possibilità di fare il
+trillo (il «TR» della battuta 2 dell'Allegro) **su due corde**. *(Informazioni
+date dal chitarrista che ha preso le lezioni, non lette sulla pagina.)*
+
 | File | Contenuto |
 |------|-----------|
 | `Messiah Overture for guitar-1.pdf` | Grave: tre righi (in alto a sinistra un riquadro con il titolo copre l'angolo della pagina) |
