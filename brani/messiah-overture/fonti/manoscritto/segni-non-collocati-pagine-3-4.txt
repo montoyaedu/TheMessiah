@@ -113,3 +113,21 @@ Non segnati, da rivedere:
 - "voce da rivedere": A58 gli accordi <si' mi''> del medio e A66 il primo <sol' si'> sembrano su un unico gambo in giu' col basso;
   A78 <mi' si'>2 del medio sta sullo stesso gambo del sold basso.
 - Molti gambi delle note interne di un quarto non si distinguono a questa risoluzione: NON controllati uno per uno.
+
+TERZO PASSAGGIO: SEGNI INCISI AL POSTO DELLE DESCRIZIONI (sostituisce, dove in contrasto, quanto detto sopra su "[" e "—")
+- Parentesi quadre: 12 rese con \barre (non piu' "[" sopra il rigo): A40 (6o ottavo), A41 (4o accordo), A43, A55, A56, A62 (2o tempo),
+  A65 (3o tempo), A69, A70 (3o tempo), A77 (3o tempo), piu' A58 con "VII" e A59 con "II". A58 e' resa con \barre e non con
+  \barreDa/\barreA perche' sulla pagina vedo solo la quadra verticale, nessuna linea orizzontale.
+  La quadra e' messa nella voce piu' bassa che ha una nota in quell'istante (di solito il medio) e allungata verso l'alto con #N;
+  ad A62, A65 e A77 sta nell'alto con #0 (il medio non ha nota in quell'istante). L'ALTEZZA e' approssimata: nel manoscritto molte
+  quadre scendono fino al basso (A55, A56, A58, A59, A62, A69, A70, A77), qui abbracciano solo le note di una voce.
+- Trattini di dito guida: 5 resi con \glide: A44 basso (2-2, do'->si), A55 alto (4-4, mi''->fad''), A56 basso (2-2, sol->fad),
+  A75 basso (1-1, do'->si), A81->82 alto (2-2, mi' -> fad' dell'accordo). Restano a parole/trattino: A80 "4 — 4 — 4" (non so a
+  quale nota del bicordo vada il 4); A83 "— —" prima dell'accordo (uno dei due trattini passa da una voce all'altra);
+  A84 "-1" (il trattino viene dal mi' della battuta prima, in un'altra voce).
+- Note cerchiate: 2 rese con \cerchia (re'' di A48, 7o ottavo; re'' di A49, 2o ottavo).
+- Restano descrizioni o caratteri letterali, perche' non so che segno siano o non hanno un segno standard: "(segno cerchiato)" A46;
+  "(testa cerchiata)" A66 (non distinguo se cerchiata o ripassata); 3 cerchiato cancellato A55; "(segno a V)" A64; "+" A67 e A71;
+  "[ (matita)" e "↓→" A73 (parentesi leggera a matita attorno a tre ottavi di due voci, con linea a uncino); "(linea ↓ con
+  uncino)" A74; "(segno)" A78; "P?" A46; "6?" A54; "3/ ?" A62 e A66; "Y" dopo A45 e "+" di A46 solo in questa nota.
+- Nessun uso di \traParentesi ne' di \asterisco: non ho visto parentesi tonde attorno a teste ne' asterischi.

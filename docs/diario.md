@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 3–4.** Mappa
+  confermata (Allegro 40–74 e 75–85; la 61 è divisa tra due righi; la 74 è un
+  accordo di un quarto, poi vuoto fino alla stanghetta). La pagina 4 non ha
+  correzioni. Nella pagina 3: **cinque correzioni sicure nel basso** (45, 50,
+  54, 61, 64: note sotto il rigo lette un grado troppo in alto) e **quattordici
+  a media o bassa sicurezza** nelle voci superiori (41, 57, 60, 63, 65, 67–70),
+  applicate ma da rivedere: lì è la parola di un lettore contro l'altro.
+  **Indecidibili sulla foto**: 43, 55, 58, 63, 70, 71, 73. **Viste solo a medio
+  ingrandimento**: 42, 44, 46, 53, 59, 62, 66, 72. Nessuno l'ha ancora suonato.
 - **2026-11-29 · Messiah, manoscritto: controllo delle pagine 1–2.** Un secondo
   lettore ha confermato la mappa (Grave 12 battute, Allegro 1–39) e la maggior
   parte delle battute. **Sette righe corrette**: Grave 3; Allegro 17 (mancava

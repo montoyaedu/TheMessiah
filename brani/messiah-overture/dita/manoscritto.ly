@@ -1,16 +1,17 @@
 \version "2.24.0"
 \include "../../../lib/opzioni.ly"
+\include "../../../lib/chitarra.ly"
 
 % DITEGGIATURA E ANNOTAZIONI DEL MANOSCRITTO del maestro M. Vercesi.
 % Per ogni voce NOME di music/manoscritto.ly una variabile NOMEDita con lo
 % stesso ritmo scritto a spazi: dita (-3), corde (\2), e le parole, i barre' e
-% gli altri segni a matita come \markup; il lato di ogni dito come nel manoscritto
-% (^ sopra, _ sotto, \sx a sinistra, \dx a destra; \ditaSx e \ditaDx per gli
-% accordi); gli archi di fraseggio; i gambi dove il manoscritto li ha al contrario
-% dei nostri (\stemDown, \stemUp). Un punto interrogativo = lettura incerta.
-% Caratteri: cifre delle dita, lettere p i m a e trillo usano sempre quelli
-% standard (\dito, \destra, \trillo), anche quando sono scritti come \markup;
-% la "o" del manoscritto (corda a vuoto) e' incisa come 0.
+% gli altri segni a matita; il lato di ogni dito come nel manoscritto (^ sopra,
+% _ sotto, \sx a sinistra, \dx a destra; \ditaSx e \ditaDx per gli accordi);
+% gli archi di fraseggio; i gambi dove il manoscritto li ha al contrario dei
+% nostri; i segni di chitarra di lib/chitarra.ly (parentesi di barre', linea di
+% posizione, dito guida, nota cerchiata, asterisco). «?» = lettura incerta.
+% Caratteri: cifre, lettere p i m a e trillo sempre quelli standard; la «o»
+% del manoscritto (corda a vuoto) e' incisa come 0.
 % LETTO da un solo lettore per pagina: NON ancora controllato.
 
 msGraveAltoDita = {
@@ -19,13 +20,13 @@ msGraveAltoDita = {
     %2
     s4. s16^2 s16 s4.^\markup { \hspace #-1.5 \dito "4" }_\markup { \hspace #-3 \dito "0" } s8 |
     %3
-    s4. s8 s4. \ditaDx s8-4-3^\markup { \italic "(arco)" \hspace #1 "*" } \ditaSuGiu |
+    s4. s8 s4. \ditaDx \barre #2 s8-4-3^\markup { \hspace #3 \asterisco } \ditaSuGiu |
     %4
-    s4. s8-2-3^\markup { \italic "(arco) ↗" \column { "BARRE" "  5 CORDE" } } s4._\markup { \hspace #2 \dito "3" } s8^\markup { \hspace #-2 \dito "4?" } |
+    s4. \barre #2 s8-2-3^\markup { "↗" \column { "BARRE" "  5 CORDE" } } s4._\markup { \hspace #2 \dito "3" } s8^\markup { \hspace #-2 \dito "4?" } |
     %5
     s4. s8\dx 4_( s4.) s8_\markup { \destra "a" } |
     %6
-    \ditaSx s4.-1-2-1^\markup { \hspace #-2 "[" } \ditaDx s8-3 \ditaSuGiu s4. s8 |
+    \ditaSx \barre #2 s4.-1-2-1 \ditaDx s8-3 \ditaSuGiu s4. s8 |
     %7
     s4. s8^0 s4. s8\dx 0 |
     %8
@@ -35,7 +36,7 @@ msGraveAltoDita = {
     %10
     s4.^\markup { \hspace #-2 \dito "2" } s8 s4.^\markup { \hspace #2 \dito "1" } \ditaDx s8-2 \ditaSuGiu |
     %11
-    s4. s8 s4. \ditaDx s8-3^\markup { \hspace #-5 "[ 2" \hspace #4 \dito "0" } \ditaSuGiu |
+    s4. s8 s4. \ditaDx \barre #2 ^\markup \dito "2" s8-3^\markup { \hspace #2 \dito "0" } \ditaSuGiu |
     %12
     s2 s8. s16 s8._\markup { \dito "1?" } s16^\markup { \hspace #4 \italic "(dopo la doppia stanghetta: ↗ e ricciolo)" } |
 }
@@ -89,7 +90,7 @@ msGraveBassoDita = {
     %10
     s4._\markup { \destra "p" } s8_\markup \column { \line { \hspace #3 \dito "1?" } "↓" "STOP AL" "  POLLICE" } s4. s8\dx 3 |
     %11
-    s4.\sx 3 s8 s4._3_\markup { \hspace #-6 "*" } s8\dx 4 |
+    s4.\sx 3 s8 s4._3_\markup { \hspace #-6 \asterisco } s8\dx 4 |
     %12
     s4._\markup { \destra "p?" } s8_\markup { \destra "p" } s4_\markup { \line { \dito "0?" \destra "p" \destra "a?" } } s4\dx 1_\markup { \destra "p" } |
 }
@@ -118,7 +119,7 @@ msAllegroAltoDita = {
     %11
     s4. s8 s8 s8 s8\sx 3 s8\dx 1^\markup \column { \destra "i" "4↓" } |
     %12
-    s4^\markup { \italic "(accordo in cerchio tratteggiato)" } s4 s4 s4 |
+    s4^\markup { \italic "(cerchio tratt.)" } s4 s4 s4 |
     %13
     s1 |
     %14
@@ -128,25 +129,25 @@ msAllegroAltoDita = {
     %16
     s8^\markup { \hspace #1.5 \dito "4?" } s8_4 s8_0 s8_4 s8_\markup { \dito "1?" } s8_\markup { \dito "2?" } s8_4 s8 |
     %17
-    s4 s4^2 s2^\markup { \italic "(cerch.)" } |
+    s4 s4^2 \cerchia s2 |
     %18
     s2 s2\dx 2 |
     %19
-    s4-3-4^\markup { \italic "(re'' cerch.)" } s4^\markup { \italic "(cerch.)" } s4 s8^4 s8\dx 1_( |
+    \cerchia s4-3-4 \cerchia s4 s4 s8^4 s8\dx 1_( |
     %20
-    s4) s4^2^\markup { \italic "(cerch.)" } s4^\markup { \italic "(cerch.)" } s4^\markup { \italic "(cerch.)" } |
+    s4) \cerchia s4^2 \cerchia s4 \cerchia s4 |
     %21
     s4 s4 s4_\markup { \dito "2?" } s8_4 s8 |
     %22
     s4_4 s4 s2 |
     %23
-    \ditaDx s4-2^\markup "II" s4-3-2^\markup "*" \ditaSuGiu s4_2 s8_1 s8_3 |
+    \ditaDx s4-2^\markup "II" s4-3-2^\markup \asterisco \ditaSuGiu s4_2 s8_1 s8_3 |
     %24
     s4_3 s4 s4\sx 3 s4\dx 4 |
     %25
     s4 s4 s2\sx 1 |
     %26
-    s8 s8\dx 1^\markup { \hspace #-2 "[" } s8 s8\dx 0 s8 s8 s8 s8 |
+    s8 \barre #1 s8\dx 1 s8 s8\dx 0 s8 s8 s8 s8 |
     %27
     s8 s8 s8 s8 s8 s8 s8 s8_3 |
     %28
@@ -158,7 +159,7 @@ msAllegroAltoDita = {
     %31
     s8\sx 3 s8_4 s8_1 s8 s8 s8 s8 s8 |
     %32
-    s4\sx 4^\markup { \hspace #-3 "[" } s8\sx 4 s8 s8\sx 4 s8\dx 1 s8\dx 3 s8\dx 0 |
+    \barre #2 s4\sx 4 s8\sx 4 s8 s8\sx 4 s8\dx 1 s8\dx 3 s8\dx 0 |
     %33
     s4 s8 s8 s8 s8 s8\dx 2 s8 |
     %34
@@ -168,19 +169,19 @@ msAllegroAltoDita = {
     %36
     s1 |
     %37
-    s4\sx 4 s4\sx 4 \stemDown s4_\markup { \dito "1?" } s8\sx 4 s8\dx 1^\markup { \hspace #-2 "[" } \stemUp |
+    s4\sx 4 s4\sx 4 \stemDown s4_\markup { \dito "1?" } s8\sx 4 \barre #1 s8\dx 1 \stemUp |
     %38
     s4\sx 4 s4 s2 |
     %39
     s1 |
     %40
-    s4. s8_3 s8 s8^\markup \translate #'(-2 . 0) "[" s8^3 s8\dx 4 |
+    s4. s8_3 s8 s8 s8^3 s8\dx 4 |
     %41
     s4^2 s4^4 s4 s4 |
     %42
     s1 |
     %43
-    s8^\markup \translate #'(-2 . 0) "[" s8 s8 s8_1 s8 s8_4 s8 s8 |
+    s8 s8 s8 s8_1 s8 s8_4 s8 s8 |
     %44
     s1 |
     %45
@@ -190,9 +191,9 @@ msAllegroAltoDita = {
     %47
     s2 s2_4 |
     %48
-    s8\sx 4 s8_0 s8_4 s8 s8 s8 s8^\markup { \italic "(nota cerchiata)" } s8 |
+    s8\sx 4 s8_0 s8_4 s8 s8 s8 \cerchia s8 s8 |
     %49
-    s8^\markup \translate #'(-2 . 0) \line { \dito "3" \dito "0" \fontsize #-4 \italic "?" } s8^\markup { \italic "(nota cerchiata)" } s8 s8 s8 s8 s8 s8 |
+    s8^\markup \translate #'(-2 . 0) \line { \dito "3" \dito "0" \fontsize #-4 \italic "?" } \cerchia s8 s8 s8 s8 s8 s8 s8 |
     %50
     s1 |
     %51
@@ -204,27 +205,27 @@ msAllegroAltoDita = {
     %54
     s8 s8 s8\dx 3 s8 s8^1 s8 s8^1^\markup \translate #'(-2 . 0) \italic "6?" s8 |
     %55
-    s8^\markup \translate #'(-2 . 0) "[" s8 s8_4 s8_4 s8\dx 3 s8_4 s8\dx 1_\markup { \circle \dito "3" \italic "(cancellato)" } s8 |
+    s8 s8 s8_4\glide s8_4 s8\dx 3 s8_4 s8\dx 1_\markup { \circle \dito "3" \italic "(cancellato)" } s8 |
     %56
-    s8^\markup \translate #'(-2 . 0) "[" s8 s8 s8 s8 s8 s8\sx 4 s8\dx 4 |
+    s8 s8 s8 s8 s8 s8 s8\sx 4 s8\dx 4 |
     %57
     s4_4 s4 s4 s8 s8 |
     %58
-    s8^\markup \translate #'(-2 . 0) "VII [" s8 s2^2 s8 s8_\markup { \dito "0?" } |
+    s8 s8 s2^2 s8 s8_\markup { \dito "0?" } |
     %59
-    s4^\markup \translate #'(-2 . 0) "II [" s4 s4 s8 s8 |
+    s1 |
     %60
     s8 s8 s4 s4 s8\sx 1 s8_4 |
     %61
     s8 s8 s4 s4^\markup \translate #'(-2 . 0) \dito "0?" s8 s8 |
     %62
-    s4 s4^\markup \translate #'(-2 . 0) "[" s4^\markup { \hspace #1.5 \dito "3?" } s8 s8_3 |
+    s4 \barre #0 s4 s4^\markup { \hspace #1.5 \dito "3?" } s8 s8_3 |
     %63
     s4 s4 s2\sx 4 |
     %64
     s1 |
     %65
-    s4\sx 2 s8 s8 s4^\markup \translate #'(-2 . 0) "[" s8_3 s8\dx 3 |
+    s4\sx 2 s8 s8 \barre #0 s4 s8_3 s8\dx 3 |
     %66
     s4 s4_\markup { \dito "3?" } s4\dx 4 s8_4 s8_2 |
     %67
@@ -232,9 +233,9 @@ msAllegroAltoDita = {
     %68
     s4 s2_4 s4_4 |
     %69
-    s4^\markup \translate #'(-2 . 0) "[" s4_\markup { \dito "3" \line { \destra "m" \destra "p" } \fontsize #-4 \italic "?" } s4\dx 4 s4 |
+    s4 s4_\markup { \dito "3" \line { \destra "m" \destra "p" } \fontsize #-4 \italic "?" } s4\dx 4 s4 |
     %70
-    s2 s2\dx 4^\markup \translate #'(-2 . 0) "[" |
+    s2 s2\dx 4 |
     %71
     s4^\markup \translate #'(-2 . 0) \destra "a" s4 s2 |
     %72
@@ -248,7 +249,7 @@ msAllegroAltoDita = {
     %76
     s4 s8 s8_2 s2\dx 4 |
     %77
-    s8 s8_4 s8\dx 1 s8_2 s8^\markup \translate #'(-2 . 0) "[" s8 s8\sx 4 s8_\markup { \dito "1?" } |
+    s8 s8_4 s8\dx 1 s8_2 \barre #0 s8 s8 s8\sx 4 s8_\markup { \dito "1?" } |
     %78
     s2 s8 s8 s8_3^\markup \translate #'(-2 . 0) \italic "(segno)" s8 |
     %79
@@ -256,9 +257,9 @@ msAllegroAltoDita = {
     %80
     s8 s8_\markup \dito "4" s8_\markup "— 4" s8_\markup "— 4" s8\sx 4 s8 s8 s8 |
     %81
-    s8 s8 s8 s8 s8^1 s8 s8^1 s8_2 |
+    s8 s8 s8 s8 s8^1 s8 s8^1 s8_2\glide |
     %82
-    \ditaSx s2-2_\markup \translate #'(-2 . 0) "—" \ditaSuGiu s4 s4-2-0 |
+    \ditaSx s2-2 \ditaSuGiu s4 s4-2-0 |
     %83
     s4. s16_\markup { \dito "4?" } s16_1 s4 s4_\markup \translate #'(-2 . 0) \dito "2?" |
     %84
@@ -287,11 +288,11 @@ msAllegroMedioDita = {
     %9
     s1 |
     %10
-    s4 s4 s4 s4\dx 2_\markup { \italic "(cerch.)" "—" } |
+    s4 s4 s4 \cerchia s4-2\glide |
     %11
-    s4\sx 2_\markup { \hspace #-4 "—" \italic "(mi' cerch.)" } s8_\markup { \italic "(mi' cerch.)" } s8 s8 s8 s4 |
+    \cerchia s4-2 \cerchia s8 s8 s8 s8 s4 |
     %12
-    s4 s8\sx 2_\markup { \italic "(cerch.)" } s8 s4\dx 3 s4 |
+    s4 \cerchia s8\sx 2 s8 s4\dx 3 s4 |
     %13
     \ditaSx s4-1 \ditaSuGiu s4 s8 s8 s8_3 s8\dx 0 |
     %14
@@ -323,7 +324,7 @@ msAllegroMedioDita = {
     %27
     s1 |
     %28
-    \stemDown s2^\markup { \hspace #-2 "[" } s2 \stemUp |
+    \stemDown \barre #1 s2 s2 \stemUp |
     %29
     \stemDown s4\sx 1 s4\dx 0_\markup { \destra "p" } s2\dx 2 \stemUp |
     %30
@@ -347,13 +348,13 @@ msAllegroMedioDita = {
     %39
     s4 s4^\markup { \hspace #-2 \italic "[ ?" } s4 s4 |
     %40
-    s4 s4 s8 s8 s8_0 s8_1 |
+    s4 s4 s8 \barre #4 s8 s8_0 s8_1 |
     %41
-    \ditaDx s4-1-3 \ditaSuGiu s4 \ditaSx s4-2-1 \ditaSuGiu s4^\markup \translate #'(-2 . 0) "["^\markup { \dito "3?" } |
+    \ditaDx s4-1-3 \ditaSuGiu s4 \ditaSx s4-2-1 \ditaSuGiu \barre #2 s4^\markup { \dito "3?" } |
     %42
     s8 s8 s8 s8 s8 s8 s8_4 s8 |
     %43
-    s1 |
+    \barre #3 s4 s2. |
     %44
     s8 s8_4 s8^1 s8\dx 3 s8 s8 s8 s8 |
     %45
@@ -377,15 +378,15 @@ msAllegroMedioDita = {
     %54
     s4\sx 2 s4\dx 1 s4 s4\dx 3 |
     %55
-    s4 s4\sx 3 s4\sx 1 s4 |
+    \barre #4 s4 s4\sx 3 s4\sx 1 s4 |
     %56
-    s8 s8_\markup { \hspace #1.5 \dito "3?" } s8 s8 s8 s8 s8 s8_3 |
+    \barre #4 s8 s8_\markup { \hspace #1.5 \dito "3?" } s8 s8 s8 s8 s8 s8_3 |
     %57
     s1 |
     %58
-    s1 |
+    \barre #3 ^\markup "VII" s4 s2 s4 |
     %59
-    s1 |
+    \barre #4 ^\markup "II" s2 s2 |
     %60
     \ditaSx s4-2 \ditaSuGiu s4 s4 s4 |
     %61
@@ -405,9 +406,9 @@ msAllegroMedioDita = {
     %68
     \stemDown s2\dx 1 s2\sx 3 \stemUp |
     %69
-    \stemDown s2\dx 2 \stemUp s8 s8 s8\dx 2 s8 |
+    \stemDown \barre #4 s2\dx 2 \stemUp s8 s8 s8\dx 2 s8 |
     %70
-    s4\sx 1 s4 s4 s4-2-3 |
+    s4\sx 1 s4 \barre #4 s4 s4-2-3 |
     %71
     \stemDown s8^\markup \translate #'(-2 . 0) \destra "m" s8\dx 3 s8^\markup { \line { \destra "m" \destra "a?" } } s8 s8 s8 s8 s8^1 \stemUp |
     %72
@@ -528,7 +529,7 @@ msAllegroBassoDita = {
     %43
     s4_\markup { \hspace #1.5 \dito "-1?" } s4 s4_2 s4 |
     %44
-    s4\sx 1 s4\dx 4 \ditaDx s4-2 \ditaSuGiu s8\sx 2^\markup \translate #'(-2 . 0) "—" s8 |
+    s4\sx 1 s4\dx 4 \ditaDx s4-2\glide \ditaSuGiu s8\sx 2 s8 |
     %45
     s4_2 s4 s4 s4_\markup { \hspace #1.5 \dito "-1?" } |
     %46
@@ -552,7 +553,7 @@ msAllegroBassoDita = {
     %55
     s2 s2-2 |
     %56
-    s4\dx 4 s4 s4\dx 2 s8\sx 2^\markup \translate #'(-2 . 0) "—" s8 |
+    s4\dx 4 s4 s4\dx 2\glide s8\sx 2 s8 |
     %57
     s4\dx 2 s4 s4 s4 |
     %58
@@ -590,7 +591,7 @@ msAllegroBassoDita = {
     %74
     s4_\markup { \hspace #3 \italic "(linea ↓ con uncino)" } s2. |
     %75
-    s4 s4 s4 s8\sx 1 s8\dx 1 |
+    s4 s4 s4 s8\sx 1\glide s8\dx 1 |
     %76
     s4. s8\sx 1 s8 s8 s8 s8 |
     %77

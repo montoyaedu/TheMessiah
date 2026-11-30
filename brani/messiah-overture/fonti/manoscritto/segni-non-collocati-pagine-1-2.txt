@@ -61,6 +61,41 @@ come il nostro default, salvo G11.
 Voce da rivedere: A9 primo tempo, red'' (medio) e si' (alto, 2a croma) sembrano uniti da una travatura sotto;
 A17/A18: le crome del medio hanno gambi in giu' che scendono fino alla travatura del basso (scritte come bicordi col basso).
 
+TERZO PASSAGGIO (segni veri al posto delle descrizioni) - un solo lettore, non controllato. Compilazione pulita.
+Diventati segni incisi: 22 (8 \barre, 10 \cerchia, 3 \asterisco, 1 \glide).
+- "(arco)" di G3 (ultimo accordo) e di G4 (2o accordo): riguardati. Sono lo STESSO segno: un arco orizzontale sopra
+  l'accordo con dentro una punta/asta a "^"; da quello di G4 parte la freccia verso "BARRE 5 CORDE". Deciso: e' il segno
+  di barre' del maestro (non legatura di frase: sta su un solo accordo; non parentesi; non corona: la freccia lo lega
+  alla scritta). Inciso con \barre su entrambi gli accordi. ATTENZIONE: \barre disegna una parentesi quadra VERTICALE
+  a sinistra dell'accordo, il maestro qui disegna un ARCO SOPRA l'accordo: la natura e' resa, la forma no.
+  Nel mio file "(arco)" non era usato per altro; gli archi di frase sono codificati come ( ) (vedi secondo passaggio).
+- Parentesi quadre verticali a sinistra dell'accordo/nota, ora \barre: G6 primo accordo (con 1-2-1), G11 ultimo
+  accordo (con "2" scritto accanto: barre' II? il "2" e' messo come testo della parentesi; un secondo "2" sbavato sotto
+  non e' reso), A26 2a croma, A28 medio primo accordo, A32 primo tempo (sulla pagina abbraccia alto e medio: 4, 3, 1;
+  qui solo la voce alta), A37 ultima croma. Che siano barre' e' deduzione dalla forma (parentesi quadra).
+- \cerchia: A10 mi' (4o tempo); A11 mi' del 1o tempo e mi' del bicordo <mi' sold'> (cerchiato SOLO il mi', il comando
+  cerchia tutto il bicordo); A12 mi' (con il 2 dentro il cerchio); A17 sol'' (SOLO il sol'': il comando cerchia anche il
+  sol' dell'accordo); A19 1o tempo (SOLO il re'' dell'accordo <re'' sol''>) e re'' del 2o tempo; A20 re'' dei tempi 2, 3, 4.
+- \asterisco: G3/G4, G11, A23. Quello di G3/G4 sta sulla pagina sopra la stanghetta, tra i due segni di barre'.
+- \glide: i trattini "2 —" (dopo il mi' di A10) e "— 2" (prima del mi' di A11) = dito 2 guida tra le due note
+  del medio. Per il \glide le due cifre sono tornate neutre (-2): sulla pagina il 2 di A10 e' a destra e quello di
+  A11 a sinistra della nota.
+Restano parole/descrizioni:
+- A12 "(cerchio tratt.)": cerchio leggero tratteggiato attorno a tutto l'accordo del 1o tempo (note di alto e medio
+  insieme), forse cancellato: non e' un cerchio su una testa, non so se vale. Idem i cerchi tratteggiati di A11 e A23
+  (solo qui in NOTE).
+- A39 "[ ?": parentesi troppo debole per dirla segno.
+- A27 "(p)": sulla pagina la p e' davvero chiusa in una parentesi/cerchietto leggero; e' una lettera, non una nota,
+  quindi \traParentesi non serve. \traParentesi e \barreDa/\barreA non usati: non ho visto note tra parentesi tonde
+  ne' linee orizzontali dopo "II" o "IV POS".
+- G12 "(dopo la doppia stanghetta: ↗ e ricciolo)": segno non capito, resta descritto.
+- Frecce "↗" (G4, verso BARRE 5 CORDE), "↓" (G10, STOP AL POLLICE; A11 "4↓"): approssimazioni delle frecce disegnate.
+  Sopra l'ultimo accordo di G4 c'e' anche una grande punta "^" isolata (altra freccia verso l'alto?): non codificata.
+- A9 basso: il trattino tra il 2 del sol e il 2 del fad potrebbe essere un dito guida, ma si confonde con un taglio
+  addizionale: lasciato senza \glide.
+- I caratteri normalizzati automaticamente trasformano "TR?" di G9 nel segno di trillo con "?": la lettura resta dubbia.
+
+
 SEGNI NON ATTACCATI A UNA NOTA
 - Pag. 2, in testa, a matita in stampatello: "TILMANN HOPSTOCK, DAVID RUSSELL" (nomi di chitarristi; messo su A1).
 - Pag. 1, margine alto a destra, dentro un cerchio: "BARRE 5 CORDE"; una freccia vi arriva dal segno ad arco sopra

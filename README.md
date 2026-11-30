@@ -42,6 +42,24 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
+  Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
+  cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»
+  del Grave (battute 3 e 4) sono stati riletti: sono il segno di barré del
+  maestro, quello a cui punta la freccia di «Barré 5 corde». **Un solo lettore
+  per pagina, non controllato.** Non fedele nella forma: il maestro disegna un
+  arco sopra l'accordo, noi una parentesi quadra a sinistra; in una decina di
+  casi la sua parentesi scende fino al basso e la nostra abbraccia una voce
+  sola; in tre accordi è cerchiata una nota sola e noi cerchiamo l'accordo.
+  Restano a parole i segni senza equivalente o non capiti (frecce, cerchi
+  tratteggiati, il segno dopo il Grave 12, «4 — 4 — 4» alla 80, e altri).
+
+  | Che cosa | Dove |
+  |---|---|
+  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
+  | Che cosa resta a parole, e perché | [`pagine 1–2`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-1-2.txt), [`pagine 3–4`](brani/messiah-overture/fonti/manoscritto/segni-non-collocati-pagine-3-4.txt) |
+  | PDF di confronto | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
+  | Tabella dei segni | [`docs/segni-chitarra.md`](docs/segni-chitarra.md) |
 - **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
   Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
   (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino
@@ -50,11 +68,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   ancora applicati**: è in corso la rilettura dei punti dove c'era una
   descrizione a parole («(arco)», «[», «—»), per decidere caso per caso se è
   un barré, una legatura di frase o una parentesi.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Comandi nuovi | [`lib/chitarra.ly`](lib/chitarra.ly) |
-  | Tabella dei segni e riferimenti | [`docs/segni-chitarra.md`](docs/segni-chitarra.md) |
 - **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
   del manoscritto una parte dei segni era scritta come diteggiatura standard e
   una parte come testo libero (le letture incerte, i segni tra i righi), con
@@ -111,15 +124,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   dei righi sono misurate a mano: qualche ritaglio può tagliare un segno ai
   bordi. In testa alla pagina 2 del manoscritto si legge anche un'annotazione
   con due nomi (sembra «Tilmann Hopstock, David Russell»), non interpretata.
-- **2026-11-29 · Messiah, manoscritto: controllo delle pagine 3–4.** Mappa
-  confermata (Allegro 40–74 e 75–85; la 61 è divisa tra due righi; la 74 è un
-  accordo di un quarto, poi vuoto fino alla stanghetta). La pagina 4 non ha
-  correzioni. Nella pagina 3: **cinque correzioni sicure nel basso** (45, 50,
-  54, 61, 64: note sotto il rigo lette un grado troppo in alto) e **quattordici
-  a media o bassa sicurezza** nelle voci superiori (41, 57, 60, 63, 65, 67–70),
-  applicate ma da rivedere: lì è la parola di un lettore contro l'altro.
-  **Indecidibili sulla foto**: 43, 55, 58, 63, 70, 71, 73. **Viste solo a medio
-  ingrandimento**: 42, 44, 46, 53, 59, 62, 66, 72. Nessuno l'ha ancora suonato.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
