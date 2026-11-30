@@ -1,0 +1,79 @@
+=== NOTE ===
+Tutte le letture sono di UN solo lettore (questa sessione), dalle foto delle pagine 3 e 4, con ritagli ingranditi e contrasto
+aumentato; NON sono ancora state controllate da un lettore indipendente. Le cifre senza "?" sono lette con buona sicurezza;
+quelle in markup con "?" sono incerte. Le attribuzioni alla nota sono per vicinanza sulla pagina (dedotte quando la cifra
+sta fra due teste). Convenzione: "o" piccolo vicino a una nota = 0 (corda vuota) quando l'ho codificato -0.
+
+SEGNI NON ATTACCATI A UNA NOTA, O DI SIGNIFICATO INCERTO
+- A41: linea curva verticale a matita a destra del 2o accordo (arpeggio? stanghetta di prova?). All'inizio del basso un segno
+  "7" (pausa di croma?) seguito da una testa: il ritmo del basso potrebbe cominciare con una pausa, non con il do' legato.
+  Il "3" accanto al re'' del 4o accordo e' macchiato (codificato "3?").
+- A43: bequadro sul primo fa''; dopo il re' del basso i segni "-1" e "7" (dito 1 con trattino + pausa di croma? codificato "-1?");
+  linea verticale sottile a matita dopo il 5o ottavo; un segno a "^" (o 1?) in alto fra 6o e 7o ottavo, non codificato.
+- A44: fra il 2 del do' (accordo del 3o tempo) e il 2 del si seguente c'e' un trattino: "2 - 2" (dito guida).
+- A45: dopo l'ultimo mi basso un segno "-|" (codificato "-1?": dito 1 o pausa); dopo la stanghetta finale del sistema un segno a "Y".
+- A46: linea obliqua sottile a matita all'inizio della battuta; "P" a sinistra del primo do'' (bequadro mal fatto? codificato "P?");
+  sopra il 7o ottavo, sopra il rigo, un trattino spesso con testina, racchiuso da archi a matita ("segno cerchiato": nota
+  aggiunta/cancellata? significato ignoto); "+" sotto il rigo a cavallo della stanghetta finale. Il piccolo "o" sopra il la
+  basso e' codificato -0.
+- A48: il re'' del 7o ottavo e' CERCHIATO a matita (cerchio grande); trattino orizzontale sotto l'ultimo mi''; al 2o tempo sotto
+  il rigo c'e' una nota sbiadita/cancellata con un "3" sbiadito e ghirigori (non codificati); "3?" sotto il do'' del medio e' sbiadito.
+- A49: il re'' del 2o ottavo e' CERCHIATO a matita; a sinistra del primo la' si legge "3" e una "o" all'altezza del la'
+  (la "o" puo' essere la testa stessa o uno 0: codificato "3 o ?").
+- A50: nessuna cifra; un puntino sopra la travatura e un segno cancellato sotto l'ultimo re''.
+- A52: "1 0 2" scritto fra i sistemi 4 e 5, sopra la fine della battuta 52 (sopra 7o-8o ottavo): non so a quali note vada
+  (potrebbe anche riferirsi alla 49-50 del sistema sopra). Il "1" accanto al fad' del 4o tempo e' incerto.
+- A53: trattino verticale dopo il 2o accordo (5o ottavo).
+- A54: prima del re'' del 7o ottavo un segno a forma di "6" (quasi certamente un bequadro: codificato "6?"), con 1 sopra.
+- A55: sotto il 7o ottavo un 3 dentro un cerchio, cancellato con un tratto (numero di corda annullato?). Fra i due 4 di
+  mi''-fad'' un trattino.
+- A56: il "3?" sul red' (2o ottavo, medio) e' una macchia; al 7o ottavo teste doppie/ripassate nel medio; riquadro leggero a
+  matita attorno all'8o ottavo; la testa del la'' e' a forma di x. Fra i 2 di sol e fad del basso un trattino.
+- A58: "VII" con lunga parentesi quadra (barre' VII); il "2" sta sopra-destra della minima sol''; piccolo "o" sotto l'ultimo mi''
+  (corda vuota? codificato "o?").
+- A59: "II" con parentesi quadra (barre' II). I lettori precedenti danno un "4" sul mi'' del 2o tempo: a me le cifre sopra
+  questa battuta sembrano appartenere al sistema 6 (battuta 56); non codificato.
+- A60: nel primo accordo una testa triangolare in alto; legatura dall'ultimo mi' oltre la stanghetta. Al 4o tempo le cifre
+  1 (fad'), 4 (mi') e "3" (vicino al si basso) sono fitte: l'attribuzione e' dedotta (i lettori precedenti: 3 e 4 sotto fad' mi').
+- A61 (2a meta', sistema 8): "o" a sinistra del si' (testa vuota o 0: "o?"); due gambi in su senza testa nella prima meta'
+  (segnalati dai lettori precedenti, non ricontrollati).
+- A62: "3/" (3 con barra obliqua, oppure pausa di quarto) sopra il primo la'; arco di legatura sotto la fine della battuta;
+  "3?" sbiadito accanto al red''.
+- A63: sotto il rigo, a fine battuta, grande segno a matita sbiadito "( ^ )" (parentesi con arco); lo "0?" del si' e' un cerchietto.
+- A64: segno a V / di spunta dopo il do'2 del basso; puntino dopo il do''.
+- A66: sul 1o tempo un "3" con linea (o pausa di quarto dell'alto: "3/ ?"); una testa del primo accordo e' cerchiata o ripassata;
+  ghirigoro sotto il si'' del 2o tempo (3 o pausa: "3?"); dopo il 2 dell'ultimo mi'' un trattino che attraversa la stanghetta.
+- A67: sul 1o tempo c'e' una testa con gambo in su sui tagli SOPRA il rigo con un "4" accanto, che non corrisponde al mi''4 della
+  trascrizione (codificato "4?" sul 1o tempo: le note andrebbero ricontrollate); "+" sotto il rigo prima della stanghetta finale;
+  grande ovale a matita sbiadito sopra la stanghetta 67/68.
+- A69: fra i sistemi 10 e 11, sotto la battuta 69 e sopra la 72: "3", "m p", una stanghettina a "r/+" sul gambo del basso del 3o
+  tempo, e "a" fra i gambi di fad e sol. Li ho messi sotto la 69 (basso) con "?": potrebbero invece appartenere alla 72.
+- A70: il "4" sul la basso (corda vuota in prima posizione) e' letto chiaramente ma sorprende.
+- A71: lettere "a" (mi''), "m" (si'), "m" e una "a" sbiadita sopra il 3o ottavo; "+" sotto il rigo prima del 3o tempo
+  (attaccato al la2 del basso; pausa? correzione?).
+- A72: "3" sotto il fad' e "4" accanto al gambo del re' basso: quale cifra va a quale nota e' incerto; sotto il 4o ottavo leggo
+  "4" (i lettori precedenti "1"); "o" sopra il si'2: probabilmente la testa della minima, non codificato; "4?" sopra il 6o ottavo.
+- A73: "a ... a" sotto 2o e 4o ottavo con un archetto fra le due; parentesi a matita leggera attorno agli ultimi tre ottavi,
+  dalla quale una linea scende sotto il rigo e piega a destra (uncino).
+- A74: arco sopra la testa del si basso; a destra dell'accordo una linea sottile verticale che scende attraverso il rigo vuoto
+  sottostante e finisce con un uncino verso sinistra (segno di rimando / "segue a pagina 4"? significato non accertato).
+- A75: il 3 del fad'' del 3o tempo ha una lineetta verso la testa; "-3" (con trattino) sopra il sold''; fra i due 1 del basso
+  (do' si) un trattino.
+- A77: parentesi quadra alta prima del 3o tempo (da sopra il rigo a sotto il basso), senza numero romano; "1?" sull'ultimo si''.
+- A78: "1" o "7" a sinistra del primo la' del medio (dito 1 o pausa: "1?"); prima del re'' (7o ottavo) un segno a saetta/bequadro
+  ("(segno)") con 3 sotto.
+- A80: "4 - 4 - 4" sotto i bicordi del 2o-4o ottavo: non so a quale nota del bicordo (markup "4"); "2?" a sinistra del primo
+  bicordo del basso; un trattino tipo 1 a sinistra del primo la' (non codificato).
+- A83: "4?" triangolare sotto il re''16; al 4o tempo "1" accanto al mi' (markup "1 (mi')" perche' il la sotto e' senza cifra) e
+  un "2" piu' in basso a sinistra, attribuito per deduzione al la' dell'alto ("2?"); segno quadrato a "Π" sopra-sinistra del 4o
+  tempo (bequadro? non codificato); trattino di portamento dopo l'accordo verso la 84.
+- A84: 4 CERCHIATO (numero di corda) sotto il rigo, appena a sinistra del 3o tempo: attribuito al fad' (dito 1) per deduzione
+  (fad' sulla 4a corda in IV posizione; e' coerente con red' 3, si 4, la 2, mi' 4); "-1" a sinistra del mi' del medio.
+- A51, A79, A85: nessun segno.
+
+SICUREZZA PER SISTEMA
+Pagina 3:  s1 (40-42) alta;  s2 (43-45) alta per le cifre, bassa per "-1?";  s3 (46-48) alta per le cifre, segni strani non
+interpretati;  s4 (49-51) media (pochi segni);  s5 (52-54) media: 53-54 buone, 52 bassa;  s6 (55-57) medio-alta (56 fitta);
+s7 (58-60) alta per VII e II, media per la 60;  s8 (61b-64) media;  s9 (65-68) medio-alta (66 e 67 1o tempo dubbie);
+s10 (69-71) alta per le cifre, media per le lettere p-i-m-a;  s11 (72-74) media: lettere "p" chiare, cifre della 72 dubbie.
+Pagina 4:  s1 (75-77) alta;  s2 (78-80) medio-alta;  s3 (81-84) alta (83 4o tempo media);  s4 (85) nessun segno.

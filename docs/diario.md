@@ -3,6 +3,13 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-27 · Inglese, licenze, bozze dei post.** Aggiunti il README in
+  inglese (tradotto dall'assistente, **non riletto da un madrelingua**; diario
+  e tabella dei PDF restano solo in italiano), un prospetto delle licenze e due
+  bozze di messaggi per presentare il progetto. **Niente è stato pubblicato
+  fuori dal repository.** Le licenze di partiture e testi sono solo una
+  *proposta*; la trascrizione del maestro M. Vercesi resta a diritti riservati
+  finché non decide lui.
 - **2026-11-27 · Vivaldi RV 93, primo movimento: controllo del secondo lettore.**
   Un lettore indipendente ha confrontato le 51 battute con l'autografo: la
   lettura regge, con **quattro correzioni** applicate (40: levare dei violini;
