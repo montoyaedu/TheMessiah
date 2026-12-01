@@ -42,6 +42,28 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Allegro 1–20: terza lettura, e un errore dei PDF di confronto.**
+  **L'inizio dell'Allegro «diviso male» era un difetto nostro di
+  impaginazione, non di lettura**: nei PDF di confronto ogni battuta è incisa
+  a parte nella larghezza della sua battuta nella foto; la prima, con chiave,
+  tonalità e tempo, non ci stava e sforava, così la sua stanghetta cadeva
+  dentro la seconda. Ora una battuta che non ci sta viene stretta in
+  orizzontale (succede a due: Allegro 1 e Grave 12). Manoscritto, sorgente e
+  misure erano giusti, e la riduzione conferma la divisione. Terza lettura
+  delle battute 1–20 con la riduzione: **otto battute ritoccate** (5, 7, 8, 10,
+  11, 15, 19, 20: una pausa e una testa doppia che non c'erano, tre legature,
+  il do naturale alla 10, le teste della 11 ridistribuite tra le voci); il do♯
+  della battuta 6 è confermato; nessuna linea intera mancante. **Un solo
+  lettore.** Poco sicuri: il fa♯ aggiunto alla 8 (dedotto), il basso e il la
+  della 11. Indecidibili: 12, 18, 19, 20. Le battute 21–85 sono ancora in
+  rilettura. *Ho guardato una pagina del PDF (Allegro 1–7).*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Terza lettura, battuta per battuta | [`terza-lettura-allegro-1-20.txt`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-1-20.txt) |
+  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | Correzione dell'impaginazione | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
   Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
   riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei
@@ -57,12 +79,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   lettura dell'Allegro è stata interrotta e non ha lasciato risultati**: le
   note dell'Allegro sono ancora quelle del secondo lettore. *Ho guardato una
   pagina del PDF a tre righe (Grave 5–12).*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Sigle e gradi | [`armonia/manoscritto.ly`](brani/messiah-overture/armonia/manoscritto.ly) |
-  | Analisi, battuta per battuta, con i dubbi | [`analisi-armonica-riduzione.txt`](brani/messiah-overture/fonti/analisi-armonica-riduzione.txt) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
   Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
   l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è
@@ -130,13 +146,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   cerniera»: valgono come storia dell'errore. *È un esempio di lettura data
   per sicura da due lettori e sbagliata: le altre parole («Barré 5 corde»,
   «Stop al pollice», «IV pos») non sono state ricontrollate.*
-- **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
-  Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
-  più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è
-  il rigo in esame: così i segni lontani dal rigo non costringono ad aprire il
-  PDF del manoscritto. Il primo rigo del Grave non si allarga verso l'alto, per
-  non includere il riquadro del titolo. I PDF passano a 11 pagine (maestro) e
-  più per quello di lavoro. *Cambiano solo i ritagli; ho guardato una pagina.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

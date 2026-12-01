@@ -1,0 +1,225 @@
+THIRD READING - ALLEGRO 1-20 (manuscript page 2, systems 1-6 + bar 20) - one reader, to be checked
+Source image: embedded scan of "Messiah Overture for guitar-2.pdf" (4912x6968), crops of one bar / half bar, 4-8x.
+Reduction: Schirmer 1912, page 2 rendered at 400 dpi, bar by bar.
+"read" = seen on the manuscript; "DEDUCED" = not seen as such; reduction pitches are sounding = same staff position as the guitar writing.
+
+=====================================================================
+FINDING 1 - THE BEGINNING OF THE ALLEGRO (system 1, bars 1-4)
+=====================================================================
+The manuscript, the transcription (manoscritto.ly) and geometria.json are all CORRECT. The wrong division exists
+only in the ENGRAVED ROW of the comparison sheets.
+
+What is on system 1 (x = fraction of the page rendered at 220 dpi, as in geometria.json; all read, high confidence):
+  clef .13-.15 | key sharp .155 | "C" .185 | QUARTER REST .215-.225 (in the upper part of the staff, alone)
+  si''  .263  (head above one ledger line, quarter, stem down)
+  sol'' .288  (quarter)      fad'' .320 - mi'' .340 (two eighths, beamed below)
+  BARLINE .365
+  fad'' .397   si' .418   fad'' .447   # + sold'' .480-.487 ("TR" above)
+  BARLINE .523 (thinner and lighter than the others, but it runs from the top line to below the bottom line and
+                has no head: it is a barline; the bar it closes holds exactly four quarters)
+  la'' .555   mi'' .583   la'' half note .615 (tie)
+  BARLINE .647
+  eight eighths la'' si'' sol'' la'' | fad'' si'' la'' si'' (.672 ... .827), fingerings 3 4 1 3
+  BARLINE .840
+=> bar 1 = rest + si sol fad-mi (4/4), exactly as the reduction prints it (quarter rest, b'' g'' f#''-e'');
+   bar 2 = fad si fad sold; bar 3 = la mi la2; bar 4 = 8 eighths. Same as the reduction bars 1-4.
+=> geometria.json system 1  x = [0.122, 0.365, 0.522, 0.647, 0.84]: confirmed (my measures .365 / .523 / .647 / .840,
+   all within 0.002). No corrected fractions needed. The doubt "between bars 2-3" is resolved: barline at .523.
+=> manoscritto.ly bars 1-4 are divided correctly. Nothing propagates: the pencil numbers 1, 5, 8, 11, 14, 17, 20
+   agree with my bar count on systems 1-7 (4,3,3,3,3,3 bars, then bar 20). I did not look at system 8 (24).
+
+Where the wrong division really is: docs/revisione/messiah-tre-righe.pdf, page 3, third row (the engraving under the
+photo; the same routine makes the other comparison sheets, which I did not open). There bar 1 shows the quarter
+rest GLUED to the si, then sol, fad, and mi glued to a second fad; the barline comes only after that fad, and bar 2
+is left with si fad sold. So bar 1 LOOKS like five quarters and bar 2 like three. That fad is the first note of
+bar 2: the image of bar 1 is wider than the slot it is pasted in (strumenti/confronto_manoscritto.py,
+incidi_battute: each bar is engraved alone at the width of the manuscript bar) and its closing barline lands
+inside bar 2. Cause NOT verified (I did not run the tool): probably bar 1, which also carries clef, key and "C",
+does not fit in its measured width. The normal edition (pdf/messiah-overture/overture-manoscritto-bozza.pdf) and
+overture-classica.pdf engrave bar 1 correctly (rest, si, sol, fad-mi | fad si fad sold).
+
+=====================================================================
+FINDING 2 - BAR 6, THIRD QUARTER
+=====================================================================
+dod'' is right. Reduction bar 6, lower voice: c#'' (sharp printed) f#' c#'' d#'' - no natural before the second c'',
+so the sharp of the first beat is still in force. Manuscript: sharp before the first do'', third quarter is a head
+in the do'' space with no accidental (read, high). The old do natural has no support in either source.
+
+=====================================================================
+BAR BY BAR
+=====================================================================
+%A1
+alto: r4 si''4 sol''4 fad''8 mi''8
+medio: s1
+basso: s1
+cambiato: no
+originale: RH quarter rest, b'' g'' f#''8 e''8; LH rest. Kept as is.
+fiducia: alto high (rest drawn; all read)
+
+%A2
+alto: fad''4 si'4 fad''4 sold''4
+medio: s1
+basso: s1
+cambiato: no
+originale: f#'' b' f#'' g#'' (tr). Kept; "TR" written, no grace notes.
+fiducia: alto high
+
+%A3
+alto: la''4 mi''4 la''2~
+medio: s1
+basso: s1
+cambiato: no
+originale: a'' e'' a''2 tied. Kept.
+fiducia: alto high
+
+%A4
+alto: la''8 si''8 sol''8 la''8 fad''8 si''8 la''8 si''8
+medio: s1
+basso: s1
+cambiato: no
+originale: a''(tied) b'' g'' a'' f#'' b'' a'' b''. Kept. (The reduction prints a natural before the g''; none in the manuscript, none needed.)
+fiducia: alto high
+
+%A5
+alto: sol''4 mi''4 si''2~
+medio: s2 re''4 dod''8 si'8
+basso: s1
+cambiato: yes - medio "r4 mi''4" replaced by "s2". The manuscript has NO rest in this bar and ONE mi'' head (stem down); the current file engraves a rest and a second mi'' next to the first.
+originale: RH upper g''4 e''4 b''2~; lower quarter rest, e'' (the same head, double stem), d'', c#''8 b'8. The teacher wrote one line sol mi re dod-si (all stems down) with the half note si'' above (stem up): rest dropped, shared head written once.
+fiducia: alto high, medio high. Alternative if the answer must show its first note in its own voice: alto sol''4 s4 si''2~ / medio s4 mi''4 re''4 dod''8 si'8 (same heads). Tie si''-si'' into A6 read.
+
+%A6
+alto: si''4 la''8 sol''8 la''4 sol''8 fad''8
+medio: dod''4 fad'4 dod''4 red''4
+basso: s1
+cambiato: no
+originale: upper b''(tied) a''8 g''8 a''4 g''8 f#''8; lower c#'' f#' c#'' d#''. Kept. See finding 2.
+fiducia: alto high, medio high (third quarter dod'': read in the do'' space, sharp from beat 1)
+
+%A7
+alto: sol''2~ sol''8 fad''8 sol''8 mi''8
+medio: mi''4 si'4 mi''2
+basso: s1
+cambiato: yes - tie after medio mi''2 removed: no tie is drawn there (the only arc is above, sol''-sol''), and A8 begins with fad'', not mi''.
+originale: upper g''2~ g''8 f#'' g'' e''; lower e''4 b'4 e''2 TIED into bar 8. The teacher kept the notes and dropped the tie (see A8).
+fiducia: alto high, medio high
+
+%A8
+alto: fad''4 si''4~ si''4 lad''4
+medio: fad''8 fad''8 re''8 mi''8 dod''8 fad''8 mi''8 fad''8
+basso: s1
+cambiato: yes (low-medium) - alto beat 1 "s4" -> "fad''4".
+originale: upper f#''4 b''4~ b''4 a#''4; lower e''8 (tied) f#''8 d''8 e''8 c#''8 f#''8 e''8 f#''8. The teacher wrote fad'' fad'' for the first two eighths (both heads on the top line: read, confirmed for the third time) instead of mi''(tied) fad''.
+fiducia: medio high. alto beats 2-4 high. alto beat 1: DEDUCED from a stem - above the staff, between the two fad'' heads (x .211), there is an up-stem with no head of its own, like the up-stems of the si'' and lad'' that follow; I take it as the upper voice's quarter fad'' sharing a head with the eighths (= reduction). No separate head exists: if a stem is not enough, keep s4.
+
+%A9
+alto: si''8 si'8 dod''8 red''8 mi''2~
+medio: red''4 fad'4 si'4 la'8 sol'8
+basso: s4 si4 sol4 fad8 mi8
+cambiato: no
+originale: RH upper b''8 b'8 c#''8 d#''8 e''2~; lower d#''4 f#'4 b'4 a'8 g'8; LH rest, b g f#8 e8 in octaves. Kept, bass without the lower octave.
+fiducia: alto medium-high, medio high, basso high (ledger strokes recounted: si under 1, sol under 2, fad on the 3rd, mi under 3). Notation detail not encoded: on beat 1 the red'' has a stem down beamed to the si' (red''8 si'8 as a pair), the si'' has its own flag; same sound. The mi''2 is an odd open shape with a long up-stem.
+
+%A10
+alto: mi''4 re''8 dod''8 re''4 do''8 si'8
+medio: la'4 fad'4~ <fad' la'>4 mi'4
+basso: fad4 si4 fad4 sold4
+cambiato: yes - (1) alto beat 4 dod''8 -> do''8 (natural); (2) medio beat 3: la' ADDED above the tied fad'.
+originale: upper e''(tied) NATURAL d''8 #c''8 d''4 NATURAL c''8 b'8; lower a'4 f#'4~ <f#' a'>4 e'4; LH f# B f# g# in octaves. The teacher kept everything; bass si written above the fad (octave moved), no lower octaves.
+fiducia: alto medium-high - the natural before the last do'' is the writer's box-shaped natural (as the second reader said) and the reduction prints a natural there too: the two sources agree. medio beat 3 medium: under the re'' there are two slanted head strokes in one column, one in the la' space and one in the fad' space (thinner than the usual heads, no stem of their own); the current file has only fad'. basso medium-high: beat 4 sold = sharp read, head under the second ledger stroke (the first stroke coincides with the bottom of the circle drawn round the mi').
+
+%A11
+alto: do''4. si'8 la'8 si'8 do''4
+medio: mi'4 <mi' sold'>8 re'8 do'8 sol'8 <fad' la'>8 mi'8
+basso: la4 mi4 la4 la4~
+cambiato: yes - same heads as before, redistributed after reading the reduction, and: one la' removed on beat 3 (only ONE la' head is drawn there; the file had it in both alto and medio); sold' not repeated on the second eighth of beat 2; bass la restruck on beat 4 (low).
+originale: upper c''4. b'8 a'8 b'8 c''4; lower e'4 <e' g#'>8 d'8 c'8 g'(natural)8 <f#' a'>8 e'8; LH a4 e4 a2~ in octaves. The teacher kept every note of the right hand at pitch.
+fiducia: first half high (do'', circled mi', la bass; # sold' over circled mi', mi bass under 3 strokes; then re' with si' above). Beat 3 medium-high: la' with do' (cross on the 1st ledger) and la (cross on the 2nd); then natural + sol' with si' above. Beat 4 medium: small do'' above, la' drawn as a large X (ordinary head? struck out? cannot tell), fad', then mi'. The split into alto/medio is DEDUCED from the reduction (stems are too faint to follow).
+  Open points: (a) after the sold' of beat 2 there is a short dash at the same height - maybe "hold it"; the old <re' sold'>8 restruck it; alternative <mi' sold'~>8 <re' sold'>8. (b) basso: a cross at la height (between si and la) stands under beat 4, and the thick tie into A12 starts right after it: I read la4 la4~ (LOW confidence). In the reduction the la is a half note: alternative la4 mi4 la2~ (the previous reading), or the cross is something else.
+
+%A12
+alto: red''4 mi''4~ mi''4 red''4
+medio: <fad' si'>4 mi'8 do''8 la'4 <fad' si'>4
+basso: la8 si8 sol8 la8 fad8 si8 la8 si8
+cambiato: no
+originale: RH <f#' b' d#''>4. (dotted) with e'+e'' on beat 2, c''8, <a' e''>4, <f#' b' d#''>4; LH a b g a f# b a b in octaves. Kept; the inner fad'/si' are not dotted in the manuscript.
+fiducia: alto high, medio medium (mi' circled with a 2, do'' with a flag: whether mi' is an eighth or a quarter under the do'' cannot be told; last fad' drawn low, almost on the mi' line), basso medium-high (all eight ledger notes recounted).
+
+%A13
+alto: mi''4 si'4 s2
+medio: <mi' si'>4 sol'4~ sol'8 mi'8 fad'8 sol'8
+basso: sol4 mi'4 mi2~
+cambiato: no
+originale: RH <e' b' e''>4 <e' g' b'>4 then g'8(tied) e'8 f#'8 g'8 under a half rest; LH g4 e4 then e'2+e2 tied. Kept; beat-2 bass written as mi' in the staff, then the low open mi (octaves moved).
+fiducia: alto high, medio medium-high, basso medium (low mi2: open head under three strokes; I could not see its tie in my crop - the area overlaps system 5).
+
+%A14
+alto: la'8 si'8 sol'8 la'8 fad'8 si'8 la'8 si'8
+medio: s1
+basso: mi2 red'2
+cambiato: no
+originale: RH a' b' g' a' f#' b' a' b' under a whole rest; LH e'2+e2 (tied), d#'2+d#2. Kept; bass low mi then red' just under the staff.
+fiducia: alto high, basso medium-high. The "o" and the barred-4 sign under beat 2 are fingerings, not notes.
+
+%A15
+alto: sol'4 mi'8 fad'8 sol'2~
+medio: s2 s8 sol'8 la'8 si'8
+basso: mi4 s2.
+cambiato: yes (rests only) - "r2 r8" -> "s2 s8": neither rest is drawn.
+originale: RH lower g'4 e'8 f#'8 g'2~ ; upper half rest, eighth rest, g'8 a'8 b'8; LH e'+e quarter, rests. Kept without rests; bass low mi only.
+fiducia: alto high, medio high, basso medium-high (head under 3 strokes). The open circles under the entering eighths are "o" (open strings sol', si') and a 4, not notes. NOTE: the long arc under the eighths starts at the half note and reaches the barline: it is the tie sol'2 ~ sol'2 of A16, which in the file sits in the other voice (medio). To make the tie land, swap the voices in this bar: alto s2 s8 sol'8 la'8 si'8 / medio sol'4 mi'8 fad'8 sol'2~ (same notes; assignment only).
+
+%A16
+alto: do''8 re''8 si'8 do''8 la'8 re''8 do''8 re''8
+medio: sol'2 fad'2
+basso: s1
+cambiato: no
+originale: upper c'' d'' b' c'' a' d'' c'' d''; lower g'2 (tied) f#'2; LH rest. Kept.
+fiducia: alto high, medio high. The small open circle with a hook under the si' is an "o" (open string), not a note.
+
+%A17
+alto: s4 re''4 <sol' sol''~>2
+medio: <sol' si'>4 si'8 la'8 si'8 si'8 do''8 re''8
+basso: s2 r8 sol8 la8 si8
+cambiato: no (the bass eighth rest is not drawn: s8 would be literal)
+originale: RH <g' b'>4, then d''4 over b'8 a'8, then g''2~ over b'8 b'8 c''8 d''8; LH half rest, eighth rest, g a b in octaves. Kept. ADDED by the teacher: an open half note sol' (stem down) on beat 3, not in the reduction.
+fiducia: alto medium-high (sol'' circled; sol'2 clearly drawn), medio medium-high, basso medium-high (sol under 2 strokes, la on the 2nd, si under 1).
+
+%A18
+alto: sol''2 fad''2
+medio: mi''8 fad''8 re''8 mi''8 do''4 la'4
+basso: do'8 re'8 si8 do'8 la8 re'8 do'8 re'8
+cambiato: no
+originale: upper g''2 (tied) f#''2; inner e''8 f#''8 d''8 e''8 c''4 a'4; LH c' d' b c' a d' c' d' in octaves. Kept at pitch, bass without the lower octave.
+fiducia: medio medium-high, basso medium-high. alto: fad''2 read; the sol''2 of beat 1 is NOT drawn - in the reduction (tied), not seen in the manuscript: DEDUCED. The sign before the re'' is a natural (apparently in faint round brackets), not a note and not a tie. The long vertical line above it is the stem of the low mi of A15 in the system above.
+
+%A19
+alto: <re'' sol''>4 re''4 si''4 la''8 sol''8
+medio: s4 si'4 <sol' re''~>2
+basso: si4 sol4 s2
+cambiato: yes - tie added on the re'' of the half-note dyad.
+originale: RH <d'' g''>4, quarter rest, d''2~ (lower); upper quarter rest, d'''4, b''4, a''8 g''8; LH b4 g4 in octaves, then d'2. The teacher: re'' (circled) instead of the high d''' on beat 2, si' added on beat 2, sol' added under the re''2 (the LH d' is dropped).
+fiducia: alto medium (beat 3: head well above one ledger stroke, no second stroke: si''; do''' not excluded), medio medium, basso medium-high. Tie medium-high: an arc starts at the height of the re'' line right after the open re''2, runs to the end of the system and arrives at the re'' of A20 at the start of system 7 (the earlier note placed it on la''-sol''); the reduction ties the same d''.
+
+%A20
+alto: la''4 re''4 re''4 re''4~
+medio: <fad' re''>4 si'4 la'4 sol'8 fad'8
+basso: s4 sol'4 fad'4 mi'8 re'8
+cambiato: yes - tie added after the last re'' (drawn across the barline into A21; it was recorded by the earlier reader but not encoded).
+originale: upper a''4 d''4 d''2~ ; inner d''4 (tied) b'4 a'4 g'8 f#'8; LH rest, g f# e8 d8 in octaves. The teacher: re'' restruck on every beat (circled on 2, 3, 4) instead of the half note; bass line written in the staff (sol' fad' mi' re'), i.e. an octave ABOVE the reduction's g f# e d; fad' ADDED on beat 1 (not in the reduction).
+fiducia: alto medium-high, medio medium (beat 1 lowest head lies between the fad' space and the sol' line: fad' more likely, sol' possible), basso medium-high.
+  Unassigned: at beat 4, left of the stem, a hook like "ɔ" at sol' height and under it a head-like stroke at re' height. Five strokes for four expected notes (sol' mi' / fad' re'). Could be a "?", a correction, or an extra re': cannot tell.
+
+=====================================================================
+SUMMARY
+=====================================================================
+Division of the Allegro: correct in manuscript, transcription and geometria.json; the fault is in the engraved row of the comparison sheet (finding 1).
+Bars changed (8): 5, 7, 8, 10, 11, 15, 19, 20 (A11 is mostly a redistribution of the same heads; A15 rests only). No change: 1-4, 6, 9, 12-14, 16-18.
+Notes ADDED: A10 la' on beat 3 (medium); A8 upper fad''4 on beat 1 (low-medium, from a stem); A11 bass la restruck on beat 4 (low).
+Notes REMOVED: A5 duplicate mi'' and the rest; A11 duplicate la' on beat 3 and the restruck sold'.
+Pitch changed: A10 beat 4 dod'' -> do'' natural (both sources).
+Ties: A7 medio tie removed; A19 re''~ and A20 re''~ added.
+Rests not drawn in the manuscript: A5 (r4), A15 (r2 r8), A17 bass (r8).
+No whole parallel line was found missing in bars 1-20.
+Undecidable from the photo: A8 whether the headless stem counts as a note; A11 beat 4 (X-shaped la', the cross under the beat, the dash after sold'); A12 mi' eighth or quarter; A18 sol''2 held or not; A19 si''/do'''; A20 beat-1 fad'/sol' and the extra marks at beat 4.
+Not verified: stems and voice assignment in A9-A13 (deduced from the reduction where stems are faint); fingerings were looked at only to keep them apart from notes; system 8 (pencil number 24) not examined; the cause of the comparison-sheet fault not tested. Every bar 1-20 was examined at full zoom. Nothing was written in the repository.

@@ -133,11 +133,27 @@ def incidi_battute(lavori, voci, dita, accordi, tmp):
                        capture_output=True, text=True)
     if r.returncode:
         sys.exit("LilyPond:\n" + "\n".join(l for l in r.stderr.splitlines() if "error" in l.lower())[-3000:])
-    out = []
+    out, strette = [], []
     for k, (et, px, primo) in enumerate(lavori):
         p = os.path.join(tmp, "battute-page%d.png" % (k + 1)) if len(lavori) > 1 else os.path.join(tmp, "battute.png")
         im = Image.open(p).convert("RGB")
+        # se la battuta incisa e' piu' larga del suo spazio (succede con chiave, tonalita' e
+        # tempo, o con battute fitte) LilyPond sfora: la si stringe in orizzontale, altrimenti
+        # la stanghetta finirebbe dentro la battuta seguente
+        yc = int(RIGO_MM / 25.4 * DPI)
+        fascia = im.crop((SBORDO_PX, yc - 24, im.width, yc + 24)).convert("L").point(lambda q: 255 if q < 140 else 0)
+        bb = fascia.getbbox()
+        vero = bb[2] if bb else px
+        if vero > px + 3:
+            corpo = im.crop((SBORDO_PX, 0, SBORDO_PX + vero + 2, im.height)).resize((px, im.height))
+            nuovo = Image.new("RGB", (px + 2 * SBORDO_PX, im.height), "white")
+            nuovo.paste(im.crop((0, 0, SBORDO_PX, im.height)), (0, 0))
+            nuovo.paste(corpo, (SBORDO_PX, 0))
+            im = nuovo
+            strette.append((et, round(vero / px, 2)))
         out.append(im.crop((0, 0, min(im.width, px + 2 * SBORDO_PX), im.height)))
+    if strette:
+        print("battute strette in orizzontale (rapporto):", " ".join("%s %.2f" % s for s in strette))
     return out
 
 

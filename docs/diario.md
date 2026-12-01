@@ -3,6 +3,13 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
+  Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
+  più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è
+  il rigo in esame: così i segni lontani dal rigo non costringono ad aprire il
+  PDF del manoscritto. Il primo rigo del Grave non si allarga verso l'alto, per
+  non includere il riquadro del titolo. I PDF passano a 11 pagine (maestro) e
+  più per quello di lavoro. *Cambiano solo i ritagli; ho guardato una pagina.*
 - **2026-11-30 · Confronto col manoscritto: battuta sotto battuta, e versione per il maestro.**
   Righi e stanghette delle quattro pagine sono stati **misurati** (30 righi, 98
   segmenti) e ogni battuta incisa è ora larga quanto la battuta nella foto e

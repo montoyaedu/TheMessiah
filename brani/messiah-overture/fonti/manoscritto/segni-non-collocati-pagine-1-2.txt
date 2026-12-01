@@ -88,7 +88,7 @@ Restano parole/descrizioni:
 - A27 "(p)": sulla pagina la p e' davvero chiusa in una parentesi/cerchietto leggero; e' una lettera, non una nota,
   quindi \traParentesi non serve. \traParentesi e \barreDa/\barreA non usati: non ho visto note tra parentesi tonde
   ne' linee orizzontali dopo "II" o "IV POS".
-- G12 "(dopo la doppia stanghetta: ↗ e ricciolo)": segno non capito, resta descritto.
+- G12 "(↗ ricciolo)": segno non capito, resta descritto.
 - Frecce "↗" (G4, verso BARRE 5 CORDE), "↓" (G10, STOP AL POLLICE; A11 "4↓"): approssimazioni delle frecce disegnate.
   Sopra l'ultimo accordo di G4 c'e' anche una grande punta "^" isolata (altra freccia verso l'alto?): non codificata.
 - A9 basso: il trattino tra il 2 del sol e il 2 del fad potrebbe essere un dito guida, ma si confonde con un taglio

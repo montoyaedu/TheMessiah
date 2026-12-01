@@ -7,7 +7,7 @@
 % Altezze SCRITTE, come nel manoscritto (notazione di chitarra): suonano
 % un'ottava sotto. Il layer layers/manoscritto.ly le porta ai suoni reali.
 %
-% STATO: Note LETTE e CONTROLLATE da un secondo lettore; il Grave riletto una terza volta col confronto della riduzione Schirmer (l'Allegro e' in rilettura). Le correzioni sono nei commenti, con il grado di sicurezza.
+% STATO: Note LETTE e CONTROLLATE da un secondo lettore; Grave e Allegro 1-20 riletti una terza volta col confronto della riduzione Schirmer (Allegro 21-85 in rilettura). Le correzioni sono nei commenti, con il grado di sicurezza.
 % Le letture grezze, con il grado di fiducia e le diteggiature lette, sono in
 % fonti/manoscritto/lettura-pagine-1-2.txt e lettura-pagine-3-4.txt.
 %
@@ -16,7 +16,7 @@
 %   seconda volta (battuta 13) nel manoscritto non c'e'.
 % - Allegro 74: nel manoscritto c'e' un solo accordo di un quarto, poi il rigo
 %   e' vuoto: il soggetto che segue (si sol fad-mi) e' sottinteso ed e' aggiunto
-%   qui su indicazione del chitarrista.
+%   qui su indicazione del chitarrista (la riduzione lo conferma).
 % - Allegro 61: e' divisa tra due righi; il ritmo della prima meta' e' incerto.
 % - Battute dubbie: Grave 5, 7, 8, 12; Allegro 11, 26, 30, 39, 45, 58, 60, 61,
 %   63, 64, 69, 71, 72, 73.
@@ -127,13 +127,13 @@ msAllegroAlto = {
     %7
     sol''2~ sol''8 fad''8 sol''8 mi''8 |
     %8
-    s4 si''4~ si''4 lad''4 |
+    fad''4 si''4~ si''4 lad''4 |   % 3a lettura con la riduzione: fad'' sul primo tempo DEDOTTO da un gambo senza testa e dalla riduzione (sicurezza medio-bassa)
     %9
     si''8 si'8 dod''8 red''8 mi''2~ |
     %10
-    mi''4 re''8 dod''8 re''4 dod''8 si'8 |
+    mi''4 re''8 dod''8 re''4 do''8 si'8 |   % 3a lettura con la riduzione: do naturale sul quarto tempo (c'e' il bequadro del maestro, e la riduzione lo stampa)
     %11
-    do''4. si'8 la'8 sol'8 fad'8 mi'8 |
+    do''4. si'8 la'8 si'8 do''4 |   % 3a lettura con la riduzione: le stesse teste ridistribuite tra le voci secondo la riduzione
     %12
     red''4 mi''4~ mi''4 red''4 |
     %13
@@ -151,7 +151,7 @@ msAllegroAlto = {
     %19
     <re'' sol''>4 re''4 si''4 la''8 sol''8 |
     %20
-    la''4 re''4 re''4 re''4 |
+    la''4 re''4 re''4 re''4~ |   % 3a lettura con la riduzione: legatura disegnata verso la 21
     %21
     re''4 mi''4 do''4 si'8 la'8 |
     %22
@@ -296,19 +296,19 @@ msAllegroMedio = {
     %4
     s1 |
     %5
-    r4 mi''4 re''4 dod''8 si'8 |
+    s2 re''4 dod''8 si'8 |   % 3a lettura con la riduzione: nel manoscritto non c'e' la pausa e il mi'' e' una testa sola (quella dell'alto)
     %6
     dod''4 fad'4 dod''4 red''4 |
     %7
-    mi''4 si'4 mi''2~ |
+    mi''4 si'4 mi''2 |   % 3a lettura con la riduzione: nessuna legatura disegnata verso la 8 (la riduzione la ha, il maestro ribatte)
     %8
     fad''8 fad''8 re''8 mi''8 dod''8 fad''8 mi''8 fad''8 |
     %9
     red''4 fad'4 si'4 la'8 sol'8 |
     %10
-    la'4 fad'4~ fad'4 mi'4 |
+    la'4 fad'4~ <fad' la'>4 mi'4 |   % 3a lettura con la riduzione: sul terzo tempo anche un la' (media sicurezza)
     %11
-    mi'4 <mi' sold'>8 <re' sold'>8 <do' la'>8 si'8 <la' do''>4 |
+    mi'4 <mi' sold'>8 re'8 do'8 sol'8 <fad' la'>8 mi'8 |   % 3a lettura con la riduzione: vedi l'alto; il la' del quarto tempo e' disegnato come una X (testa o cancellatura?)
     %12
     <fad' si'>4 mi'8 do''8 la'4 <fad' si'>4 |
     %13
@@ -316,7 +316,7 @@ msAllegroMedio = {
     %14
     s1 |
     %15
-    r2 r8 sol'8 la'8 si'8 |
+    s2 s8 sol'8 la'8 si'8 |   % 3a lettura con la riduzione: le pause non sono disegnate
     %16
     sol'2 fad'2 |
     %17
@@ -324,7 +324,7 @@ msAllegroMedio = {
     %18
     mi''8 fad''8 re''8 mi''8 do''4 la'4 |
     %19
-    s4 si'4 <sol' re''>2 |
+    s4 si'4 <sol' re''~>2 |   % 3a lettura con la riduzione: l'arco in fondo al rigo e' la legatura del re'' verso la 20, come nella riduzione
     %20
     <fad' re''>4 si'4 la'4 sol'8 fad'8 |
     %21

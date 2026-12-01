@@ -38,7 +38,7 @@ msGraveAltoDita = {
     %11
     s4. s8 s4. \ditaDx \barre #2 ^\markup \dito "2" s8-3^\markup { \hspace #2 \dito "0" } \ditaSuGiu |
     %12
-    s2 s8. s16 s8._\markup { \dito "1?" } s16^\markup { \hspace #4 \italic "(dopo la doppia stanghetta: ↗ e ricciolo)" } |
+    s2 s8. s16 s8._\markup { \dito "1?" } s16^\markup { \hspace #4 \italic "(↗ ricciolo)" } |
 }
 
 msGraveMedioDita = {
@@ -117,7 +117,7 @@ msAllegroAltoDita = {
     %10
     s1 |
     %11
-    s4. s8 s8 s8 s8\sx 3 s8\dx 1^\markup \column { \destra "i" "4↓" } |
+    s4. s8 s8 s8 s4 |
     %12
     s4^\markup { \italic "(cerchio tratt.)" } s4 s4 s4 |
     %13
@@ -133,9 +133,9 @@ msAllegroAltoDita = {
     %18
     s2 s2\dx 2 |
     %19
-    \cerchia s4-3-4 \cerchia s4 s4 s8^4 s8\dx 1_( |
+    \cerchia s4-3-4 \cerchia s4 s4 s8^4 s8\dx 1 |
     %20
-    s4) \cerchia s4^2 \cerchia s4 \cerchia s4 |
+    s4 \cerchia s4^2 \cerchia s4 \cerchia s4 |
     %21
     s4 s4 s4_\markup { \dito "2?" } s8_4 s8 |
     %22
@@ -290,7 +290,7 @@ msAllegroMedioDita = {
     %10
     s4 s4 s4 \cerchia s4-2\glide |
     %11
-    \cerchia s4-2 \cerchia s8 s8 s8 s8 s4 |
+    \cerchia s4-2 \cerchia s8 s8 s8 s8 s8\sx 3 s8\dx 1^\markup \column { \destra "i" "4↓" } |
     %12
     s4 \cerchia s8\sx 2 s8 s4\dx 3 s4 |
     %13
