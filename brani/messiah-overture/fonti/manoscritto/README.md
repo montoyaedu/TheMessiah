@@ -10,6 +10,11 @@ di lavoro più che come una bella copia. I nomi in testa alla seconda pagina
 trillo (il «TR» della battuta 2 dell'Allegro) **su due corde**. *(Informazioni
 date dal chitarrista che ha preso le lezioni, non lette sulla pagina.)*
 
+**Errata delle letture grezze.** Nei file `lettura-*.txt` e `controllo-*.txt`,
+che restano come li hanno scritti i lettori, le parole sotto il secondo rigo del
+Grave sono lette «BARRE' A CERNIERA»: è sbagliato. Sono **«BARRE 4 CORDE»**
+(corretto dal chitarrista; nel layer delle diteggiature è già giusto).
+
 | File | Contenuto |
 |------|-----------|
 | `Messiah Overture for guitar-1.pdf` | Grave: tre righi (in alto a sinistra un riquadro con il titolo copre l'angolo della pagina) |

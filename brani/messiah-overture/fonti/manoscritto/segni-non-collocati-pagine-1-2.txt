@@ -21,7 +21,7 @@ APPROSSIMAZIONI DI POSIZIONE:
 - G2 "o": sulla pagina e' a SINISTRA dell'accordo, all'altezza del sol'; qui e' sotto il rigo. G4 "3" del 3o tempo:
   sulla pagina a destra del re'' (nota di mezzo), qui sotto il rigo. G4 "4?": a sinistra del si''.
 - "BARRE / 5 CORDE": due righe nel margine alto a destra, dentro un cerchio (non reso), la freccia sale dal segno
-  ad arco; qui e' sopra il 2o accordo di G4. "BARRE' / A CERNIERA": due righe sotto l'inizio del rigo 2, a sinistra
+  ad arco; qui e' sopra il 2o accordo di G4. "BARRE / 4 CORDE" (prima letto «BARRE' A CERNIERA»: corretto dal chitarrista): due righe sotto l'inizio del rigo 2, a sinistra
   della nota, unite al do' da una linea con punta di freccia (linea non resa). "STOP AL / POLLICE": due righe sotto
   il rigo 3, freccia in giu' dal secondo mi. Tutte le scritte sono in stampatello, quasi orizzontali: nessuna
   rotazione applicata (non ho visto inclinazioni nette).
@@ -110,7 +110,7 @@ SEGNI NON ATTACCATI A UNA NOTA
 - G1: sotto il "2 3" del secondo accordo c'e' un segno a freccia/"k" rivolto in su (verso G1 o testa di freccia dal
   la'' di G5?): non interpretato.
 - G5-G6: tre "a" minuscole sotto il rigo: sotto l'ultima croma di G5, sotto la stanghetta G5/G6 (non codificata),
-  sotto il re' di G6 (questa sottolineata). Lettera chiara, senso non chiaro (anulare? o legate a "BARRE' A CERNIERA").
+  sotto il re' di G6 (questa sottolineata). Lettera chiara, senso non chiaro (anulare? o legate a "BARRE 4 CORDE").
 - G6: dopo il primo accordo due piccoli zigzag sul rigo (punti di valore mal scritti? pausa?): non codificati.
 - G8, 4o tempo: accanto a una nota aggiunta molto grave (tre tagli e una testa sotto: mi/fa?), non presente nella
   trascrizione, c'e' un "1" e sotto un altro segno (1 o 4): l'ho messo come "1?" sul re' del basso.

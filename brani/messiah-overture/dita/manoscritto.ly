@@ -78,7 +78,7 @@ msGraveBassoDita = {
     %4
     s4. s8 s4.\dx 1 s8 |
     %5
-    s2_\markup { \hspace #-9 \column { "BARRE'" "  A CERNIERA" } } \ditaDx s4-3 \ditaSuGiu s4 |
+    s2_\markup { \hspace #-9 \column { "BARRE" "  4 CORDE" } } \ditaDx s4-3 \ditaSuGiu s4 |
     %6
     s2_\markup { \destra "a" } s4. s8 |
     %7

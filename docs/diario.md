@@ -3,6 +3,16 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Messiah, manoscritto: layer delle diteggiature completo.**
+  Aggiunte le pagine 3–4: 42 battute su 46 dell'Allegro 40–85 hanno segni (dita,
+  «VII» e «II» con parentesi alle 58–59, p-m-a alle 69–73, la corda 4 cerchiata
+  alla 84, note cerchiate, trattini di dito guida). Ora il layer copre tutto il
+  manoscritto. **Un solo lettore per pagina, nessun controllo indipendente**;
+  il collocamento è stato verificato solo a vista di pagina. Segni dubbi con
+  «?»; i non collocati in due elenchi. Il lettore segnala anche **due punti che
+  toccano le note** e che non ho cambiato: Allegro 67, primo tempo (una testa
+  acuta con un 4 che non corrisponde al mi scritto) e 41, basso (forse una pausa
+  di ottavo all'inizio invece del do legato).
 - **2026-11-30 · Messiah, manoscritto: layer delle diteggiature, pagine 1–2.**
   Dita, barré, parole e segni a matita del Grave e dell'Allegro 1–39 sono ora
   un layer (`dita/manoscritto.ly`) inciso sulle note, nella bozza e nel PDF di

@@ -42,6 +42,21 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, manoscritto: «Barré 4 corde», non «a cerniera».**
+  Le parole sotto il secondo rigo del Grave erano state lette «BARRE' A
+  CERNIERA» da due lettori e riportate così ovunque: **era sbagliato**. Il
+  chitarrista le ha corrette: sono «BARRE 4 CORDE». Corretto il layer e i due
+  PDF di confronto; le letture grezze restano com'erano, con un'errata nelle
+  fonti. Le voci più vecchie di questo diario parlano ancora di «barré a
+  cerniera»: valgono come storia dell'errore. *È un esempio di lettura data
+  per sicura da due lettori e sbagliata: le altre parole («Barré 5 corde»,
+  «Stop al pollice», «IV pos») non sono state ricontrollate.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Layer corretto | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
+  | Errata | [`brani/messiah-overture/fonti/manoscritto/README.md`](brani/messiah-overture/fonti/manoscritto/README.md) |
+  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
   Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
   più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è
@@ -49,12 +64,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   PDF del manoscritto. Il primo rigo del Grave non si allarga verso l'alto, per
   non includere il riquadro del titolo. I PDF passano a 11 pagine (maestro) e
   più per quello di lavoro. *Cambiano solo i ritagli; ho guardato una pagina.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | PDF per il maestro | [`docs/revisione/messiah-manoscritto-per-il-maestro.pdf`](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) |
-  | PDF di lavoro | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | Script (parametro `ARIA`) | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
 - **2026-11-30 · Confronto col manoscritto: battuta sotto battuta, e versione per il maestro.**
   Righi e stanghette delle quattro pagine sono stati **misurati** (30 righi, 98
   segmenti) e ogni battuta incisa è ora larga quanto la battuta nella foto e
@@ -116,16 +125,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   di ogni segno è in corso. Annotato nelle fonti che il manoscritto è nato in
   tempo reale durante le lezioni e che i nomi in testa alla pagina 2 rimandano
   al trillo su due corde (informazione del chitarrista, non letta sulla pagina).
-- **2026-11-30 · Messiah, manoscritto: layer delle diteggiature completo.**
-  Aggiunte le pagine 3–4: 42 battute su 46 dell'Allegro 40–85 hanno segni (dita,
-  «VII» e «II» con parentesi alle 58–59, p-m-a alle 69–73, la corda 4 cerchiata
-  alla 84, note cerchiate, trattini di dito guida). Ora il layer copre tutto il
-  manoscritto. **Un solo lettore per pagina, nessun controllo indipendente**;
-  il collocamento è stato verificato solo a vista di pagina. Segni dubbi con
-  «?»; i non collocati in due elenchi. Il lettore segnala anche **due punti che
-  toccano le note** e che non ho cambiato: Allegro 67, primo tempo (una testa
-  acuta con un 4 che non corrisponde al mi scritto) e 41, basso (forse una pausa
-  di ottavo all'inizio invece del do legato).
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
