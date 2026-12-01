@@ -6,7 +6,7 @@
 | Riduzioni scritte in questo repository (Elijah, «Comfort ye», RV 93, Moldava): sorgenti e PDF | `brani/mendelssohn-elijah/`, `brani/messiah-comfort-ye/`, `brani/vivaldi-rv93/`, `brani/smetana-moldava/` (tranne `fonti/`) e le cartelle corrispondenti di `pdf/` | **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it)** |
 | Testi e immagini (README, idee, diario, cronologia della chat, schede di revisione) | `*.md`, `docs/` | **CC BY-SA 4.0** |
 | Edizioni a stampa e autografi usati come fonte | `brani/*/fonti/*.pdf` | **Pubblico dominio**; la provenienza (IMSLP) è nel nome del file o nel README del brano |
-| Overture del Messiah: trascrizione per chitarra, foto del manoscritto, sorgenti e PDF che ne derivano | `brani/messiah-overture/`, `pdf/messiah-overture/`, `docs/revisione/messiah-manoscritto-*.pdf` | **Del maestro M. Vercesi. Tutti i diritti riservati**, finché non decide lui se e come concederla. *Da chiedere.* |
+| Overture del Messiah: trascrizione per chitarra, foto del manoscritto, sorgenti e PDF che ne derivano | `brani/messiah-overture/`, `pdf/messiah-overture/`, `docs/revisione/messiah-manoscritto-*.pdf`, `docs/revisione/messiah-tre-righe.pdf` | **Del maestro M. Vercesi. Tutti i diritti riservati**, finché non decide lui se e come concederla. *Da chiedere.* |
 
 ## Che cosa vuol dire CC BY-SA 4.0
 

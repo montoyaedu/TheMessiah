@@ -26,6 +26,8 @@ MS = BRANO + "/fonti/manoscritto/"
 LY = BRANO + "/music/manoscritto.ly"
 DITA = BRANO + "/dita/manoscritto.ly"
 GEO = MS + "geometria.json"
+RID = BRANO + "/fonti/riduzione-pianoforte-schirmer-1912.pdf"
+GEO_RID = BRANO + "/fonti/geometria-riduzione.json"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FONTB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 DPI = 200                      # pagine A4 del PDF
@@ -132,6 +134,44 @@ def incidi_battute(lavori, voci, dita, tmp):
     return out
 
 
+def battute_riduzione(tmp):
+    """ritagli delle battute della riduzione per pianoforte: etichetta -> immagine."""
+    geo = json.load(open(GEO_RID, encoding="utf-8"))
+    out = {}
+    for P in geo["pages"]:
+        src = os.path.join(tmp, "rid%d" % P["page"])
+        subprocess.run(["pdftoppm", "-r", "200", "-png", "-f", str(P["page"]), "-l", str(P["page"]), "-singlefile", RID, src], check=True)
+        im = Image.open(src + ".png").convert("RGB")
+        w, h = im.size
+        for S in P["systems"]:
+            for i, et in enumerate(S["bars"]):
+                out[et] = im.crop((int(S["x"][i] * w) - 2, int(S["y0"] * h), int(S["x"][i + 1] * w) + 4, int(S["y1"] * h)))
+    return out
+
+
+def riga_riduzione(seg, xs, rid, la, font):
+    """le battute della riduzione, ognuna sopra la sua battuta del manoscritto, tutte alla stessa scala."""
+    pezzi = []
+    for i, et in enumerate(seg):
+        chiave = re.match(r"[GA]\d+", et).group()
+        if et.endswith("b") or chiave not in rid:      # la seconda meta' di una battuta divisa e' gia' nel rigo sopra
+            continue
+        pezzi.append((i, chiave, rid[chiave]))
+    if not pezzi:
+        return None
+    scala = min(1.0, min((xs[i + 1] - xs[i] - 6) / im.width for i, _, im in pezzi))
+    scala = max(scala, 0.42)
+    alt = max(int(im.height * scala) for _, _, im in pezzi) + 22
+    tela = Image.new("RGB", (la, alt), "white")
+    d = ImageDraw.Draw(tela)
+    for i, chiave, im in pezzi:
+        r = im.resize((max(1, int(im.width * scala)), max(1, int(im.height * scala))))
+        x = min(xs[i], la - r.width)
+        tela.paste(r, (max(0, x), 20))
+        d.text((max(0, x) + 2, 0), chiave[1:], font=font, fill=(110, 110, 110))
+    return tela
+
+
 def lettere(k):
     return chr(97 + k // 26) + chr(97 + k % 26)
 
@@ -145,8 +185,9 @@ def taglia_bianco(im, margine=6):
 
 
 def main():
-    maestro = "--maestro" in sys.argv
-    out_pdf = "docs/revisione/messiah-manoscritto-%s.pdf" % ("per-il-maestro" if maestro else "confronto")
+    tre = "--tre" in sys.argv
+    maestro = "--maestro" in sys.argv or tre
+    out_pdf = "docs/revisione/messiah-%s.pdf" % ("tre-righe" if tre else ("manoscritto-per-il-maestro" if maestro else "manoscritto-confronto"))
     geo = json.load(open(GEO, encoding="utf-8"))
     letture, voci = leggi_letture(), leggi_ly()
     dita = leggi_ly(DITA, "Dita") if os.path.exists(DITA) else {}
@@ -191,6 +232,7 @@ def main():
                 for i, et in enumerate(S["segments"]):
                     lavori.append((et, max(60, xs[i + 1] - xs[i]), i == 0))
                 righi.append(dict(pag=np_, n=ns, rit=rit, xs=xs, seg=S["segments"], primo=primo, extra=extra))
+        rid = battute_riduzione(tmp) if tre else {}
         # 2. tutte le battute in una sola passata di LilyPond
         strisce = incidi_battute(lavori, voci, dita, tmp)
 
@@ -201,7 +243,12 @@ def main():
             return p, ImageDraw.Draw(p), M
         pag, d, y = nuova()
         d.text((M, y), "Messiah, Overture: il manoscritto e l'incisione", font=ft, fill="black"); y += 54
-        if maestro:
+        if tre:
+            intro = ["Tre righe per ogni rigo del manoscritto: la riduzione per pianoforte da cui e' partita la trascrizione (Schirmer 1912),",
+                     "il manoscritto del maestro M. Vercesi, e la stessa musica incisa. Manoscritto e incisione sono allineati battuta",
+                     "sotto battuta; ogni battuta della riduzione comincia sopra la sua, a scala ridotta. Bozza da correggere: «?» = lettura",
+                     "incerta, segni non capiti tra parentesi. Colori: voce alta rossa, voce di mezzo blu, basso verde."]
+        elif maestro:
             intro = ["Trascrizione per chitarra del maestro M. Vercesi. Per ogni rigo: sopra il manoscritto, sotto la stessa musica incisa,",
                      "battuta sotto battuta, con le diteggiature e i segni come sono stati letti. E' una bozza da correggere: dove la",
                      "lettura e' incerta c'e' un «?», e i segni non capiti sono descritti tra parentesi. Colori: voce alta rossa, voce",
@@ -247,7 +294,8 @@ def main():
                             for t in textwrap.wrap("CORRETTO, %s: %s" % (v.lower(), nota), 165):
                                 righe.append((fsb, (170, 0, 0), "   " + t))
             ex = R["extra"]
-            blocco = 36 + R["rit"].height + 6 + striscia.height + (23 * min(len(righe), 12) if righe else 0) + 30 + ((ex.height + 36) if ex else 0)
+            rr = riga_riduzione(R["seg"], R["xs"], rid, la, fsb) if tre else None
+            blocco = (rr.height + 30 if rr else 0) + 36 + R["rit"].height + 6 + striscia.height + (23 * min(len(righe), 12) if righe else 0) + 30 + ((ex.height + 36) if ex else 0)
             if y + blocco > H - M and y > M + 10:
                 pagine.append(pag); pag, d, y = nuova()
             nome = "%s, rigo %d: %s %d-%d" % (NOMI_PAG[R["pag"]], R["n"] + 1, "Grave" if sez == "G" else "Allegro", min(num), max(num))
@@ -255,6 +303,10 @@ def main():
             if ex:
                 d.text((M, y), "In alto a destra, sopra il primo rigo:", font=fs, fill=(40, 40, 40)); y += 24
                 pag.paste(ex, (M, y)); y += ex.height + 12
+            if rr:
+                d.text((M, y), "Riduzione per pianoforte (Schirmer 1912)", font=fs, fill=(90, 90, 90)); y += 22
+                pag.paste(rr, (M, y)); y += rr.height + 6
+                d.text((M, y), "Manoscritto", font=fs, fill=(90, 90, 90)); y += 22
             pag.paste(R["rit"], (M, y))
             y += R["rit"].height + 6
             pag.paste(striscia, (M - min(SBORDO_PX, M - 10), y)); y += striscia.height + 8

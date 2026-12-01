@@ -3,6 +3,17 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
+  Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
+  cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»
+  del Grave (battute 3 e 4) sono stati riletti: sono il segno di barré del
+  maestro, quello a cui punta la freccia di «Barré 5 corde». **Un solo lettore
+  per pagina, non controllato.** Non fedele nella forma: il maestro disegna un
+  arco sopra l'accordo, noi una parentesi quadra a sinistra; in una decina di
+  casi la sua parentesi scende fino al basso e la nostra abbraccia una voce
+  sola; in tre accordi è cerchiata una nota sola e noi cerchiamo l'accordo.
+  Restano a parole i segni senza equivalente o non capiti (frecce, cerchi
+  tratteggiati, il segno dopo il Grave 12, «4 — 4 — 4» alla 80, e altri).
 - **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
   Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
   (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino

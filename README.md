@@ -42,6 +42,24 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
+  Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
+  l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è
+  scritto per esteso due volte (le nostre 12 battute sono la prima). Nuovo PDF
+  a tre righe: sopra le battute della riduzione, in mezzo il manoscritto, sotto
+  l'incisione. Manoscritto e incisione restano allineati battuta sotto battuta;
+  ogni battuta della riduzione **comincia** sopra la sua, a scala ridotta e
+  uguale per tutto il rigo, quindi non ne riempie la larghezza. La stampa
+  conferma che alla battuta 74 dopo l'accordo c'è il soggetto. **Ho guardato
+  solo la prima pagina.** Le sigle degli accordi non ci sono ancora: l'analisi
+  armonica è in corso. Le note dell'Allegro sono ancora quelle di prima della
+  terza lettura.
+
+  | Che cosa | Dove |
+  |---|---|
+  | PDF a tre righe | [`docs/revisione/messiah-tre-righe.pdf`](docs/revisione/messiah-tre-righe.pdf) |
+  | Misure delle battute della riduzione | [`geometria-riduzione.json`](brani/messiah-overture/fonti/geometria-riduzione.json) |
+  | Script (`--tre`) | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
 - **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
   Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
   cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento
@@ -56,13 +74,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   Parole rilette: «Barré 5 corde» (il 5 regge), «Barré 4 corde», «Stop al
   pollice», «TR» (confermato: la riduzione ha il trillo lì). L'Allegro è ancora
   in rilettura.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Riduzione per pianoforte | [`riduzione-pianoforte-schirmer-1912.pdf`](brani/messiah-overture/fonti/riduzione-pianoforte-schirmer-1912.pdf) |
-  | Terza lettura, battuta per battuta | [`terza-lettura-grave.txt`](brani/messiah-overture/fonti/manoscritto/terza-lettura-grave.txt) |
-  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
   (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
   dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di
@@ -124,17 +135,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   cavallo di stanghetta. Ho guardato 4 pagine su 8 della versione per il maestro.
   Stanghette dubbie: pagina 2, tra 2–3, 5–6, 11–12, 21–22 e fine della 10;
   pagina 1, tra Grave 11–12 e fine della 8.
-- **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
-  Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
-  cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»
-  del Grave (battute 3 e 4) sono stati riletti: sono il segno di barré del
-  maestro, quello a cui punta la freccia di «Barré 5 corde». **Un solo lettore
-  per pagina, non controllato.** Non fedele nella forma: il maestro disegna un
-  arco sopra l'accordo, noi una parentesi quadra a sinistra; in una decina di
-  casi la sua parentesi scende fino al basso e la nostra abbraccia una voce
-  sola; in tre accordi è cerchiata una nota sola e noi cerchiamo l'accordo.
-  Restano a parole i segni senza equivalente o non capiti (frecce, cerchi
-  tratteggiati, il segno dopo il Grave 12, «4 — 4 — 4» alla 80, e altri).
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
