@@ -1,0 +1,202 @@
+THIRD READING - Allegro bars 40-62 (manuscript page 3, systems 1-7 + start of system 8)
+One reader. Source: "Messiah Overture for guitar-3.pdf" rendered at 416 dpi (3438x4865), crops of one bar / half bar
+enlarged 4-7x (10x for single chords) with autocontrast + unsharp. Reduction: Schirmer pages 3-4 at 300 dpi, x2.
+Pitches WRITTEN (guitar), reduction quoted at SOUNDING pitch in Helmholtz letters (c' = middle C).
+"read" = seen in the photo; "deduced" = chosen with the help of the reduction/harmony. Working notes: notes.txt (same folder).
+
+%A40
+alto: mi''4. re''8 mi''8 fad''8 sol''8 la''8 |
+medio: <sol' do''>4 <sol' si'>4 sol'8 la'8 si'8 do''8 |
+basso: do'4 sol4 do'2 |
+cambiato: yes - medio beat 1 <sol' do''> instead of <la' do''>; bass do'2 WITHOUT the tie into 41 (see 41).
+originale: RH e''4.(over c'' + g') d''8, <b' d''?>4 on beat 2, then e'' f#'' g'' a'' over g' a' b' c''; LH c'+c 4, g+G 4, c'+c 2 tied into 41. Teacher keeps everything at the same sounding octave (written 8va), single bass notes.
+fiducia: alto high. medio medium: at 10x the lowest head of beat 1 is centred ON the 4th line (sol'), like the sol' of beat 2; the print (smudged) also seems to have g'. Alternative la'. basso high for the notes; the line that leaves the open do' runs to the barline and ends in a hook with no head to receive it: I read it as "let ring", not a tie (medium).
+
+%A41
+alto: fad''4 sol''4~ sol''4 fad''4 |
+medio: <la' re''>4 <sol' re''>4 <la' do''>4 <la' re''>4 |
+basso: r8 re'8 si8 do'8 la8 re'8 do'8 re'8 |
+cambiato: yes - bass starts with an EIGHTH REST and re', not with the tied do'8.
+originale: RH <a' d'' f#''>4, g''2 over <g' d''>4 and <a' c''>4, <a' .. f#''>4; LH in octaves c'(tied) d' b c' | a d' c' d'. Teacher: same chords; drops the tied c' (replaced by a rest), keeps the upper octave of the bass.
+fiducia: alto high (tie arc over the two sol'' read). medio high: third chord is do'' + la' (fingers 1, 2), 2nd reader confirmed. basso medium-high: a '7'-shaped rest sign right after the barline at bass height, no do' head on the first eighth; 7 heads counted (re' si do' | la re' do' re'); the la is an x-like head on the 2nd ledger with an 'o' (open string) under it.
+
+%A42
+alto: <re'' sol''>2 s2 |
+medio: r8 sol'8 la'8 si'8 <sol' do''>8 do''8 re''8 mi''8 |
+basso: <si sol'>2 mi'4 re'8 do'8 |
+cambiato: no. (Detail: the first eighth of the medio is not a rest sign but the open sol' of the half-note column sol'' re'' sol' si; the transcription already carries that sol' in the bass chord.)
+originale: RH <d'' g''>2 over g' g' a' b'; 8th rest c'' d'' e'' over <g' c''>4 c''4; LH two quarters in octaves, then e4 d8 c8. Teacher: same; LH beats 1-2 reduced to one held si.
+fiducia: all high. Not verified: whether the three eighths after beat 3 carry a separate rest.
+
+%A43
+alto: fa''8 sol''8 mi''8 fa''8 re''8 sol''8 fa''8 sol''8 |
+medio: do''4 s4 sol'4 <sol' si'>4 |
+basso: re'4 sol4 si4 r4 |
+cambiato: yes - bass beat 2 sol instead of la.
+originale: RH f''(nat.) g'' e'' f'' | d'' g'' f'' g'' over c''2 and b'2; LH d+D 4, G+G, 4, half rest, with g'4 g'4 in the middle on beats 3-4. Teacher: bass re' sol, then si (the b of the right hand moved down?) under sol'; the two g' kept as sol' on beats 3 and 4.
+fiducia: alto high (natural sign on fa'' read). medio medium (rest-like scribbles on beat 2 not identified). basso beat 2 medium: the head hangs UNDER the 2nd ledger stroke = sol by stroke count (la by absolute height only); the reduction's G decides. Beat 3 si: read, medium (the reduction has no bass there).
+
+%A44
+alto: <do'' mi''>4 s2. |
+medio: r8 mi'8 fad'8 sold'8 la'8 la'8 si'8 do''8 |
+basso: do'4 mi'4 <do' mi'>4 si8 la8 |
+cambiato: no.
+originale: RH <c'' e''>8 e' f#' g#' | a' b' c''.. over <e' a'>2; LH c'4 e'4 c'4 b8 a8 over rest, e4, A4, G8 F8. Teacher keeps the upper LH line and drops the lower one.
+fiducia: high. The first la' of beat 3 is an OPEN head (eighth that is also held). The initial r8 is not written (the chord occupies it).
+
+%A45
+alto: re''8 mi''8 do''8 re''8 si'8 mi''8 re''8 mi''8 |
+medio: la'2 sold'2 |
+basso: si4 mi4 mi'4 mi4 |
+cambiato: yes - the mi' of beat 3 is a FILLED quarter with stem down (bass voice), not part of the half-note chord; medio keeps only the open sold'.
+originale: RH d'' e'' c'' d'' | b' e'' d'' e'' over a'2, <g#' b'>2; LH <B b>2 with e/E on beat 2, then e'4 e'4. Teacher: e' on beat 3, the second e' put an octave lower (mi).
+fiducia: alto high; medio high; basso: both low mi = head under 3 ledger strokes (confirmed, as 2nd reader; reduction E/e). mi' filled vs open: medium.
+
+%A46
+alto: do''8 mi''8 fad''8 sold''8 la''2~ |
+medio: la'4 s4 r8 mi''8 re''8 do''8 |
+basso: r4 mi'4 do'4 si8 la8 |
+cambiato: yes - ADDED la'4 on beat 1 (second head under do'', long stem down, letter "p" beside it).
+originale: RH c''4. with a' below, e'' f#'' g#'' a''2 tied; lower e'8, then a' e'' d'' c''; LH rest, e'4 c'4 b8 a8. Teacher: same; drops the e'8 and the a' of beat 3.
+fiducia: alto high. medio: la' read at 6x, pitch medium-high (2nd space), length not readable (filled head: quarter assumed; the reduction holds it 3 eighths). The r4 of the bass and the r8 of the medio are NOT written. A small dash under the staff between beats 2 and 3 stays unplaced.
+
+%A47
+alto: la''2 sold''2 |
+medio: si'2. si'4 |
+basso: re'8 mi'8 do'8 re'8 si8 mi'8 re'8 mi'8 |
+cambiato: no.
+originale: RH a''2 g#''2 over b'2. b'4; LH d' e' c' d' | b e' d' e'. Identical.
+fiducia: high.
+
+%A48
+alto: la''8 mi''8 re''8 mi''8 do''8 mi''8 re''8 mi''8 |
+medio: do''2 la'4 s4 |
+basso: do'4 do'4 la4 do'4 |
+cambiato: yes - ADDED bass do'4 on beat 2 (the transcription had a gap).
+originale: RH a'' e'' d'' e'' | c'' e'' d'' e'' over c''2, e'4 tied, <a' c''> on beat 4; LH c'+c, c+C, A+A, c+C. Teacher: bass do' do' la do' (all in one octave), la' instead of e' on beat 3, nothing on beat 4 in the middle.
+fiducia: alto high (first head is an x-like stroke on the ledger; the 7th note re'' is circled). basso high: beat 2 is a smudged head on the first ledger with stem down. medio LOW for do''2: only a faint (rubbed?) small open head; la'4 high.
+
+%A49
+alto: la'8 re''8 do''8 re''8 la'8 re''8 do''8 re''8 |
+medio: re'2 <re' la'>4 la'4 |
+basso: fad4 fad4 r4 fad4 |
+cambiato: no.
+originale: RH a' d'' c'' d'' x2 over <d' a'>2, <d' f#'>4, <d' a'>4; LH D, F#/f#, D/d, F#/f#. Teacher: fad on beats 1, 2, 4; no D on beat 3 (it is in the medio as re').
+fiducia: medium-high; all bass heads sit ON the 3rd ledger (fad).
+
+%A50
+alto: si'8 re''8 do''8 re''8 si'8 re''8 do''8 re''8 |
+medio: sol'4 sol'4 s2 |
+medio2: re'2 s2 |
+basso: sol4 r4 sol4 fad4 |
+cambiato: small - the re' of beat 1 is an OPEN head (half) under two filled sol' quarters; needs a fourth voice (medio2) to be written exactly. Otherwise as before.
+originale: RH b' d'' c'' d'' x2 over <d' g'>2 tied to a quarter, rest; LH g+G, G, g+G, f#+F#. Teacher: no bass on beat 2.
+fiducia: high; bass beat 3 sol (under 2nd ledger), beat 4 fad (on 3rd ledger) confirmed as 2nd reader and reduction.
+
+%A51
+alto: sol'8 do''8 si'8 do''8 sol'8 do''8 si'8 do''8 |
+medio: s2 <do' mi'>2 |
+basso: mi2 s2 |
+cambiato: no.
+originale: RH g' c'' b' c'' x2 over g'2, <c' g'>2; LH <E e>2, low E octave 2. Teacher: mi2, then do' mi' under the open sol' (no low E again).
+fiducia: high (both sol' of the alto are open heads = held).
+
+%A52
+alto: la'8 do''8 si'8 do''8 la'8 do''8 si'8 do''8 |
+medio: s4 re'4 re'4 fad'4 |
+basso: fad2 fad4 s4 |
+cambiato: no.
+originale: RH a' c'' b' c'' x2 over rest d'4 d'4 f#'4; LH F#,2 then <F# f#>2. Identical in substance.
+fiducia: high, except bass beat 1: open head with 3 crowded ledgers, the third through the top of the head = fad (mi cannot be excluded from the photo alone; the reduction's F# decides: DEDUCED).
+
+%A53
+alto: fad'8 si'8 la'8 si'8 red'8 si'8 la'8 si'8 |
+medio: s1 |
+basso: red'2 si2 |
+cambiato: no.
+originale: RH f#' b' a' b' x2 over <b f#'>2, <d#' f#'>2; LH D#/d# 2, B,/B 2. Teacher: red' and si as halves, open fad' / red' on top held.
+fiducia: high. Unplaced: a small open 'o' on the sol' line under the first si' of each half (open-string sign or a tiny head? I cannot tell).
+
+%A54
+alto: sol'8 si'8 la'8 si'8 mi'8 mi''8 re''8 mi''8 |
+medio: mi'4 red'4 mi'4 si'4 |
+basso: mi4 fad4 sol4 sold4 |
+cambiato: no.
+originale: LH E/e, F#/f#, G/g, G#/g#; RH as the manuscript. Identical.
+fiducia: high; bass ledgers recounted: mi (under 3rd), fad (on 3rd), sol (under 2nd), sold (# written). 2nd reader confirmed.
+
+%A55
+alto: dod''8 fad''8 mi''8 fad''8 dod''8 fad''8 mi''8 fad''8 |
+medio: la'4 fad'4 fad'4 s4 |
+basso: la2 lad2 |
+cambiato: yes - medio beat 3 fad' instead of mi'.
+originale: RH c#'' f#'' e'' f#'' x2 over <a' c#''>4, f#'4, e'2; LH <A a>2, <A# a#>2. NOTE: the reduction has e' (half) on beat 3.
+fiducia: alto, basso high. medio beat 3 medium: at 7x the small hooked head lies in the SPACE above the bottom line (same height as the fad' of beat 2), its stem going down to the open lad; I read fad' against the reduction. If the head is only sloppy, mi' (as the reduction). On beat 4 a struck-out, circled scribble on the sol' line: a deleted note, not transcribed.
+
+%A56
+alto: red''8 si'8 dod''8 red''8 mi''8 fad''8 sol''8 la''8 |
+medio: fad'8 red'8 mi'8 fad'8 sol'8 la'8 si'8 do''8 |
+basso: si4 la4 sol4 fad8 mi8 |
+cambiato: no.
+originale: identical (LH in octaves). Natural signs on the bass la and on the medio do'' are written.
+fiducia: high.
+
+%A57
+alto: si''4 fad''4 red''4 dod''8 si'8 |
+medio: si'4 red''4 fad'4 red'4 |
+basso: red'4 si4 si4 si4 |
+cambiato: no.
+originale: RH b''4 over b'2, <d#'' f#''>4, d#''4 over f#'4, c#''8 b'8 over d#'4; LH D#/d# 4, B,/B 4, <B f# b>2. Identical choice of notes.
+fiducia: high. Beat 1 is si'' (head sitting above a ledger line, finger 4) with si' inside and red' below: 2nd reader confirmed.
+
+%A58
+alto: sol''4 si''4 sol''4 fad''8 mi''8 |
+medio: <si' mi''>2 mi''4 s4 |
+medio2: s2 si'2 |
+basso: si4 si4 si4 si4 |
+cambiato: yes (rhythm) - alto in QUARTERS sol'' si'' sol'' (was sol''8 si''8 sol''2); inner notes: open si' mi'' (half) on beat 1, then filled mi'' and open si' on beat 3.
+originale: RH g''4 b''4 <e'' g''>4 f#''8 e''8 over <b' e'' f#''>2 and b'2; LH whole chord on B. Teacher: pedal si in quarters, drops the f#'' of the inner chord.
+fiducia: MEDIUM-LOW on the rhythm. A thick stroke joins the stems of sol'' and si'' and looks like a beam (so the 2nd reader's two eighths), but sol'', si'', the third sol'' and fad''-mi'' stand each over one of the four evenly spaced bass si, and the reduction has quarters: I take the stroke for the end of the VII-position bracket. DEDUCED, not read. The third sol'' is drawn as an open head. Undecided: small 'o' under the last mi''.
+
+%A59
+alto: <mi'' fad''>4 mi''4 red''4 dod''8 si'8 |
+medio: si'2 fad'4 red'4 |
+basso: si4 si4 si4 si4 |
+cambiato: no.
+originale: RH <e'' f#''>4 e''4 d#''4 c#''8 b'8 over b'2 f#'4 d#'4; LH whole <B e g>. Identical upper parts.
+fiducia: high.
+
+%A60
+alto: mi''8 sol''8 si'4 sol'4 fad'8 mi'8 |
+medio: <mi' si'>4 sol'4 mi'4 s4 |
+basso: si4 si4 si4 si4 |
+cambiato: no.
+originale: RH <b' g''>4, <g' b'>4, <e' g'>4, f#'8 e'8 (e' tied on). Teacher adds mi'' before sol'' on beat 1 (two beamed eighths; the mi'' is an open, triangular head).
+fiducia: medium-high. Beat 1 = two beamed eighths, here the beam is unmistakable (2nd reader confirmed). Whether si' on beat 1 sits on or just above the 3rd line: read si'.
+
+%A61
+alto: fad'8 mi'8 red'4 si'4 la'8 sol'8 |
+medio: s2 mi'2 |
+basso: si4 si4 sol4 fad8 mi8 |
+cambiato: yes - medio open head of beat 3 read mi' instead of re'.
+originale: RH f#'(over tied e') d#'4, b'4 over <g' b'>2, a'8 g'8; LH <B f# b>4, <B b>4, G/g 4, F#/f# 8, E/e 8.
+Division: end of system 7 = fad'8 mi'8 red'4 over si4 si4 (no barline after); start of system 8 = si'4 la'8 sol'8 over sol4 fad8 mi8, then a barline. 2/4 + 2/4 = one bar, equal to the reduction's bar 61. Confirmed.
+fiducia: alto, basso high. medio LOW: the open head is centred a hair below the bottom line but does not hang free under it; mi' fits E minor over sol (the reduction has g' b'), re' does not. Alternative re'.
+
+%A62
+alto: s4 fad''4 red''4 dod''8 si'8 |
+medio: la'2 la'2 |
+basso: fad4 si4 si2~ |
+cambiato: yes - the bass si2 is TIED into bar 63.
+originale: RH quarter rest, f#''4 d#''4 c#''8 b'8 over a'2 a'2; LH F#, 4, B,/B 4, <B b>2 tied into 63. Identical.
+fiducia: high for the notes (bass beat 1 = head ON the 3rd ledger, fad; beats 3-4 open si). Tie: the arc starts right of the open si, at its height below the staff, and crosses the barline; the reduction ties the same note: medium-high. No rest sign seen in the alto on beat 1.
+
+SUMMARY
+Bars changed (11): 40, 41, 43, 45, 46, 48, 50 (notation only), 55, 58, 61, 62. Unchanged (12): 42, 44, 47, 49, 51, 52, 53, 54, 56, 57, 59, 60.
+Notes ADDED (2): la'4 bar 46 beat 1; bass do'4 bar 48 beat 2. No parallel line found missing in this range.
+Notes removed/replaced: bar 41 tied do'8 -> eighth rest (and tie of bar 40 dropped).
+Pitch changes: 40 medio la'->sol'; 43 bass la->sol; 55 medio mi'->fad' (against the reduction); 61 medio re'->mi'.
+Rhythm/voice changes: 45 (mi' quarter in the bass), 50 (re' half), 58 (quarters), 62 (tie).
+Flagged points: 41 third chord = do'' (confirmed); 41 bass = rest + re' (yes); 43 = sol; 45, 50, 54 bass recounts confirmed; 55 = fad' (medium); 57 beat 1 = si''; 58 see above; 60 beat 1 = two eighths; 61 halves make one bar; 62 arc = tie.
+Undecidable from the photo: 58 beam or bracket (rhythm of beats 1-2); 61 mi'/re'; 55 fad'/mi'; 52 bass fad/mi (settled only by the reduction); the small 'o' signs in 53 and 58; 48 do''2 (faint); length of the la' in 46; tie or let-ring line at the end of 40.
+NOT verified: fingerings/position marks (only used to tell them from notes); bars 44, 45, 47, 49, 50, 51, 53, 54, 56, 57 were read on half-bar crops at 4x only, without a second pass at higher zoom; all the others had a second pass at 5-10x. The reduction's smudged first beat of bar 40 could not be read with certainty.

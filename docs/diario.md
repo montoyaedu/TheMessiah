@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, manoscritto: «Barré 4 corde», non «a cerniera».**
+  Le parole sotto il secondo rigo del Grave erano state lette «BARRE' A
+  CERNIERA» da due lettori e riportate così ovunque: **era sbagliato**. Il
+  chitarrista le ha corrette: sono «BARRE 4 CORDE». Corretto il layer e i due
+  PDF di confronto; le letture grezze restano com'erano, con un'errata nelle
+  fonti. Le voci più vecchie di questo diario parlano ancora di «barré a
+  cerniera»: valgono come storia dell'errore. *È un esempio di lettura data
+  per sicura da due lettori e sbagliata: le altre parole («Barré 5 corde»,
+  «Stop al pollice», «IV pos») non sono state ricontrollate.*
 - **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
   Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
   più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è

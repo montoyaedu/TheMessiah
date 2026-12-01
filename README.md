@@ -42,6 +42,25 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
+  **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
+  tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
+  una pausa di ottavo, non col do legato), 43 (basso sol, non la), 45, 46 (un
+  la in più), 48 (un do nel basso dove c'era un vuoto), 55, 58 (quarti invece
+  di ottavi: **dedotto**, sicurezza medio-bassa), 61, 62 (il si del basso è
+  legato alla 63). Le altre sono confermate, comprese le correzioni del secondo
+  lettore ai bassi (45, 50, 54); la stanghetta dubbia tra 21 e 22 è giusta;
+  nessuna linea intera mancante. **Un solo lettore per battuta.** Non incise:
+  una quarta voce alla 58 e alla 50 (servirebbe una voce in più). Indecidibili:
+  23, 26, 29, 31, 39, 52, 55, 61 e altri, elencati nei file. Dieci battute
+  (44–57) lette solo a mezzo ingrandimento. Le battute 63–85 sono ancora in
+  rilettura. *Non ho riguardato i PDF rigenerati.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Terza lettura, battuta per battuta | [`21–39`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-21-39.txt), [`40–62`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-40-62.txt) |
+  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 1–20: terza lettura, e un errore dei PDF di confronto.**
   **L'inizio dell'Allegro «diviso male» era un difetto nostro di
   impaginazione, non di lettura**: nei PDF di confronto ogni battuta è incisa
@@ -57,13 +76,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   lettore.** Poco sicuri: il fa♯ aggiunto alla 8 (dedotto), il basso e il la
   della 11. Indecidibili: 12, 18, 19, 20. Le battute 21–85 sono ancora in
   rilettura. *Ho guardato una pagina del PDF (Allegro 1–7).*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Terza lettura, battuta per battuta | [`terza-lettura-allegro-1-20.txt`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-1-20.txt) |
-  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | Correzione dell'impaginazione | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
   Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
   riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei
@@ -137,15 +149,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   corsivo tra parentesi come le altre cose non scritte dal maestro. Aggiunto al
   README che le trascrizioni non sono testi sacri: ogni chitarrista decide, e
   le diteggiature restano layer separati. *Non ho riguardato i PDF rigenerati.*
-- **2026-12-01 · Messiah, manoscritto: «Barré 4 corde», non «a cerniera».**
-  Le parole sotto il secondo rigo del Grave erano state lette «BARRE' A
-  CERNIERA» da due lettori e riportate così ovunque: **era sbagliato**. Il
-  chitarrista le ha corrette: sono «BARRE 4 CORDE». Corretto il layer e i due
-  PDF di confronto; le letture grezze restano com'erano, con un'errata nelle
-  fonti. Le voci più vecchie di questo diario parlano ancora di «barré a
-  cerniera»: valgono come storia dell'errore. *È un esempio di lettura data
-  per sicura da due lettori e sbagliata: le altre parole («Barré 5 corde»,
-  «Stop al pollice», «IV pos») non sono state ricontrollate.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

@@ -44,7 +44,7 @@ NOMI_PAG = ["Pagina 1, Grave", "Pagina 2, Allegro", "Pagina 3, Allegro", "Pagina
 META = {
     "A61a": dict(Alto=("fad'8 mi'8 red'4", "s8 s8 s4"), Medio=("s2", "s2"), Basso=("si4 si4", "s4 s4")),
     "A61b": dict(Alto=("si'4 la'8 sol'8", "s4^\\markup \\translate #'(-2 . 0) \\dito \"0?\" s8 s8"),
-                 Medio=("re'2", "s2\\sx 2"), Basso=("sol4 fad8 mi8", "s4\\sx 4 s8 s8")),
+                 Medio=("mi'2", "s2\\sx 2"), Basso=("sol4 fad8 mi8", "s4\\sx 4 s8 s8")),
 }
 
 
