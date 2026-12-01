@@ -1,0 +1,196 @@
+TERZA LETTURA - Allegro 63-85 (un solo lettore; da far controllare)
+Altezze SCRITTE. Verificato con script: ogni voce di ogni battuta dura 4/4.
+
+%A63
+alto: sol''4 s4 fad''2 |
+medio: <si' mi''>4 <red' sol'>4 <mi' si'>4 la'8 sol'8 |
+basso: si4 si4 sol4 fad8 mi8 |
+cambiato: no (testo invariato). Ma vedi fiducia: la minima del 3o tempo potrebbe essere sol''2~ legata alla 64.
+originale: m.d. <mi'' sol''>4 con sol' sotto, <red' sol'>4, <mi'' sol''>2 legata alla 64, sotto si'4 la'8 sol'8; m.s. si si sol fad8 mi8 in ottave. Il maestro: 1o tempo sol''+mi''+si' (si' al posto di sol'), 2o tempo red'+sol' col pedale si, 3o tempo una sola nota alta (non la terza mi''/sol'') + si' a vuoto + mi', poi la' sol'; basso un'ottava sola.
+fiducia: alto: 1o tempo alta; 3o tempo BASSA: testa aperta (dito 4) col centro circa 0,2 spazi sopra il quinto rigo, fra fad'' e sol''; la riduzione ha sol''2 legato e alla 64 la testa (dito 3) e' chiaramente sol'': alternativa sol''2~ non decidibile dalla foto. medio: 2o tempo media: diesis all'altezza del re', testa a S a cavallo del taglio = red' sopra + si sotto (il pedale di si CONTINUA, come nella riduzione), sol' sul 2o rigo: confermo il 2o lettore; dod' escluso (il diesis e la testa stanno sotto il rigo, non sul taglio). 3o tempo si' (cerchietto con punto = corda a vuoto) + mi': media. basso: alta (fad sul 3o taglio, mi sotto).
+
+%A64
+alto: sol''4 fad''8 mi''8 la''2 |
+medio: do''2 la'2 |
+basso: do'2. si8 la8 |
+medio2: s4 sol'4 s2 |   (quarta voce necessaria)
+cambiato: si: medio do'' e' una testa APERTA (minima), non una semiminima; il sol'4 del 2o tempo passa in medio2; basso do' col punto (do'2. invece di do'2 s4).
+originale: m.d. <mi'' sol''>4 (legato dalla 63) fad''8 mi''8 la''2; sol'4 sul 2o tempo; <la' mi''>2; m.s. do'2. si8 la8 in ottave. Il maestro: tiene sol'' fad'' mi'' la'', sol'4, la'2; aggiunge do'' (minima) sul 1o tempo; lascia il mi''2 della seconda meta' (c'e' un cerchietto CANCELLATO all'altezza di do'' sopra il la'); basso un'ottava.
+fiducia: alto: media-alta; la prima testa (sol'', dito 3) e' scritta APERTA benche' valga una semiminima: probabile nota legata dalla 63. medio: do''2 media (testa aperta nel 3o spazio, gambo giu', un puntino a destra: forse do''2.), la'2 alta. medio2 (serve una quarta voce): sol'4 alta. basso: do' aperto col taglio alta; il punto e' un segnetto a spunta a destra della testa: media; ultimi ottavi si (appeso sotto UN taglio) la (sul SECONDO taglio): alta, concorda con la riduzione; si do' escluso.
+
+%A65
+alto: fad''4 sol''8 fad''8 <fad'' si''>4 mi''8 re''8 |
+medio: la'4 la'4 s2 |
+basso: re'2. do'8 si8 |
+cambiato: no
+originale: m.d. fad''4 (+la'') sol''8 fad''8, si''2 sopra fad''4 mi''8 re''8, re''2 interno, la'4 la'4; m.s. re'2. do'8 si8 in ottave. Il maestro: tutto alla stessa ottava; lascia il la'' del 1o tempo e il re''2 interno (nella riduzione, non visti nel manoscritto); si'' scritto come semiminima piena.
+fiducia: alto: alta. medio: medio-alta: le due teste stanno appena SOTTO il 3o rigo = la' la' (dito 1), come la riduzione; si' si' improbabile. basso: alta (minima col punto ben visibile).
+
+%A66
+alto: s4 si''4 sol''4 fad''8 mi''8~ |
+medio: <sol' si'>4 sol'4 si'2 |
+basso: mi'4 s4 mi4 sol4 |
+cambiato: si, solo la legatura: ultimo mi''8 legato al mi'' della 67 (trattino con uncino a cavallo della stanghetta; la riduzione ha la legatura).
+originale: m.d. pausa, <sol' si'>4; soggetto si''4 sol''4 fad''8 mi''8~; si'2; m.s. mi'2 / mi2 piu' semiminime interne. Il maestro: accordo mi' sol' si' sul 1o tempo, soggetto alla stessa ottava, sol'4, si'2, basso mi grave sul 3o e sol sul 4o tempo.
+fiducia: alto: alta per le note; la legatura media-bassa (il trattino sta piu' in basso della testa). I due ghirigori sopra il 1o e sotto il 2o tempo sono pause di semiminima oppure dei '3': non decidibile, non sono note. medio: alta (la testa sol' del primo accordo e' ripassata ad anello). basso: mi' e mi alti; 4o tempo sol (testa appesa sotto DUE tagli): medio-alta; fad vorrebbe la testa su un terzo taglio che non c'e'.
+
+%A67
+alto: do'''4 do''4 <mi'' la'' do'''>2 |
+medio: mi''4 s2. |
+basso: la4 mi'4 do'4 si8 la8 |
+cambiato: si: sul 1o tempo la nota col gambo in su e' do''' (testa SUL secondo taglio sopra il rigo, dito 4), non mi''; il mi'' c'e' ma e' la voce interna, gambo in giu', legato dalla 66: passa al medio.
+originale: m.d. do'''4 sopra mi''4 (legato), do''4, <mi'' la'' do'''>2 legato alla 68; m.s. la'4 solo, <mi mi'>4, <do do'>4, si8 la8. Il maestro: m.d. identica; basso la (grave, al posto del la' acuto), mi', do', si la.
+fiducia: alto: do'''4 alta (due tagli contati, coincide con la riduzione); 2o tempo do'' media (3o spazio, dito 1; re'' non del tutto escluso: confermo il 2o lettore); accordo di tre teste aperte alta. medio: mi''4 alta. basso: alta. Segno '-|' dopo gli ultimi ottavi: non collocato.
+
+%A68
+alto: do'''4 si''2 la''4 |
+medio: fad''2 mi''2 |
+basso: re'2 do'2 |
+cambiato: no
+originale: m.d. do'''4 si''2 la''4 sopra fad''2 mi''2; m.s. re'2 do'2 in ottave. Il maestro: identico, basso a un'ottava.
+fiducia: alto: alta: sul 1o tempo c'e' un do''' pieno (sul 2o taglio, gambo in su), NON una pausa: confermo il 2o lettore. medio e basso: alta.
+
+%A69
+alto: si''4 fad''4 sol''4 mi''4~ |
+medio: red''2 si'8 sol'8 la'8 si'8 |
+basso: si2 mi'8 mi8 fad8 sol8 |
+cambiato: si, solo la legatura: l'ultimo mi''4 e' legato al mi''2 della 70 (arco sopra la stanghetta).
+originale: m.d. si''4 fad''4 sol''4 mi''4~ ; red''2 ; ottavi si' sol' la' si'; m.s. si2 in ottave, poi mi' mi fad sol. Il maestro: identico, basso a un'ottava.
+fiducia: alto: ultimo quarto mi'' medio-alta (centro della testa sotto il quinto rigo; la riduzione ha mi'' legato): confermo il 2o lettore; legatura media. medio: settimo ottavo la' (dito 2) media-alta, come la riduzione. basso: alta (tagli contati: mi sotto tre, fad sul terzo, sol sotto due).
+
+%A70
+alto: mi''2 red''2 |
+medio: do''4 <sol' si'>4 la'4 <fad' si'>4 |
+basso: la8 si8 sol8 la8 fad8 si8 la8 si8 |
+cambiato: si: 4o tempo del medio <fad' si'> invece di <mi' si'>.
+originale: m.d. mi''2 (legato) e red''2 in alto; sotto do''/la', <sol' si'>, la', <fad' si'>; m.s. la si sol la fad si la si in ottave. Il maestro: do'' (senza il la'), <sol' si'>, la', <fad' si'>; basso a un'ottava.
+fiducia: alto: alta. medio: 1o tempo do'' medio-alta (3o spazio, dito 1); 4o tempo nota bassa fad' MEDIA: la testa e' un trattino nel primo spazio col dito 2 (mi' sarebbe sul rigo e a vuoto/dito diverso) e la riduzione ha fad'; mi' non escluso del tutto. basso: alta.
+
+%A71
+alto: mi''4 si'4 do''2 |
+medio: si'8 sol'8 fad'8 sol'8 mi'8 la'8 sol'8 la'8 |
+basso: sol4 fad4 la2 |
+cambiato: si: sul 2o tempo ci sono DUE teste: si' (3o rigo, gambo proprio in su = semiminima, voce alta) e sotto l'ottavo fad'; il 3o e 4o ottavo sono fad' sol' e non si' la'.
+originale: m.d. mi''4 si'4 do''2 (legato alla 72) sopra gli ottavi si' sol' fad' sol' mi' la' sol' la'; m.s. sol4 mi4 la2 in ottave. Il maestro: m.d. identica; basso sol, poi fad (non mi), la.
+fiducia: alto: mi'' e do''2 alta; si'4 del 2o tempo media (zona con gambi cancellati). medio: prima meta' MEDIO-BASSA (cancellature: il 2o e il 4o ottavo stanno alla stessa altezza, appena sopra il 2o rigo: sol' piuttosto che la'; il 3o nel primo spazio = fad'); seconda meta' alta. basso: sol alta; 2o quarto fad media (testa all'altezza del terzo taglio; il mi della riduzione starebbe sotto il terzo taglio: non visto); la2 aperto sul 2o taglio medio-alta. Segno '-|' prima del la2: non collocato.
+
+%A72
+alto: fad'8 la'8 sol'8 la'8 si'2~ |
+medio: s2 re'8 sol'8 fad'8 sol'8 |
+basso: re'4 fad4 sol4 sol4 |
+cambiato: si, solo la legatura: si'2 legato al primo si'8 della 73 (arco sopra la stanghetta; nella riduzione e' legato).
+originale: m.d. do''2 (legato dalla 71) sopra fad' la' sol' la'; poi si'2~ sopra re' sol' fad' sol'; m.s. re'4 (ottava) fad4 sol4 sol4 grave. Il maestro: lascia il do''2 legato (nella riduzione, non visto nel manoscritto); il resto identico.
+fiducia: alto: alta; legatura media. medio: alta. basso: alta (fad sul terzo taglio, i due sol appesi sotto due tagli).
+
+%A73
+alto: si'8 do''8 si'8 do''8 la'8 fad''8 mi''8 fad''8 |
+medio: s4 sol'4 s8 la'8 sol'8 la'8 |
+basso: <do' mi'>2 do'2 |
+cambiato: no
+originale: m.d. si' (legato) do'' si' do''; sotto mi'4~ <mi' sol'>4~; poi <mi' la'>8 <la' fad''>8 <sol' mi''>8 <la' fad''>8; m.s. do2 do2 in ottave. Il maestro: mette mi' nel basso (minima aperta con do'), sol'4 sul 2o tempo, e nella seconda meta' la'8 solo poi le tre seste; basso do' do'.
+fiducia: alto: alta (2o ottavo do'': la testa e' sopra il 3o rigo; media). medio: alta. basso: alta (due teste aperte sul 1o tempo, una aperta col taglio e dito 3 sul 3o). La parentesi quadra attorno alle tre seste e quella a L sotto sono segni di studio, non note.
+
+%A74
+alto: <fad' si' red''>4 si''4 sol''4 fad''8 mi''8 |
+medio: s1 |
+basso: si4 s2. |
+cambiato: no. Resta: accordo LETTO, il resto DEDOTTO.
+originale: m.d. accordo <fad' si' red''> (red'' semiminima col gambo in su = attacco della voce alta, le altre due minime), poi si''4 sol''4 fad''8 mi''8 nella voce alta, pausa di minima sotto; m.s. si2 in ottave, pausa di minima. Il maestro scrive solo l'accordo (semiminima) col si al basso.
+fiducia: LETTO (alta): diesis + red'' sul 4o rigo, si' sul 3o, fad' nel 1o spazio, un gambo in su, teste piene; basso si appeso sotto un taglio, testa scura ripassata (forse una minima annerita: la riduzione ha si2), gambo in giu'. DEDOTTO, non scritto: si''4 sol''4 fad''8 mi''8. Ho cercato a contrasto forzato fra l'accordo e la stanghetta di chiusura: il rigo e' VUOTO, nessuna testa ne' traccia cancellata. La linea sottile parte sotto il rigo a destra del basso, scende attraverso il rigo 12 vuoto e in fondo piega a sinistra: e' una graffa/rimando che non indica nulla di scritto (un segno a L simile sta sotto la seconda meta' della 73). Ottava: nella riduzione il soggetto e' si'' sol'' fad'' mi'' (scritti) e la 75 del manoscritto comincia col fad'' sul quinto rigo: quindi l'ottava acuta gia' nel file e' quella giusta.
+
+%A75
+alto: fad''4 s4 fad''4 sold''4 |
+medio: s4 <sol' si'>4 si'4 <si' mi''>4 |
+basso: r4 mi'4 re'4 do'8 si8 |
+cambiato: no
+originale: m.d. fad''4; <sol' si'>4; <fad' si' fad''>4; <si' mi'' sold''>4; m.s. pausa, mi'/mi, re'/re (bequadro), do'8 si8. Il maestro: identico, senza il fad' del 3o tempo, basso a un'ottava.
+fiducia: tutte alta. Ultimo accordo: diesis + sold'' sopra il quinto rigo, mi'' (dito 4), si' (dito 2), sopra do'8 si8 legati da una travatura: confermato.
+
+%A76
+alto: la''4 mi''8 re''8 la''2~ |
+medio: mi''4 s4 do''2 |
+basso: do'4. si8 la8 sol8 fad8 mi8 |
+cambiato: no
+originale: m.d. la''4 sopra mi''4 e la'2; mi''8 re''8; la''2~; do''4 e fad''4 (legato alla 77); m.s. do'4. si8 la8 sol8 fad8 mi8 in ottave. Il maestro: lascia il la'2 e il fad''4 del 4o tempo (nella riduzione, non visti), tiene do''2.
+fiducia: tutte alta (basso: tagli contati la sol fad mi).
+
+%A77
+alto: la''8 si''8 sol''8 la''8 fad''8 si''8 la''8 si''8 |
+medio: si'4 si'4 s4 red''4 |
+basso: red'4 mi4 si4 si4 |
+cambiato: no
+originale: m.d. la'' si'' sol'' la'' fad'' si'' la'' si''; interno fad''4 (legato) + si', mi''2 + si'2, red''; m.s. red' mi si si in ottave. Il maestro: tiene i due si' a vuoto e il red''; lascia fad'' e mi''2 interni.
+fiducia: tutte alta.
+
+%A78
+alto: mi''2~ mi''8 mi''8 re''8 mi''8 |
+medio: la'8 la'8 sold'8 la'8 <mi' si'>2 |
+basso: do'4 mi'4 sold2 |
+cambiato: no
+originale: identico alla riduzione (m.s. do mi sold in ottave -> un'ottava sola).
+fiducia: tutte alta.
+
+%A79
+alto: do''8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 s8 mi''8 re''8 mi''8 |
+medio: s2 sold'2 |
+basso: <la mi'>2 <si re'>2 |
+cambiato: si: il sold' del 3o tempo e' una testa APERTA (minima) attaccata alla travatura, non un ottavo: va al medio come sold'2 e la voce alta ha gli ottavi mi'' re'' mi'' dopo un ottavo di silenzio.
+originale: m.d. terze ad ottavi sopra mi'2; poi <re' sold'>2 con (pausa) mi''8 re''8 mi''8; m.s. la2 si2 in ottave. Il maestro: identico; mi' e re' nel pentagramma col basso.
+fiducia: alto: alta. medio: sold'2 media-alta (testa chiaramente aperta, col diesis). basso: alta (mi' aperto sul primo rigo: centro un po' alto, fad' non del tutto escluso).
+
+%A80
+alto: la'8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 s8 mi''8 re''8 mi''8 |
+medio: s2 si'2 |
+basso: <do' mi'>2 <sold mi'>2 |
+cambiato: si: come alla 79, il si' del 3o tempo e' una testa APERTA (minima): va al medio.
+originale: m.d. la'8 e terze sopra mi'2; poi <mi' si'>2 con (pausa) mi''8 re''8 mi''8; m.s. do2 sold2 in ottave. Il maestro: identico.
+fiducia: alto: alta. medio: media-alta. basso: alta. I segni '4 - 4 - 4' (o 'a') sotto le tre bicordi stanno all'altezza di la'/sol' ma non hanno testa ne' gambo: sono diteggiature, non note; le bicordi restano <do'' mi''> <si' re''> <do'' mi''>.
+
+%A81
+alto: do''8 re''8 do''8 si'8 la'8 sol'8 do''8 mi'8 |
+medio: s2 mi'4 fad'4 |
+basso: <la mi' la'>2 do'2 |
+cambiato: si (bassa sicurezza): il mi' del 3o tempo e' una testina PIENA sopra il do' aperto = semiminima della voce interna (mi'4 fad'4), non una minima col do'.
+originale: m.d. do'' re'' do'' si' la' sol' <fad' do''> mi'; interno la'2 + mi'2, poi mi'4 fad'4; m.s. la2 do2 in ottave. Il maestro: la'+mi' nell'accordo di minima col la grave; mi'4 fad'4; do'2.
+fiducia: alto: alta. medio: mi'4 medio-bassa (testa piccola, potrebbe essere aperta), fad'4 alta (gambo proprio, dito 4). basso: alta.
+
+%A82
+alto: <fad' si' red''>2 r4 <fad' si'>4 |
+medio: s1 |
+basso: si2 r4 <la red'>4 |
+cambiato: no
+originale: m.d. <fad' si' red''>2, pausa, <red' fad' si'>4; m.s. si2 in ottave, pausa, la4. Il maestro: identico.
+fiducia: tutte alta. Ultimo accordo: la (sul 2o taglio, dito 3), diesis + red' (dito 4), fad' (dito 2), si' (lo '0' accanto e' la corda a vuoto, non una testa): confermato.
+
+%A83
+alto: mi''4. re''16 do''16 si'4 la'4 |
+medio: si'4 s2. |
+basso: <sol mi'>2. <la do' mi'>4 |
+cambiato: si: sul 4o tempo fra la e mi' c'e' anche una testa sul PRIMO taglio = do' (dito 2).
+originale: m.d. mi''4. re''16 do''16 si'4 la'4; si'2; mi'2~mi'4; 4o tempo <do' mi' la'>; m.s. sol2. la4 in ottave. Il maestro: si' come semiminima; il resto identico (do' compreso).
+fiducia: alto: alta. medio: alta. basso: sol+mi' col punto alta; do' media (testa piena sul primo taglio, diteggiature 1 e 2 accanto). Un segnetto quadrato nel rigo prima del la' : non collocato.
+
+%A84
+alto: sol'4. la'8 fad'4. mi'8 |
+medio: mi'2 red'2 |
+basso: si2 si4 la4 |
+cambiato: no
+originale: m.d. sol'4. la'8 fad'4. mi'8; mi'2 red'2; voce bassa della m.d. si2 si4 la4; m.s. si1 in ottave (pedale). Il maestro: tiene la voce si2 si4 la4 come basso e lascia il pedale di semibreve.
+fiducia: tutte alta. basso si2 si4 la4 confermato: minima aperta appesa sotto il taglio, poi testa piena appesa sotto lo stesso taglio (dito 4), poi testa sul secondo taglio (dito 2). Il 4 cerchiato e' un'indicazione di corda.
+
+%A85
+alto: s1 |
+medio: s1 |
+basso: <mi mi'>1 |
+cambiato: no
+originale: m.d. mi' + sol (grave), m.s. mi + mi grave: accordo di mi MINORE con la terza. Il maestro: sola ottava mi-mi', senza terza.
+fiducia: alta: due sole teste aperte (mi' sul primo rigo, mi sotto tre tagli), doppia stanghetta; nessun sol: 'nella riduzione, non visto nel manoscritto'.
+
+RIEPILOGO
+Battute cambiate (note o valori): 64, 67, 70, 71, 79, 80, 81, 83. Solo legature aggiunte: 66, 69, 72. Invariate: 63, 65, 68, 73, 74, 75, 76, 77, 78, 82, 84, 85.
+Note aggiunte (lette): 67 do'''4 sul 1o tempo (il mi'' resta, ma come voce interna); 71 si'4 sul 2o tempo; 83 do' nell'accordo del 4o tempo.
+Note/valori corretti: 64 do''2 (testa aperta) e basso do'2.; 70 <fad' si'> sul 4o tempo; 71 ottavi 3-4 fad' sol'; 79 sold'2 e 80 si'2 (teste aperte, non ottavi); 81 mi'4 fad'4 nella voce interna.
+Punti segnalati, risposta: 63 red' (non dod') e il pedale di si continua; 64 basso si la; 65 la' la'; 66 primo accordo mi' sol' si', l'arco e' probabilmente una legatura; 67 la testa col '4' e' do'''; 68 do''' e non pausa; 69 mi'' con legatura, settimo ottavo la'; 70 do'' e fad'; 74 niente di scritto dopo l'accordo; 75 e 82 ultimi accordi confermati; 84 si2 si4 la4; 80 '4-4-4' = diteggiature; 85 ottava vuota mi-mi' (la riduzione ha la terza sol).
+Non decidibile dalla foto: 63 3o tempo fad''2 oppure sol''2~ (propendo per sol'' per via della riduzione e della 64, ma ho lasciato fad''); 64 punto dopo do'' e dopo il do' del basso; 66 i due ghirigori (pause o '3'); 71 prima meta' (cancellature: ottavi 2-4 e fad/mi del basso); 81 mi' pieno o aperto; i segni '-|' alla fine della 67 e nella 71; 73 secondo ottavo.
+Nella riduzione, non visti nel manoscritto: 65 la'' e re''2; 72 do''2 legato; 74 tutto il soggetto; 75 fad' del 3o tempo; 76 la'2 e fad''4; 77 fad''/mi''2 interni; 84 pedale si1; 85 sol.
+Metodo e limiti: pagine rese a 416 dpi (risoluzione nativa della foto), ogni battuta vista a meta' battuta ingrandita circa 4-5x con contrasto forzato, riduzione a 600 dpi. Le battute 68, 69, 70 sono state lette allo stesso ingrandimento ma in un solo passaggio, senza seconda verifica; la 78 solo a battuta intera. Altezze giudicate a occhio rispetto ai righi (pagina 3 inclinata), senza misura numerica salvo dove indicato. Nessun file del progetto e' stato toccato.

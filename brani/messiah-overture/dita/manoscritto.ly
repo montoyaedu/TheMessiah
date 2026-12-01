@@ -255,7 +255,7 @@ msAllegroAltoDita = {
     %79
     s1 |
     %80
-    s8 s8_\markup \dito "4" s8_\markup "— 4" s8_\markup "— 4" s8\sx 4 s8 s8 s8 |
+    s8 s8_\markup \dito "4" s8_\markup "— 4" s8_\markup "— 4" s8 s8 s8 s8 |
     %81
     s8 s8 s8 s8 s8^1 s8 s8^1 s8_2\glide |
     %82
@@ -428,7 +428,7 @@ msAllegroMedioDita = {
     %79
     s1 |
     %80
-    s1 |
+    s2 s2\sx 4 |
     %81
     s2. s4_4 |
     %82

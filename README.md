@@ -42,6 +42,26 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
+  **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
+  legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
+  sono di metà), 81, 83 (un do nell'accordo del basso), più tre legature (66→67,
+  69→70, 72→73). Confermati i punti su cui i primi due lettori non erano
+  d'accordo (63, 64, 65, 68, 69) e gli accordi finali di 75 e 82. **Battuta 74:
+  dopo l'accordo sulla pagina non c'è niente**, nemmeno a tratto leggero; il
+  soggetto resta *dedotto* (lo dicono il chitarrista e la riduzione). Alla 85 il
+  maestro scrive solo l'ottava mi–mi, senza la terza che la riduzione ha. Con
+  questo **tutte le battute del manoscritto hanno avuto tre letture**: in tutto
+  la terza ha cambiato 4 battute del Grave e 33 dell'Allegro. La terza lettura
+  è di un solo lettore per gruppo di battute e non è a sua volta controllata.
+  Non incisa: una quarta voce alle battute 50, 58 e 64. Indecidibili: 63 (fa♯
+  o sol), 64, 66, 71, 81. *Non ho riguardato i PDF rigenerati.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Terza lettura, battuta per battuta | [`63–85`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-63-85.txt) (e gli altri `terza-lettura-*.txt` nella stessa cartella) |
+  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
   **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
   tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
@@ -55,12 +75,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   23, 26, 29, 31, 39, 52, 55, 61 e altri, elencati nei file. Dieci battute
   (44–57) lette solo a mezzo ingrandimento. Le battute 63–85 sono ancora in
   rilettura. *Non ho riguardato i PDF rigenerati.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Terza lettura, battuta per battuta | [`21–39`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-21-39.txt), [`40–62`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-40-62.txt) |
-  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 1–20: terza lettura, e un errore dei PDF di confronto.**
   **L'inizio dell'Allegro «diviso male» era un difetto nostro di
   impaginazione, non di lettura**: nei PDF di confronto ogni battuta è incisa
@@ -141,14 +155,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   8–16); gli altri brani si compilano ma non li ho riguardati. Da tenere
   d'occhio: gambi di voci diverse che ora coincidono, e gli unisoni, che
   restano affiancati.
-- **2026-12-01 · Messiah, Grave 5: dove vale il «Barré 4 corde».** Su
-  indicazione del chitarrista il barré è spostato dall'inizio della battuta
-  all'**accordo del terzo tempo (do♯ mi la sol), al III tasto**: lascia libera
-  la quinta corda per il la basso a vuoto e tiene un minimo di legato. Il
-  «(III)» sopra l'accordo è un'aggiunta sua, non è sulla pagina, ed è inciso in
-  corsivo tra parentesi come le altre cose non scritte dal maestro. Aggiunto al
-  README che le trascrizioni non sono testi sacri: ogni chitarrista decide, e
-  le diteggiature restano layer separati. *Non ho riguardato i PDF rigenerati.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -389,7 +395,7 @@ esistenti e da far leggere all'assistente prima di ogni lavoro.
 
 | Brano | Stato | Da risolvere |
 |---|---|---|
-| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Manoscritto completo nelle fonti e letto per intero e controllato da un secondo lettore (Grave 1–12, Allegro 1–85); le altre edizioni sono ancora le bozze dalle parti d'arco | Terzo sguardo dove i due lettori non concordano; prova sullo strumento; poi sostituire le bozze con il testo del manoscritto e riportare le diteggiature; diteggiature del maestro M. Vercesi |
+| **Händel, Messiah, Overture** (`messiah-overture`), trascrizione di M. Vercesi | Manoscritto completo nelle fonti e letto tre volte (Grave 1–12, Allegro 1–85), la terza col confronto della riduzione per pianoforte; diteggiature, sigle e confronto a tre righe; le altre edizioni sono ancora le bozze dalle parti d'arco | Terzo sguardo dove i due lettori non concordano; prova sullo strumento; poi sostituire le bozze con il testo del manoscritto e riportare le diteggiature; diteggiature del maestro M. Vercesi |
 | **Händel, Messiah n. 2, «Comfort ye»** (`messiah-comfort-ye`) | Battute 1–13 | Battute 14–37 |
 | **Mendelssohn, Elijah, Introduzione e Overture** (`mendelssohn-elijah`) | Recitativo completo; Overture intera, 77 battute; ritmi e altezze verificati; fine confrontata su due edizioni | Voci interne delle battute 39–56; secondo controllo delle 57–77; battuta 71 (sol o sol♯: le edizioni non coincidono); mai provata sullo strumento |
 | **Vivaldi, Concerto RV 93** (`vivaldi-rv93`) | Primo movimento (51 battute) riletto dall'autografo e controllato da un secondo lettore, tutte le voci su un rigo; la prima versione, da un arrangiamento moderno, è stata tolta | Renderlo chitarristico (tempo, note da sacrificare); Largo e terzo movimento |

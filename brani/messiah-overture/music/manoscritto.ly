@@ -7,7 +7,7 @@
 % Altezze SCRITTE, come nel manoscritto (notazione di chitarra): suonano
 % un'ottava sotto. Il layer layers/manoscritto.ly le porta ai suoni reali.
 %
-% STATO: Note LETTE e CONTROLLATE da un secondo lettore; Grave e Allegro 1-62 riletti una terza volta col confronto della riduzione Schirmer (Allegro 63-85 in rilettura). Le correzioni sono nei commenti, con il grado di sicurezza.
+% STATO: Note LETTE, CONTROLLATE da un secondo lettore e RILETTE una terza volta, a forte ingrandimento, col confronto della riduzione per pianoforte Schirmer (un lettore per gruppo di battute: la terza lettura non e' a sua volta controllata). Le correzioni sono nei commenti.
 % Le letture grezze, con il grado di fiducia e le diteggiature lette, sono in
 % fonti/manoscritto/lettura-pagine-1-2.txt e lettura-pagine-3-4.txt.
 %
@@ -243,19 +243,19 @@ msAllegroAlto = {
     %65
     fad''4 sol''8 fad''8 <fad'' si''>4 mi''8 re''8 |
     %66
-    s4 si''4 sol''4 fad''8 mi''8 |
+    s4 si''4 sol''4 fad''8 mi''8~ |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 66)
     %67
-    mi''4 do''4 <mi'' la'' do'''>2 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): secondo quarto do''
+    do'''4 do''4 <mi'' la'' do'''>2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 67)
     %68
     do'''4 si''2 la''4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): sul primo tempo c'e' un do''', non una pausa
     %69
-    si''4 fad''4 sol''4 mi''4 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): ultimo quarto mi'' piuttosto che fad''
+    si''4 fad''4 sol''4 mi''4~ |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 69)
     %70
     mi''2 red''2 |
     %71
-    mi''4 s4 do''2 |
+    mi''4 si'4 do''2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 71)
     %72
-    fad'8 la'8 sol'8 la'8 si'2 |
+    fad'8 la'8 sol'8 la'8 si'2~ |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 72)
     %73
     si'8 do''8 si'8 do''8 la'8 fad''8 mi''8 fad''8 |
     %74
@@ -269,9 +269,9 @@ msAllegroAlto = {
     %78
     mi''2~ mi''8 mi''8 re''8 mi''8 |
     %79
-    do''8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 sold'8 mi''8 re''8 mi''8 |
+    do''8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 s8 mi''8 re''8 mi''8 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 79)
     %80
-    la'8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 si'8 mi''8 re''8 mi''8 |
+    la'8 <do'' mi''>8 <si' re''>8 <do'' mi''>8 s8 mi''8 re''8 mi''8 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 80)
     %81
     do''8 re''8 do''8 si'8 la'8 sol'8 do''8 mi'8 |
     %82
@@ -414,21 +414,21 @@ msAllegroMedio = {
     %63
     <si' mi''>4 <red' sol'>4 <mi' si'>4 la'8 sol'8 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): secondo tempo come alla 57
     %64
-    do''4 sol'4 la'2 |
+    do''2 la'2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 64)
     %65
     la'4 la'4 s2 |   % 2o lettore (media sicurezza, serve un terzo sguardo): la' la', non si' si'
     %66
     <sol' si'>4 sol'4 si'2 |
     %67
-    s1 |
+    mi''4 s2. |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 67)
     %68
     fad''2 mi''2 |
     %69
     red''2 si'8 sol'8 la'8 si'8 |   % 2o lettore (media sicurezza, serve un terzo sguardo): settimo ottavo la'
     %70
-    do''4 <sol' si'>4 la'4 <mi' si'>4 |   % 2o lettore (media sicurezza, serve un terzo sguardo): primo tempo do''
+    do''4 <sol' si'>4 la'4 <fad' si'>4 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 70)
     %71
-    si'8 sol'8 si'8 la'8 mi'8 la'8 sol'8 la'8 |
+    si'8 sol'8 fad'8 sol'8 mi'8 la'8 sol'8 la'8 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 71)
     %72
     s2 re'8 sol'8 fad'8 sol'8 |
     %73
@@ -444,11 +444,11 @@ msAllegroMedio = {
     %78
     la'8 la'8 sold'8 la'8 <mi' si'>2 |
     %79
-    s1 |
+    s2 sold'2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 79)
     %80
-    s1 |
+    s2 si'2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 80)
     %81
-    s2. fad'4 |
+    s2 mi'4 fad'4 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 81)
     %82
     s1 |
     %83
@@ -589,7 +589,7 @@ msAllegroBasso = {
     %63
     si4 si4 sol4 fad8 mi8 |   % 2o lettore (bassa sicurezza, serve un terzo sguardo): il pedale di si continua
     %64
-    do'2 s4 si8 la8 |   % 2o lettore (sicuro): ultimi due ottavi si la, non si do'
+    do'2. si8 la8 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 64)
     %65
     re'2. do'8 si8 |
     %66
@@ -623,11 +623,11 @@ msAllegroBasso = {
     %80
     <do' mi'>2 <sold mi'>2 |
     %81
-    <la mi' la'>2 <do' mi'>2 |
+    <la mi' la'>2 do'2 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 81)
     %82
     si2 r4 <la red'>4 |
     %83
-    <sol mi'>2. <la mi'>4 |
+    <sol mi'>2. <la do' mi'>4 |   % 3a lettura con la riduzione Schirmer: cambiata; il perche' e' nella terza lettura (fonti/manoscritto/terza-lettura-allegro-*.txt, battuta 83)
     %84
     si2 si4 la4 |
     %85

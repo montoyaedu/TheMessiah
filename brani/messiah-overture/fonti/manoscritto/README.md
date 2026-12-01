@@ -33,6 +33,7 @@ chitarrista, non è scritto sulla pagina.
 | `lettura-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
 | `controllo-pagine-1-2.txt` | il controllo del secondo lettore sulle pagine 1 e 2 (in inglese) |
 | `controllo-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
+| `terza-lettura-allegro-*.txt` | terza lettura dell'Allegro (1–20, 21–39, 40–62, 63–85), stesso metodo del Grave |
 | `terza-lettura-grave.txt` | terza lettura del Grave a forte ingrandimento, battuta per battuta, col confronto con la riduzione Schirmer: che cosa il maestro ha tenuto, tolto, spostato, aggiunto (in inglese) |
 
 ## Che cosa c'è su ogni pagina
@@ -44,7 +45,9 @@ chitarrista, non è scritto sulla pagina.
 | 3 | Allegro 40–74, undici righi; la 61 è divisa tra due righi; la 74 è un solo accordo, poi il rigo è vuoto |
 | 4 | Allegro 75–85: tre righi e l'accordo finale |
 
-La trascrizione è in `music/manoscritto.ly`. Tutte e quattro le pagine sono **lette e controllate da un secondo lettore**.
+La trascrizione è in `music/manoscritto.ly`. Tutte e quattro le pagine sono **lette, controllate da un secondo lettore e
+rilette una terza volta** a forte ingrandimento col confronto della riduzione
+per pianoforte (la terza lettura è di un solo lettore per gruppo di battute).
 Dove i due lettori non concordano la correzione è applicata e segnata nel
 commento con il suo grado di sicurezza: lì serve un terzo sguardo, meglio se
 del chitarrista con lo strumento in mano.

@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Grave 5: dove vale il «Barré 4 corde».** Su
+  indicazione del chitarrista il barré è spostato dall'inizio della battuta
+  all'**accordo del terzo tempo (do♯ mi la sol), al III tasto**: lascia libera
+  la quinta corda per il la basso a vuoto e tiene un minimo di legato. Il
+  «(III)» sopra l'accordo è un'aggiunta sua, non è sulla pagina, ed è inciso in
+  corsivo tra parentesi come le altre cose non scritte dal maestro. Aggiunto al
+  README che le trascrizioni non sono testi sacri: ogni chitarrista decide, e
+  le diteggiature restano layer separati. *Non ho riguardato i PDF rigenerati.*
 - **2026-12-01 · Messiah, manoscritto: «Barré 4 corde», non «a cerniera».**
   Le parole sotto il secondo rigo del Grave erano state lette «BARRE' A
   CERNIERA» da due lettori e riportate così ovunque: **era sbagliato**. Il
