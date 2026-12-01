@@ -225,6 +225,24 @@ seIntavolatura =
   }
 }
 
+% ---------------------------------------------------------------------
+% Aria attorno ai segni di diteggiatura: dita, corde, lettere della mano
+% destra e scritte stanno un po' piu' lontani dalle note di quanto faccia
+% LilyPond da solo, perche' a matita li si scrive larghi e cosi' si leggono
+% meglio mentre si suona.
+\layout {
+  \context {
+    \Score
+    \override Fingering.padding = #0.85
+    \override Fingering.staff-padding = #0.9
+    \override StringNumber.padding = #0.9
+    \override StrokeFinger.padding = #0.9
+    \override TextScript.padding = #0.9
+    \override TextScript.staff-padding = #1.2
+    \override Script.padding = #0.6
+  }
+}
+
 % Dito scritto a sinistra o a destra della nota, come nei manoscritti:
 % nel layer si scrive  s4\sx 3  (a sinistra)  oppure  s4\dx 3  (a destra).
 % Sopra e sotto si ottengono con  s4^3  e  s4_3 .
@@ -250,8 +268,8 @@ dx = #(define-event-function (n) (integer?)
                (append
                 (if (and (ly:pitch? p) (not in-accordo))
                     (list (cons 'X-offset (if (< lato 0)
-                                              (if (zero? (ly:pitch-alteration p)) -1.25 -2.35)
-                                              1.45))
+                                              (if (zero? (ly:pitch-alteration p)) -1.65 -2.75)
+                                              1.85))
                           (cons 'Y-offset (- (/ (- (ly:pitch-steps p) 6) 2.0) 0.55)))
                     '())
                 (filter (lambda (c) (not (eq? (car c) 'lato))) tw))))))

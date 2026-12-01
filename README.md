@@ -42,6 +42,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
+  numeri di corda, lettere della mano destra, scritte e segni stavano troppo
+  vicini alle note. Ora una regola della libreria comune li allontana un po'
+  (sopra, sotto, e di lato per i comandi `\sx` e `\dx`). Vale per tutti i
+  brani; tutte le edizioni e i tre PDF di confronto sono rigenerati. **È una
+  prima taratura, da giudicare suonando**: ho guardato una sola pagina, a metà
+  risoluzione, e nelle battute fitte i segni restano stretti. Si regola con
+  pochi numeri in un punto solo.
+
+  | Che cosa | Dove |
+  |---|---|
+  | La regola («Aria attorno ai segni») | [`lib/opzioni.ly`](lib/opzioni.ly) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
   **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
   legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
@@ -56,12 +69,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   è di un solo lettore per gruppo di battute e non è a sua volta controllata.
   Non incisa: una quarta voce alle battute 50, 58 e 64. Indecidibili: 63 (fa♯
   o sol), 64, 66, 71, 81. *Non ho riguardato i PDF rigenerati.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Terza lettura, battuta per battuta | [`63–85`](brani/messiah-overture/fonti/manoscritto/terza-lettura-allegro-63-85.txt) (e gli altri `terza-lettura-*.txt` nella stessa cartella) |
-  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
   **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
   tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
@@ -144,17 +151,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   (Grave, Allegro 1–38). **Finché non arriva, le note sono quelle di prima.**
   La riduzione per pianoforte non è nel repository: per le battute 39–85 non
   c'è ancora un originale con cui confrontare. *Non ho riguardato i PDF.*
-- **2026-12-01 · Tutti i brani: note insieme sulla stessa verticale.** Le note
-  di voci diverse che si suonano insieme venivano spostate di lato anche quando
-  non serviva (succede quando due voci hanno il gambo dalla stessa parte), e
-  distraevano nella lettura. Ora una regola della libreria comune le rimette
-  in colonna, **tranne** quando due teste di voci diverse sono sullo stesso
-  posto o su posti vicini (rigo–spazio), dove lo spostamento serve. Vale per
-  tutti i brani; tutte le edizioni e i due PDF di confronto sono rigenerati.
-  **Verificato** su un esempio di prova e su una pagina del confronto (Allegro
-  8–16); gli altri brani si compilano ma non li ho riguardati. Da tenere
-  d'occhio: gambi di voci diverse che ora coincidono, e gli unisoni, che
-  restano affiancati.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

@@ -3,6 +3,17 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Tutti i brani: note insieme sulla stessa verticale.** Le note
+  di voci diverse che si suonano insieme venivano spostate di lato anche quando
+  non serviva (succede quando due voci hanno il gambo dalla stessa parte), e
+  distraevano nella lettura. Ora una regola della libreria comune le rimette
+  in colonna, **tranne** quando due teste di voci diverse sono sullo stesso
+  posto o su posti vicini (rigo–spazio), dove lo spostamento serve. Vale per
+  tutti i brani; tutte le edizioni e i due PDF di confronto sono rigenerati.
+  **Verificato** su un esempio di prova e su una pagina del confronto (Allegro
+  8–16); gli altri brani si compilano ma non li ho riguardati. Da tenere
+  d'occhio: gambi di voci diverse che ora coincidono, e gli unisoni, che
+  restano affiancati.
 - **2026-12-01 · Messiah, Grave 5: dove vale il «Barré 4 corde».** Su
   indicazione del chitarrista il barré è spostato dall'inizio della battuta
   all'**accordo del terzo tempo (do♯ mi la sol), al III tasto**: lascia libera
