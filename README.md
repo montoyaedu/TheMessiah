@@ -42,6 +42,20 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
+  Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
+  sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto
+  alle note interne a cui si riferiscono (si e re♯), non sopra e sotto
+  l'accordo. Terzo accordo: 1 al si del basso, niente sul sol, 3 al re, 4 al
+  sol acuto (prima c'erano un 3 sotto e un «4?» messo sull'accordo seguente:
+  tolto, era con ogni probabilità lo stesso 4). **Corrette su indicazione di
+  chi suona, e verificate sul ritaglio di queste due battute.** I ritagli del
+  manoscritto sono ora in grigio, senza dominanti di colore.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) (Grave, battute 1 e 4) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
   numeri di corda, lettere della mano destra, scritte e segni stavano troppo
   vicini alle note. Ora una regola della libreria comune li allontana un po'
@@ -50,11 +64,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   prima taratura, da giudicare suonando**: ho guardato una sola pagina, a metà
   risoluzione, e nelle battute fitte i segni restano stretti. Si regola con
   pochi numeri in un punto solo.
-
-  | Che cosa | Dove |
-  |---|---|
-  | La regola («Aria attorno ai segni») | [`lib/opzioni.ly`](lib/opzioni.ly) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
   **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
   legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
@@ -138,19 +147,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   Parole rilette: «Barré 5 corde» (il 5 regge), «Barré 4 corde», «Stop al
   pollice», «TR» (confermato: la riduzione ha il trillo lì). L'Allegro è ancora
   in rilettura.
-- **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
-  (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
-  dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di
-  mezzo) scendono fin dove le fa scendere il maestro. Alla 62 no: il basso non
-  ha una nota in quell'istante. (2) Alla battuta 74, dopo l'accordo, è aggiunto
-  il soggetto (si sol fa♯-mi): **dedotto, su indicazione del chitarrista**; sulla
-  pagina c'è solo l'accordo. (3) Il chitarrista segnala che mancano note (per
-  esempio le terze alla battuta 8 del Grave) e che l'inizio dell'Allegro è
-  diviso male: **è in corso una terza lettura** di tutte le battute a
-  ingrandimento maggiore, col confronto con le parti d'arco dove le abbiamo
-  (Grave, Allegro 1–38). **Finché non arriva, le note sono quelle di prima.**
-  La riduzione per pianoforte non è nel repository: per le battute 39–85 non
-  c'è ancora un originale con cui confrontare. *Non ho riguardato i PDF.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

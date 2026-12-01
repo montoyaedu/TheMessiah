@@ -267,7 +267,7 @@ def main():
                 agg = ARIA * (S["staff_y1"] - S["staff_y0"])
                 ya = S["y0"] if (np_ == 0 and ns == 0) else max(0.0, S["y0"] - agg)   # sopra il primo rigo c'e' il riquadro del titolo
                 yb = min(1.0, S["y1"] + agg)
-                rit = foto.crop((int(cx0), int(ya * fh), int(cx1), int(yb * fh)))
+                rit = foto.crop((int(cx0), int(ya * fh), int(cx1), int(yb * fh))).convert("L").convert("RGB")   # in grigio: il contrasto forzato non lascia dominanti di colore
                 # contrasto misurato sul rigo vero e proprio, poi applicato a tutto il ritaglio
                 nucleo = foto.crop((int(cx0), int(S["y0"] * fh), int(cx1), int(S["y1"] * fh))).convert("L")
                 ist = nucleo.histogram(); tot = sum(ist); acc = 0; lo = 0; hi = 255

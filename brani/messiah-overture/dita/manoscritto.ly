@@ -22,7 +22,7 @@ msGraveAltoDita = {
     %3
     s4. s8 s4. \ditaDx \barre #2 s8-4-3^\markup { \hspace #3 \asterisco } \ditaSuGiu |
     %4
-    s4. \barre #2 s8-2-3^\markup { "↗" \column { "BARRE" "  5 CORDE" } } s4._\markup { \hspace #2 \dito "3" } s8^\markup { \hspace #-2 \dito "4?" } |
+    s4. \ditaDx \barre #2 s8-2-3^\markup { "↗" \column { "BARRE" "  5 CORDE" } } s4.-\finger "" -3-4 \ditaSuGiu s8 |
     %5
     s4. s8\dx 4_( s4.)^\markup { \italic "(III)" } s8_\markup { \destra "a" } |
     %6
@@ -43,7 +43,7 @@ msGraveAltoDita = {
 
 msGraveMedioDita = {
     %1
-    s4.\dx 1 s8 s4._1 s8 |
+    s4.\sx 1 s8 s4._1 s8 |
     %2
     s1 |
     %3
@@ -76,7 +76,7 @@ msGraveBassoDita = {
     %3
     s4. s8 s4. s8\dx 1 |
     %4
-    s4. s8 s4.\dx 1 s8 |
+    s4. s8 s4.\sx 1 s8 |
     %5
     s2 \ditaDx s4-3_\markup { \column { "BARRE" "  4 CORDE" } } \ditaSuGiu s4 |
     %6

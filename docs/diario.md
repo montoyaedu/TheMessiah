@@ -3,6 +3,19 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
+  (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
+  dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di
+  mezzo) scendono fin dove le fa scendere il maestro. Alla 62 no: il basso non
+  ha una nota in quell'istante. (2) Alla battuta 74, dopo l'accordo, è aggiunto
+  il soggetto (si sol fa♯-mi): **dedotto, su indicazione del chitarrista**; sulla
+  pagina c'è solo l'accordo. (3) Il chitarrista segnala che mancano note (per
+  esempio le terze alla battuta 8 del Grave) e che l'inizio dell'Allegro è
+  diviso male: **è in corso una terza lettura** di tutte le battute a
+  ingrandimento maggiore, col confronto con le parti d'arco dove le abbiamo
+  (Grave, Allegro 1–38). **Finché non arriva, le note sono quelle di prima.**
+  La riduzione per pianoforte non è nel repository: per le battute 39–85 non
+  c'è ancora un originale con cui confrontare. *Non ho riguardato i PDF.*
 - **2026-12-01 · Tutti i brani: note insieme sulla stessa verticale.** Le note
   di voci diverse che si suonano insieme venivano spostate di lato anche quando
   non serviva (succede quando due voci hanno il gambo dalla stessa parte), e
