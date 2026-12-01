@@ -178,6 +178,53 @@ seIntavolatura =
          (markup #:musicglyph "scripts.trill")
          (markup #:musicglyph "scripts.trill" #:hspace 0.2 #:fontsize -4 #:italic s))))
 
+% ---------------------------------------------------------------------
+% Note di voci diverse che cadono nello stesso istante: LilyPond le sposta
+% di lato anche quando non serve (per esempio due voci con il gambo dalla
+% stessa parte). Questo incisore le rimette sulla stessa verticale, come si
+% scrive a mano, TRANNE quando due teste di voci diverse sono sullo stesso
+% posto o su posti vicini (rigo-spazio): li' lo spostamento serve e resta.
+% E' attivo su ogni rigo; per toglierlo:  \remove #allinea-colonne
+#(define (allinea-colonne context)
+   (let ((colonne '()))
+     (make-engraver
+      (acknowledgers
+       ((note-column-interface engraver grob source)
+        (set! colonne (cons grob colonne))))
+      ((stop-translation-timestep engraver)
+       (let* ((posti
+               (filter pair?
+                       (map (lambda (nc)
+                              (let ((teste (ly:grob-object nc 'note-heads)))
+                                (if (ly:grob-array? teste)
+                                    (cons nc (map (lambda (h) (ly:grob-property h 'staff-position 0))
+                                                  (ly:grob-array->list teste)))
+                                    #f)))
+                            colonne)))
+              (urto #f))
+         (let ciclo ((ps posti))
+           (if (pair? ps)
+               (begin
+                 (for-each
+                  (lambda (altra)
+                    (for-each
+                     (lambda (a)
+                       (for-each (lambda (b) (if (<= (abs (- a b)) 1) (set! urto #t)))
+                                 (cdr altra)))
+                     (cdar ps)))
+                  (cdr ps))
+                 (ciclo (cdr ps)))))
+         (if (and (> (length posti) 1) (not urto))
+             (for-each (lambda (p) (ly:grob-set-property! (car p) 'force-hshift 0)) posti))
+         (set! colonne '()))))))
+
+\layout {
+  \context {
+    \Staff
+    \consists #allinea-colonne
+  }
+}
+
 % Dito scritto a sinistra o a destra della nota, come nei manoscritti:
 % nel layer si scrive  s4\sx 3  (a sinistra)  oppure  s4\dx 3  (a destra).
 % Sopra e sotto si ottengono con  s4^3  e  s4_3 .

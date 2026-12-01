@@ -3,6 +3,18 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Messiah, manoscritto: posizione dei segni, legature, gambi.**
+  Il layer ora tiene il **lato** di circa 330 dita come sulla pagina (27 restano
+  neutre, quasi tutte in accordi con cifre su lati diversi), **8 archi di
+  fraseggio** (altri 17 hanno estremi poco chiari e sono solo in elenco) e i
+  **gambi** dove il maestro li scrive al contrario dei nostri (33 righe di
+  voce; per esempio il soggetto delle battute 1–4 dell'Allegro, tutto in giù).
+  **Un solo lettore per pagina, non controllato**; i gambi delle pagine 3–4
+  non sono stati verificati nota per nota. Non è un facsimile: lato giusto,
+  distanze approssimate; parentesi e linee sono rese con segni di testo.
+  **Da decidere sulle note**: cinque archi sembrano legature di valore che
+  mancano (Allegro 20→21, 27, 62→63, 66→67, 69→70) e sei punti sono segnati
+  «voce da rivedere» (Grave 11; Allegro 9, 17–18, 58, 66, 78).
 - **2026-11-30 · Diteggiature: posizione come nel manoscritto.** Nella libreria
   comune ci sono ora i comandi per mettere un dito **a sinistra o a destra**
   della nota (`\sx`, `\dx`; per gli accordi `\ditaSx`, `\ditaDx`), oltre a sopra
