@@ -13,7 +13,12 @@ date dal chitarrista che ha preso le lezioni, non lette sulla pagina.)*
 **Errata delle letture grezze.** Nei file `lettura-*.txt` e `controllo-*.txt`,
 che restano come li hanno scritti i lettori, le parole sotto il secondo rigo del
 Grave sono lette «BARRE' A CERNIERA»: è sbagliato. Sono **«BARRE 4 CORDE»**
-(corretto dal chitarrista; nel layer delle diteggiature è già giusto).
+(corretto dal chitarrista; nel layer delle diteggiature è già giusto). Il barré
+non vale dall'inizio della battuta 5, come avevano inteso i lettori seguendo la
+freccia, ma **per l'accordo del terzo tempo (do♯ mi la sol), al III tasto**:
+serve a lasciare libera la quinta corda per il la basso a vuoto e a tenere un
+minimo di legato. Il «(III)» inciso sopra quell'accordo è un'indicazione del
+chitarrista, non è scritto sulla pagina.
 
 | File | Contenuto |
 |------|-----------|

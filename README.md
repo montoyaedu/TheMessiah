@@ -42,6 +42,20 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Grave 5: dove vale il «Barré 4 corde».** Su
+  indicazione del chitarrista il barré è spostato dall'inizio della battuta
+  all'**accordo del terzo tempo (do♯ mi la sol), al III tasto**: lascia libera
+  la quinta corda per il la basso a vuoto e tiene un minimo di legato. Il
+  «(III)» sopra l'accordo è un'aggiunta sua, non è sulla pagina, ed è inciso in
+  corsivo tra parentesi come le altre cose non scritte dal maestro. Aggiunto al
+  README che le trascrizioni non sono testi sacri: ogni chitarrista decide, e
+  le diteggiature restano layer separati. *Non ho riguardato i PDF rigenerati.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) (Grave, battuta 5) |
+  | Nota nelle fonti | [`brani/messiah-overture/fonti/manoscritto/README.md`](brani/messiah-overture/fonti/manoscritto/README.md) |
+  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, manoscritto: «Barré 4 corde», non «a cerniera».**
   Le parole sotto il secondo rigo del Grave erano state lette «BARRE' A
   CERNIERA» da due lettori e riportate così ovunque: **era sbagliato**. Il
@@ -51,12 +65,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   cerniera»: valgono come storia dell'errore. *È un esempio di lettura data
   per sicura da due lettori e sbagliata: le altre parole («Barré 5 corde»,
   «Stop al pollice», «IV pos») non sono state ricontrollate.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Layer corretto | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | Errata | [`brani/messiah-overture/fonti/manoscritto/README.md`](brani/messiah-overture/fonti/manoscritto/README.md) |
-  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
   Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
   più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è
@@ -117,14 +125,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   **Da decidere sulle note**: cinque archi sembrano legature di valore che
   mancano (Allegro 20→21, 27, 62→63, 66→67, 69→70) e sei punti sono segnati
   «voce da rivedere» (Grave 11; Allegro 9, 17–18, 58, 66, 78).
-- **2026-11-30 · Diteggiature: posizione come nel manoscritto.** Nella libreria
-  comune ci sono ora i comandi per mettere un dito **a sinistra o a destra**
-  della nota (`\sx`, `\dx`; per gli accordi `\ditaSx`, `\ditaDx`), oltre a sopra
-  e sotto (`^`, `_`); le scritte si possono inclinare e spostare. **Provati su
-  esempi, non ancora applicati al manoscritto**: la rilettura della posizione
-  di ogni segno è in corso. Annotato nelle fonti che il manoscritto è nato in
-  tempo reale durante le lezioni e che i nomi in testa alla pagina 2 rimandano
-  al trillo su due corde (informazione del chitarrista, non letta sulla pagina).
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -316,6 +316,12 @@ piedi, anche visivamente sul rigo. Il nodo è la manualità, soprattutto i bassi
 veloci da fare con il pollice, molto difficili mentre le altre dita portano il
 resto. La versione «tutte le voci su un rigo» serve a vedere che cosa c'è, non
 a essere suonata così.
+
+Le trascrizioni non sono testi sacri. Il manoscritto fissa le scelte nate a
+lezione; diteggiature e modi di suonare possono cambiare, e ogni chitarrista
+decide secondo l'effetto che vuole trasmettere. Per questo le diteggiature sono
+layer separati: quella del manoscritto è una, le osservazioni di chi suona ne
+faranno altre, senza cancellarla.
 
 ## Da fare: imparare da chi l'ha già fatto
 

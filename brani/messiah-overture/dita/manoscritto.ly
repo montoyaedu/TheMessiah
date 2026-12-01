@@ -24,7 +24,7 @@ msGraveAltoDita = {
     %4
     s4. \barre #2 s8-2-3^\markup { "↗" \column { "BARRE" "  5 CORDE" } } s4._\markup { \hspace #2 \dito "3" } s8^\markup { \hspace #-2 \dito "4?" } |
     %5
-    s4. s8\dx 4_( s4.) s8_\markup { \destra "a" } |
+    s4. s8\dx 4_( s4.)^\markup { \italic "(III)" } s8_\markup { \destra "a" } |
     %6
     \ditaSx \barre #2 s4.-1-2-1 \ditaDx s8-3 \ditaSuGiu s4. s8 |
     %7
@@ -78,7 +78,7 @@ msGraveBassoDita = {
     %4
     s4. s8 s4.\dx 1 s8 |
     %5
-    s2_\markup { \hspace #-9 \column { "BARRE" "  4 CORDE" } } \ditaDx s4-3 \ditaSuGiu s4 |
+    s2 \ditaDx s4-3_\markup { \column { "BARRE" "  4 CORDE" } } \ditaSuGiu s4 |
     %6
     s2_\markup { \destra "a" } s4. s8 |
     %7

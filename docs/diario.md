@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Diteggiature: posizione come nel manoscritto.** Nella libreria
+  comune ci sono ora i comandi per mettere un dito **a sinistra o a destra**
+  della nota (`\sx`, `\dx`; per gli accordi `\ditaSx`, `\ditaDx`), oltre a sopra
+  e sotto (`^`, `_`); le scritte si possono inclinare e spostare. **Provati su
+  esempi, non ancora applicati al manoscritto**: la rilettura della posizione
+  di ogni segno è in corso. Annotato nelle fonti che il manoscritto è nato in
+  tempo reale durante le lezioni e che i nomi in testa alla pagina 2 rimandano
+  al trillo su due corde (informazione del chitarrista, non letta sulla pagina).
 - **2026-11-30 · Messiah, manoscritto: layer delle diteggiature completo.**
   Aggiunte le pagine 3–4: 42 battute su 46 dell'Allegro 40–85 hanno segni (dita,
   «VII» e «II» con parentesi alle 58–59, p-m-a alle 69–73, la corda 4 cerchiata
