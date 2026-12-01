@@ -33,6 +33,7 @@ chitarrista, non è scritto sulla pagina.
 | `lettura-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
 | `controllo-pagine-1-2.txt` | il controllo del secondo lettore sulle pagine 1 e 2 (in inglese) |
 | `controllo-pagine-3-4.txt` | lo stesso per le pagine 3 e 4 |
+| `terza-lettura-grave.txt` | terza lettura del Grave a forte ingrandimento, battuta per battuta, col confronto con la riduzione Schirmer: che cosa il maestro ha tenuto, tolto, spostato, aggiunto (in inglese) |
 
 ## Che cosa c'è su ogni pagina
 

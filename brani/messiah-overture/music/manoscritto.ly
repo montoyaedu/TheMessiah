@@ -7,7 +7,7 @@
 % Altezze SCRITTE, come nel manoscritto (notazione di chitarra): suonano
 % un'ottava sotto. Il layer layers/manoscritto.ly le porta ai suoni reali.
 %
-% STATO: LETTO e CONTROLLATO da un secondo lettore per ogni pagina; le correzioni sono nei commenti, con il grado di sicurezza. Dove i due lettori non concordano serve un terzo sguardo (o il chitarrista).
+% STATO: Note LETTE e CONTROLLATE da un secondo lettore; il Grave riletto una terza volta col confronto della riduzione Schirmer (l'Allegro e' in rilettura). Le correzioni sono nei commenti, con il grado di sicurezza.
 % Le letture grezze, con il grado di fiducia e le diteggiature lette, sono in
 % fonti/manoscritto/lettura-pagine-1-2.txt e lettura-pagine-3-4.txt.
 %
@@ -46,9 +46,9 @@ msGraveAlto = {
     %10
     <sol' si' sol''>4. <sol' si' sol''>8 <si' re''>4. <fad' si'>8 |
     %11
-    <sol' si' mi''>4. <sol' si'>8 <mi' la'>4. <red' fad' si'>8 |
+    <sol' si' mi''>4. si'8 <mi' la'>4. <red' fad' si'>8 |   % 3a lettura, col confronto della riduzione Schirmer: il sol' dell'ottavo appartiene alla voce di mezzo
     %12
-    <red' fad' si'>2 r8. si'16 dod''8. red''16 |
+    <red' fad' si'>2 r8. si'16 <la' dod''>8. red''16 |   % 3a lettura, col confronto della riduzione Schirmer: un la' sotto il dod''; terzo e quarto tempo poco sicuri (foto sfocata), il diesis del do e' dedotto
 }
 
 msGraveMedio = {
@@ -69,13 +69,13 @@ msGraveMedio = {
     %7
     mi'4. s8 mi'4 <fad' la'>4 |
     %8
-    la'8. la'16 sol'8. fad'16 sol'4 s4 |
+    <fad' la'>8. <fad' la'>16 <mi' sol'>8. <red' fad'>16 <mi' sol'>4 fad'4 |   % 3a lettura, col confronto della riduzione Schirmer: ci sono le terze sotto (segnalate dal chitarrista; sono anche nella riduzione); il red' del quarto bicordo e' poco sicuro; fad' sul quarto tempo
     %9
     s4 <la' do''>4 s2 |
     %10
     s1 |
     %11
-    s4 la'4 s2 |
+    s4 la'8 sol'8 s2 |   % 3a lettura, col confronto della riduzione Schirmer: la' e sol' sono due ottavi uniti (la voce interna della riduzione)
     %12
     s1 |
 }
@@ -98,7 +98,7 @@ msGraveBasso = {
     %7
     sold2 la4 fad4 |
     %8
-    red'4. si8 mi'4 re'4 |
+    red'4.. si16 mi4 re'4 |   % 3a lettura, col confronto della riduzione Schirmer: terzo tempo mi basso (non mi'); ritmo red'4.. si16 poco sicuro (prima: red'4. si8)
     %9
     do'4 la4 la4. sol16 fad16 |
     %10

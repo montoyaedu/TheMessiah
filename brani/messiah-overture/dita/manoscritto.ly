@@ -32,7 +32,7 @@ msGraveAltoDita = {
     %8
     s2\sx 1 s8. s16 s8. s16 |
     %9
-    s4. s8\dx 3 s4.^\markup { \trillo "?" } s16 s16 |
+    s4. s8\dx 3 s4.^\markup { \trillo "" } s16 s16 |
     %10
     s4.^\markup { \hspace #-2 \dito "2" } s8 s4.^\markup { \hspace #2 \dito "1" } \ditaDx s8-2 \ditaSuGiu |
     %11
@@ -63,7 +63,7 @@ msGraveMedioDita = {
     %10
     s1 |
     %11
-    s4 \stemDown s4_2 \stemUp s2 |
+    s4 \stemDown s8_2 s8 \stemUp s2 |
     %12
     s1 |
 }
@@ -84,7 +84,7 @@ msGraveBassoDita = {
     %7
     s2 s4 s4\dx 1 |
     %8
-    s4._4 s8 s4 s4_\markup { \hspace #2 \dito "1?" } |
+    s4.._4 s16 s4 s4_\markup { \hspace #2 \dito "1?" } |
     %9
     s4 s4 s4. s16\sx 2_\markup { \destra "p" } s16_\markup { \hspace #1.5 \destra "p" } |
     %10

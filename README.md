@@ -42,6 +42,27 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
+  Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
+  cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento
+  confrontandolo con lei: **quattro battute cambiano**. Alla **8 c'erano
+  davvero le terze** (segnalate dal chitarrista; sono anche nella riduzione),
+  il basso del terzo tempo è il mi grave e sul quarto c'è un fa♯; alla 11 la
+  voce interna è la–sol in ottavi; alla 12 c'è un la sotto il do♯. Otto battute
+  confermate. **Una sola lettura, non ancora controllata da un secondo
+  lettore.** Poco sicuri: il re♯ e il ritmo del basso alla 8, la fine della 12
+  (foto sfocata). Non aggiunte perché sulla pagina non si vedono, ma presenti
+  nella riduzione: note alle battute 1, 3, 6, 8, 10 e 12 (elencate nel file).
+  Parole rilette: «Barré 5 corde» (il 5 regge), «Barré 4 corde», «Stop al
+  pollice», «TR» (confermato: la riduzione ha il trillo lì). L'Allegro è ancora
+  in rilettura.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Riduzione per pianoforte | [`riduzione-pianoforte-schirmer-1912.pdf`](brani/messiah-overture/fonti/riduzione-pianoforte-schirmer-1912.pdf) |
+  | Terza lettura, battuta per battuta | [`terza-lettura-grave.txt`](brani/messiah-overture/fonti/manoscritto/terza-lettura-grave.txt) |
+  | Note | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly) |
+  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
   (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
   dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di
@@ -55,12 +76,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   (Grave, Allegro 1–38). **Finché non arriva, le note sono quelle di prima.**
   La riduzione per pianoforte non è nel repository: per le battute 39–85 non
   c'è ancora un originale con cui confrontare. *Non ho riguardato i PDF.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Parentesi su più voci | [`lib/chitarra.ly`](lib/chitarra.ly), [`lib/barre.ly`](lib/barre.ly) |
-  | Note e layer | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly), [`dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
-  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Tutti i brani: note insieme sulla stessa verticale.** Le note
   di voci diverse che si suonano insieme venivano spostate di lato anche quando
   non serviva (succede quando due voci hanno il gambo dalla stessa parte), e
@@ -120,14 +135,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   sola; in tre accordi è cerchiata una nota sola e noi cerchiamo l'accordo.
   Restano a parole i segni senza equivalente o non capiti (frecce, cerchi
   tratteggiati, il segno dopo il Grave 12, «4 — 4 — 4» alla 80, e altri).
-- **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
-  Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
-  (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino
-  di dito guida esiste già in LilyPond. C'è una tabella dei segni con i
-  riferimenti ai manuali. **Provati su esempi brevi; nel manoscritto non sono
-  ancora applicati**: è in corso la rilettura dei punti dove c'era una
-  descrizione a parole («(arco)», «[», «—»), per decidere caso per caso se è
-  un barré, una legatura di frase o una parentesi.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -475,7 +482,8 @@ incide con LilyPond a partire dal suo manoscritto. Dove il manoscritto non
 Per le note di Händel (dominio pubblico) si confrontano:
 
 - l'edizione di riferimento: la riduzione per pianoforte di T. Tertius Noble
-  e Max Spicker, G. Schirmer 1912 (dominio pubblico, IMSLP #11870);
+  e Max Spicker, G. Schirmer 1912 (dominio pubblico, IMSLP #11870), ora in
+  `brani/messiah-overture/fonti/`;
 - la partitura orchestrale in LilyPond delle Éditions Nicolas Sceaux
   (<https://github.com/nsceaux/nenuvar>, CC BY-SA 4.0), usata solo per
   confronto: nessun suo file è copiato in questo repository.

@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Segni della chitarra: comandi veri al posto delle parole.**
+  Aggiunti alla libreria la parentesi quadra del barré, la linea di posizione
+  (VII ——┐), la nota cerchiata, la nota tra parentesi e l'asterisco; il trattino
+  di dito guida esiste già in LilyPond. C'è una tabella dei segni con i
+  riferimenti ai manuali. **Provati su esempi brevi; nel manoscritto non sono
+  ancora applicati**: è in corso la rilettura dei punti dove c'era una
+  descrizione a parole («(arco)», «[», «—»), per decidere caso per caso se è
+  un barré, una legatura di frase o una parentesi.
 - **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
   del manoscritto una parte dei segni era scritta come diteggiatura standard e
   una parte come testo libero (le letture incerte, i segni tra i righi), con
