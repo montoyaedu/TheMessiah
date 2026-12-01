@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Messiah, manoscritto: layer delle diteggiature, pagine 1–2.**
+  Dita, barré, parole e segni a matita del Grave e dell'Allegro 1–39 sono ora
+  un layer (`dita/manoscritto.ly`) inciso sulle note, nella bozza e nel PDF di
+  confronto. **Letti da un solo lettore, non controllati**; «?» dove incerti;
+  i segni non interpretati sono descritti tra parentesi; una decina di segni
+  non collocati è elencata a parte. **Le pagine 3–4 (Allegro 40–85) sono ancora
+  in lettura: lì il layer è vuoto.** Per poter attaccare i segni, la nota in più
+  della battuta 17 è stata scritta nell'accordo dell'alto.
 - **2026-11-30 · Messiah: PDF di confronto col manoscritto.** Un solo PDF, 15
   pagine: per ognuno dei 30 righi il ritaglio della pagina a matita, sotto le
   stesse battute come le abbiamo lette (altezza scritta, tre voci a colori), e

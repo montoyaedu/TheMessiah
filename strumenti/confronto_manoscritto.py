@@ -32,6 +32,7 @@ DPI = 200                      # pagine A4 del PDF
 W, H, M = 1654, 2339, 70
 SBORDO_PX = int(14 * DPI / 25.4)
 ALT_MM = 46                    # altezza della striscia incisa
+ARIA = 1.1                     # spazio in piu' sopra e sotto ogni ritaglio, in altezze di rigo
 RIGO_MM = 21                   # distanza del centro del rigo dal bordo alto della striscia
 SBORDO_MM = 14                 # margine ai lati di ogni battuta, per le scritte che sporgono
 NOMI_PAG = ["Pagina 1, Grave", "Pagina 2, Allegro", "Pagina 3, Allegro", "Pagina 4, Allegro"]
@@ -164,8 +165,22 @@ def main():
             cx0, cx1 = P["crop_x0"] * fw, P["crop_x1"] * fw
             scala = la / (cx1 - cx0)
             for ns, S in enumerate(P["systems"]):
-                rit = foto.crop((int(cx0), int(S["y0"] * fh), int(cx1), int(S["y1"] * fh)))
-                rit = ImageOps.autocontrast(rit, cutoff=1).resize((la, int((S["y1"] - S["y0"]) * fh * scala)))
+                # piu' spazio sopra e sotto il rigo, per non perdere i segni lontani
+                agg = ARIA * (S["staff_y1"] - S["staff_y0"])
+                ya = S["y0"] if (np_ == 0 and ns == 0) else max(0.0, S["y0"] - agg)   # sopra il primo rigo c'e' il riquadro del titolo
+                yb = min(1.0, S["y1"] + agg)
+                rit = foto.crop((int(cx0), int(ya * fh), int(cx1), int(yb * fh)))
+                rit = ImageOps.autocontrast(rit, cutoff=1).resize((la, int((yb - ya) * fh * scala)))
+                # la parte aggiunta resta leggibile ma schiarita, cosi' si vede qual e' il rigo
+                bianco = Image.new("RGB", rit.size, "white")
+                velo = Image.new("L", rit.size, 0)
+                dv = ImageDraw.Draw(velo)
+                su = int((S["y0"] - ya) * fh * scala); giu = int((yb - S["y1"]) * fh * scala)
+                if su > 0:
+                    dv.rectangle([0, 0, rit.width, su], fill=110)
+                if giu > 0:
+                    dv.rectangle([0, rit.height - giu, rit.width, rit.height], fill=110)
+                rit = Image.composite(bianco, rit, velo)
                 xs = [int(round((x * fw - cx0) * scala)) for x in S["x"]]
                 extra = None
                 if ns == 0 and P.get("extra"):
@@ -190,7 +205,8 @@ def main():
             intro = ["Trascrizione per chitarra del maestro M. Vercesi. Per ogni rigo: sopra il manoscritto, sotto la stessa musica incisa,",
                      "battuta sotto battuta, con le diteggiature e i segni come sono stati letti. E' una bozza da correggere: dove la",
                      "lettura e' incerta c'e' un «?», e i segni non capiti sono descritti tra parentesi. Colori: voce alta rossa, voce",
-                     "di mezzo blu, basso verde. Nel Grave manca la seconda volta; la battuta 74 dell'Allegro ha un solo accordo."]
+                     "di mezzo blu, basso verde. Nel Grave manca la seconda volta; la battuta 74 dell'Allegro ha un solo accordo.",
+                     "Di ogni rigo si vede anche un po' di quello sopra e di quello sotto, schiariti, per non perdere i segni lontani."]
         else:
             intro = ["Per ogni rigo: sopra il manoscritto del maestro M. Vercesi, sotto le stesse battute come le abbiamo lette, ognuna",
                      "larga quanto nella foto (alto rosso, medio blu, basso verde), con il layer di dita e annotazioni (un lettore, non",

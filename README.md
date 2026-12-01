@@ -42,6 +42,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Confronto col manoscritto: più spazio verticale nei ritagli.**
+  Ogni ritaglio mostra ora anche un po' del rigo sopra e di quello sotto (poco
+  più di un'altezza di rigo per parte), **schiariti** perché si capisca qual è
+  il rigo in esame: così i segni lontani dal rigo non costringono ad aprire il
+  PDF del manoscritto. Il primo rigo del Grave non si allarga verso l'alto, per
+  non includere il riquadro del titolo. I PDF passano a 11 pagine (maestro) e
+  più per quello di lavoro. *Cambiano solo i ritagli; ho guardato una pagina.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | PDF per il maestro | [`docs/revisione/messiah-manoscritto-per-il-maestro.pdf`](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) |
+  | PDF di lavoro | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
+  | Script (parametro `ARIA`) | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
 - **2026-11-30 · Confronto col manoscritto: battuta sotto battuta, e versione per il maestro.**
   Righi e stanghette delle quattro pagine sono stati **misurati** (30 righi, 98
   segmenti) e ogni battuta incisa è ora larga quanto la battuta nella foto e
@@ -55,13 +68,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   cavallo di stanghetta. Ho guardato 4 pagine su 8 della versione per il maestro.
   Stanghette dubbie: pagina 2, tra 2–3, 5–6, 11–12, 21–22 e fine della 10;
   pagina 1, tra Grave 11–12 e fine della 8.
-
-  | Che cosa | Dove |
-  |---|---|
-  | PDF per il maestro | [`docs/revisione/messiah-manoscritto-per-il-maestro.pdf`](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) |
-  | PDF di lavoro | [`docs/revisione/messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | Misure di righi e stanghette | [`geometria.json`](brani/messiah-overture/fonti/manoscritto/geometria.json) |
-  | Script | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) (`--maestro` per la versione pulita) |
 - **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
   Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
   cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»
@@ -120,14 +126,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   toccano le note** e che non ho cambiato: Allegro 67, primo tempo (una testa
   acuta con un 4 che non corrisponde al mi scritto) e 41, basso (forse una pausa
   di ottavo all'inizio invece del do legato).
-- **2026-11-30 · Messiah, manoscritto: layer delle diteggiature, pagine 1–2.**
-  Dita, barré, parole e segni a matita del Grave e dell'Allegro 1–39 sono ora
-  un layer (`dita/manoscritto.ly`) inciso sulle note, nella bozza e nel PDF di
-  confronto. **Letti da un solo lettore, non controllati**; «?» dove incerti;
-  i segni non interpretati sono descritti tra parentesi; una decina di segni
-  non collocati è elencata a parte. **Le pagine 3–4 (Allegro 40–85) sono ancora
-  in lettura: lì il layer è vuoto.** Per poter attaccare i segni, la nota in più
-  della battuta 17 è stata scritta nell'accordo dell'alto.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
