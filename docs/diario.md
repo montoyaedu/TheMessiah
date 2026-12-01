@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
+  del manoscritto una parte dei segni era scritta come diteggiatura standard e
+  una parte come testo libero (le letture incerte, i segni tra i righi), con
+  caratteri diversi. Ora le cifre delle dita usano sempre il carattere delle
+  diteggiature, anche con il «?»; le lettere p i m a hanno un carattere loro;
+  «TR» è inciso con il **segno di trillo**; la «o» del manoscritto (corda a
+  vuoto) è incisa come 0. Le parole del maestro restano in tondo come sono
+  scritte; le nostre descrizioni tra parentesi in corsivo. *Cambia solo
+  l'aspetto: nessuna lettura è stata rivista.*
 - **2026-11-30 · Messiah, manoscritto: posizione dei segni, legature, gambi.**
   Il layer ora tiene il **lato** di circa 330 dita come sulla pagina (27 restano
   neutre, quasi tutte in accordi con cifre su lati diversi), **8 archi di

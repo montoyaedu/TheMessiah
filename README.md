@@ -42,6 +42,25 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
+  (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
+  dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di
+  mezzo) scendono fin dove le fa scendere il maestro. Alla 62 no: il basso non
+  ha una nota in quell'istante. (2) Alla battuta 74, dopo l'accordo, è aggiunto
+  il soggetto (si sol fa♯-mi): **dedotto, su indicazione del chitarrista**; sulla
+  pagina c'è solo l'accordo. (3) Il chitarrista segnala che mancano note (per
+  esempio le terze alla battuta 8 del Grave) e che l'inizio dell'Allegro è
+  diviso male: **è in corso una terza lettura** di tutte le battute a
+  ingrandimento maggiore, col confronto con le parti d'arco dove le abbiamo
+  (Grave, Allegro 1–38). **Finché non arriva, le note sono quelle di prima.**
+  La riduzione per pianoforte non è nel repository: per le battute 39–85 non
+  c'è ancora un originale con cui confrontare. *Non ho riguardato i PDF.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Parentesi su più voci | [`lib/chitarra.ly`](lib/chitarra.ly), [`lib/barre.ly`](lib/barre.ly) |
+  | Note e layer | [`music/manoscritto.ly`](brani/messiah-overture/music/manoscritto.ly), [`dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) |
+  | PDF | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Tutti i brani: note insieme sulla stessa verticale.** Le note
   di voci diverse che si suonano insieme venivano spostate di lato anche quando
   non serviva (succede quando due voci hanno il gambo dalla stessa parte), e
@@ -53,12 +72,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   8–16); gli altri brani si compilano ma non li ho riguardati. Da tenere
   d'occhio: gambi di voci diverse che ora coincidono, e gli unisoni, che
   restano affiancati.
-
-  | Che cosa | Dove |
-  |---|---|
-  | La regola (`allinea-colonne`) | [`lib/opzioni.ly`](lib/opzioni.ly) |
-  | PDF di confronto | [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
-  | Tutti gli altri PDF | [tabella](#le-partiture-da-scaricare) |
 - **2026-12-01 · Messiah, Grave 5: dove vale il «Barré 4 corde».** Su
   indicazione del chitarrista il barré è spostato dall'inizio della battuta
   all'**accordo del terzo tempo (do♯ mi la sol), al III tasto**: lascia libera
@@ -115,15 +128,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   ancora applicati**: è in corso la rilettura dei punti dove c'era una
   descrizione a parole («(arco)», «[», «—»), per decidere caso per caso se è
   un barré, una legatura di frase o una parentesi.
-- **2026-11-30 · Diteggiature: un solo carattere per tipo di segno.** Nel layer
-  del manoscritto una parte dei segni era scritta come diteggiatura standard e
-  una parte come testo libero (le letture incerte, i segni tra i righi), con
-  caratteri diversi. Ora le cifre delle dita usano sempre il carattere delle
-  diteggiature, anche con il «?»; le lettere p i m a hanno un carattere loro;
-  «TR» è inciso con il **segno di trillo**; la «o» del manoscritto (corda a
-  vuoto) è incisa come 0. Le parole del maestro restano in tondo come sono
-  scritte; le nostre descrizioni tra parentesi in corsivo. *Cambia solo
-  l'aspetto: nessuna lettura è stata rivista.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

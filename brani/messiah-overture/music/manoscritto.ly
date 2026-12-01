@@ -15,7 +15,8 @@
 % - Grave: dopo la battuta 12 (prima volta) c'e' una doppia stanghetta; la
 %   seconda volta (battuta 13) nel manoscritto non c'e'.
 % - Allegro 74: nel manoscritto c'e' un solo accordo di un quarto, poi il rigo
-%   e' vuoto fino alla stanghetta (tre tempi non scritti).
+%   e' vuoto: il soggetto che segue (si sol fad-mi) e' sottinteso ed e' aggiunto
+%   qui su indicazione del chitarrista.
 % - Allegro 61: e' divisa tra due righi; il ritmo della prima meta' e' incerto.
 % - Battute dubbie: Grave 5, 7, 8, 12; Allegro 11, 26, 30, 39, 45, 58, 60, 61,
 %   63, 64, 69, 71, 72, 73.
@@ -258,7 +259,7 @@ msAllegroAlto = {
     %73
     si'8 do''8 si'8 do''8 la'8 fad''8 mi''8 fad''8 |
     %74
-    <fad' si' red''>4 s2. |
+    <fad' si' red''>4 si''4 sol''4 fad''8 mi''8 |   % DEDOTTO, indicazione del chitarrista: nel manoscritto c'e' solo l'accordo, poi il rigo e' vuoto; il soggetto (si sol fad-mi) e' sottinteso, come all'inizio ma senza la pausa
     %75
     fad''4 s4 fad''4 sold''4 |
     %76

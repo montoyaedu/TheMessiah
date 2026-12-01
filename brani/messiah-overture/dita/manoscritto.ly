@@ -332,7 +332,7 @@ msAllegroMedioDita = {
     %31
     \stemDown s2\sx 1 s4\dx 1_\markup { \hspace #-2 \destra "p" } \stemUp s4 |
     %32
-    s4\sx 3 \stemDown s8\sx 1 s8 s8\sx 3 s8\sx 2 s8\dx 2 s8_\markup { \hspace #1.5 \dito "1?" } \stemUp |
+    \barre #0 s4\sx 3 \stemDown s8\sx 1 s8 s8\sx 3 s8\sx 2 s8\dx 2 s8_\markup { \hspace #1.5 \dito "1?" } \stemUp |
     %33
     s1 |
     %34
@@ -551,15 +551,15 @@ msAllegroBassoDita = {
     %54
     s4 s4\dx 2 s4\dx 2 s4\dx 2 |
     %55
-    s2 s2-2 |
+    \barre #0 s2 s2-2 |
     %56
-    s4\dx 4 s4 s4\dx 2\glide s8\sx 2 s8 |
+    \barre #0 s4\dx 4 s4 s4\dx 2\glide s8\sx 2 s8 |
     %57
     s4\dx 2 s4 s4 s4 |
     %58
-    s1 |
+    \barre #0 s1 |
     %59
-    s1 |
+    \barre #0 s1 |
     %60
     s4 s4 s4 s4_\markup { \hspace #1.5 \dito "3?" } |
     %61
@@ -579,9 +579,9 @@ msAllegroBassoDita = {
     %68
     s2 s2\sx 2 |
     %69
-    s2 s8\sx 2 s8_\markup { \line { \destra "a" \fontsize #-4 \italic "?" } } s8_1 s8-3 |
+    \barre #0 s2 s8\sx 2 s8_\markup { \line { \destra "a" \fontsize #-4 \italic "?" } } s8_1 s8-3 |
     %70
-    s8\dx 4 s8 s8 s8 s8 s8 s8 s8 |
+    s8\dx 4 s8 s8 s8 \barre #0 s8 s8 s8 s8 |
     %71
     s4\sx 2 s4 s2_\markup \translate #'(-2 . 0) "+" |
     %72
@@ -595,7 +595,7 @@ msAllegroBassoDita = {
     %76
     s4. s8\sx 1 s8 s8 s8 s8 |
     %77
-    s4\dx 2 s4 s4 s4 |
+    s4\dx 2 s4 \barre #0 s4 s4 |
     %78
     s4\sx 3 s4\sx 2 s2\dx 4 |
     %79

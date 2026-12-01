@@ -49,3 +49,15 @@ traParentesi =
      \once \override NoteHead.stencil =
        #(lambda (grob) (parenthesize-stencil (ly:note-head::print grob) 0.08 0.35 0.5 0.15))
    #})
+
+% La parentesi di barre' puo' abbracciare piu' voci: basta scrivere \barre nello
+% stesso istante in ognuna delle voci da abbracciare (per esempio nell'alto e
+% nel basso): le parentesi si uniscono in una sola, dalla nota piu' alta alla
+% piu' bassa.
+\layout {
+  \context {
+    \Staff
+    \consists Span_arpeggio_engraver
+    connectArpeggios = ##t
+  }
+}

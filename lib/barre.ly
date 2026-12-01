@@ -5,6 +5,7 @@
 barre = #(define-music-function (parser location grow) (number?)
 #{
   \override Arpeggio.stencil = #ly:arpeggio::brew-chord-bracket
+  \override Staff.Arpeggio.stencil = #ly:arpeggio::brew-chord-bracket
   \once \override Arpeggio.positions  = #(lambda (grob)
     (let ((iv (ly:arpeggio::calc-positions grob))
           (grow-hi (max 0 (/ grow 2)))
