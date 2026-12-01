@@ -143,7 +143,16 @@ overtureScoreDoppioRigo = \score {
 % Il manoscritto intero, come letto: Grave (12 battute scritte) e Allegro.
 % Un numero su ogni battuta, per il confronto con le pagine. I numeri
 % dell'Allegro ripartono da 1, come nel manoscritto.
+% Le sigle (armonia/manoscritto.ly, un'analisi nostra) ci sono se l'edizione
+% imposta  sigle = ##t  prima di includere brano.ly.
+manoscrittoSigle = \seOpzione #'sigle \new ChordNames \with {
+  chordChanges = ##t
+  \override ChordName.font-size = #-0.5
+} { \lingueSigle \msGraveAccordi \msAllegroAccordi }
+
 manoscrittoScore = \score {
+  <<
+  \manoscrittoSigle
   \new Staff \with {
     \clef "treble_8"
     \consists Merge_rests_engraver
@@ -157,4 +166,5 @@ manoscrittoScore = \score {
     \msAllegroNotazione
     \bar "|."
   }
+  >>
 }

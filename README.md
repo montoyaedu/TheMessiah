@@ -42,6 +42,27 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
+  Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
+  riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei
+  commenti del sorgente. **È un'analisi nostra, dedotta: niente di questo è
+  scritto nelle fonti; un solo lettore, non controllata.** Nelle entrate a voce
+  sola (Allegro 1–4, 16) l'armonia è solo sottintesa; una ventina di punti sono
+  segnati dubbi nel file. Rispetto alle vecchie sigle del Grave cambiano le
+  battute 3, 8, 11 e soprattutto la 12. Le sigle sono un layer: di default ci
+  sono nella bozza dal manoscritto e nei tre PDF di confronto, e si tolgono
+  con un'opzione. Annotato nel README **come lavora il maestro** (sceglie il
+  voicing, sacrifica la quinta, non sbilancia le voci, sposta le ottave, cura
+  il comportamento delle voci), dalle parole del chitarrista. **La terza
+  lettura dell'Allegro è stata interrotta e non ha lasciato risultati**: le
+  note dell'Allegro sono ancora quelle del secondo lettore. *Ho guardato una
+  pagina del PDF a tre righe (Grave 5–12).*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Sigle e gradi | [`armonia/manoscritto.ly`](brani/messiah-overture/armonia/manoscritto.ly) |
+  | Analisi, battuta per battuta, con i dubbi | [`analisi-armonica-riduzione.txt`](brani/messiah-overture/fonti/analisi-armonica-riduzione.txt) |
+  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
   Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
   l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è
@@ -54,12 +75,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   solo la prima pagina.** Le sigle degli accordi non ci sono ancora: l'analisi
   armonica è in corso. Le note dell'Allegro sono ancora quelle di prima della
   terza lettura.
-
-  | Che cosa | Dove |
-  |---|---|
-  | PDF a tre righe | [`docs/revisione/messiah-tre-righe.pdf`](docs/revisione/messiah-tre-righe.pdf) |
-  | Misure delle battute della riduzione | [`geometria-riduzione.json`](brani/messiah-overture/fonti/geometria-riduzione.json) |
-  | Script (`--tre`) | [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) |
 - **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
   Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
   cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento
@@ -122,19 +137,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   PDF del manoscritto. Il primo rigo del Grave non si allarga verso l'alto, per
   non includere il riquadro del titolo. I PDF passano a 11 pagine (maestro) e
   più per quello di lavoro. *Cambiano solo i ritagli; ho guardato una pagina.*
-- **2026-11-30 · Confronto col manoscritto: battuta sotto battuta, e versione per il maestro.**
-  Righi e stanghette delle quattro pagine sono stati **misurati** (30 righi, 98
-  segmenti) e ogni battuta incisa è ora larga quanto la battuta nella foto e
-  sta sotto di lei. I ritagli seguono il rigo con le sue scritte, senza il
-  riquadro del titolo. Due PDF: uno **pulito per il maestro** (8 pagine, solo
-  manoscritto e incisione) e uno di lavoro con le note dei lettori. **Limiti**:
-  le stanghette sono misurate a occhio da un solo lettore (±0,2–0,5% della
-  larghezza; una decina sono dubbie, elencate qui sotto); dove la foto è
-  inclinata (fine della pagina 3) l'allineamento è meno preciso; incidendo una
-  battuta per volta si perdono le legature e i trattini di dito guida a
-  cavallo di stanghetta. Ho guardato 4 pagine su 8 della versione per il maestro.
-  Stanghette dubbie: pagina 2, tra 2–3, 5–6, 11–12, 21–22 e fine della 10;
-  pagina 1, tra Grave 11–12 e fine della 8.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -332,6 +334,17 @@ lezione; diteggiature e modi di suonare possono cambiare, e ogni chitarrista
 decide secondo l'effetto che vuole trasmettere. Per questo le diteggiature sono
 layer separati: quella del manoscritto è una, le osservazioni di chi suona ne
 faranno altre, senza cancellarla.
+
+### Come lavora il maestro
+
+Dalla riduzione per pianoforte alla chitarra non si copia: si sceglie. Il
+maestro M. Vercesi **sceglie il voicing** di ogni accordo, **sacrifica la
+quinta** quando serve, cerca di **non sbilanciare le voci**, **sposta le
+ottave** dove occorre, e vuole che la disposizione sia adatta allo strumento e
+che **le voci si comportino correttamente**, anche quando per questo si
+incrociano. *(Descrizione del chitarrista che ha preso le lezioni.)* È il
+criterio con cui vanno lette le differenze tra la riduzione e il manoscritto, e
+quello a cui dovrebbero tendere le riduzioni scritte qui.
 
 ## Da fare: imparare da chi l'ha già fatto
 

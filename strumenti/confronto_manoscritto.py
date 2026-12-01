@@ -26,6 +26,7 @@ MS = BRANO + "/fonti/manoscritto/"
 LY = BRANO + "/music/manoscritto.ly"
 DITA = BRANO + "/dita/manoscritto.ly"
 GEO = MS + "geometria.json"
+ARMONIA = BRANO + "/armonia/manoscritto.ly"
 RID = BRANO + "/fonti/riduzione-pianoforte-schirmer-1912.pdf"
 GEO_RID = BRANO + "/fonti/geometria-riduzione.json"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -74,14 +75,14 @@ def leggi_ly(percorso=LY, suffisso=""):
     return voci
 
 
-def incidi_battute(lavori, voci, dita, tmp):
+def incidi_battute(lavori, voci, dita, accordi, tmp):
     """lavori: lista di (etichetta, larghezza_px, primo_del_rigo). Ritorna le immagini, alte uguali."""
     colori = {"Alto": "red", "Medio": "blue", "Basso": "darkgreen"}
     ordine = {"Alto": "\\voiceOne", "Medio": "\\voiceThree", "Basso": "\\voiceTwo"}
     mm = lambda px: px * 25.4 / DPI
     largo = max(mm(l[1]) for l in lavori) + 2 * SBORDO_MM
     ly = ['\\version "2.24.0"', '\\language "italiano"',
-          '\\include "%s/lib/opzioni.ly"' % os.getcwd(), '\\include "%s/lib/chitarra.ly"' % os.getcwd(),
+          '\\include "%s/lib/opzioni.ly"' % os.getcwd(), '\\include "%s/lib/chitarra.ly"' % os.getcwd(), '\\include "%s/lib/accordi.ly"' % os.getcwd(),
           "#(set-global-staff-size 15)",
           "\\paper { paper-width = %.2f\\mm paper-height = %d\\mm indent = 0 tagline = ##f" % (largo, ALT_MM),
           "  left-margin = 14\\mm right-margin = 0 top-margin = 0 bottom-margin = 0 ragged-bottom = ##t print-page-number = ##f",
@@ -112,12 +113,18 @@ def incidi_battute(lavori, voci, dita, tmp):
         fine = '\\bar "|."' if et == "A85" else ('\\bar "||"' if et == "G12" else "")
         if et == "A61a":
             fine = '\\bar ""'
-        ly.append("\\score { \\new Staff \\with { %s } <<" % vis)
+        sig = accordi.get((sez, n))
+        if sig and meta:
+            sig = meta_accordi(sig, meta[-1])
+        ly.append("\\score { <<")
+        if sig:
+            ly.append("  \\new ChordNames \\with { \\override ChordName.font-size = #-1 } { \\lingueSigle \\chordmode { %s } }" % sig)
+        ly.append("  \\new Staff \\with { %s } <<" % vis)
         for v in ("Alto", "Medio", "Basso"):
             ly.append("  \\new Voice { %s %s \\set Score.currentBarNumber = #%d "
                       "\\override NoteHead.color = #%s \\override Stem.color = #%s \\override Beam.color = #%s "
                       "\\voce \"b%s%s\" %s }" % (ordine[v], tempo, n, colori[v], colori[v], colori[v], lettere(k), v, fine))
-        ly.append(">> \\layout { line-width = %.2f\\mm ragged-right = ##f ragged-last = ##f" % mm(px))
+        ly.append(">> >> \\layout { line-width = %.2f\\mm ragged-right = ##f ragged-last = ##f" % mm(px))
         ly.append("  \\context { \\Score \\omit BarNumber \\override TextScript.extra-spacing-width = #'(+inf.0 . -inf.0)"
                   " \\override SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/8) } } }")
         ly.append("\\pageBreak")
@@ -172,6 +179,40 @@ def riga_riduzione(seg, xs, rid, la, font):
     return tela
 
 
+def leggi_accordi():
+    """le sigle battuta per battuta: (sezione, numero) -> riga di \\chordmode."""
+    if not os.path.exists(ARMONIA):
+        return {}
+    testo = open(ARMONIA, encoding="utf-8").read()
+    d = {}
+    for sez, nome in (("G", "msGraveAccordi"), ("A", "msAllegroAccordi")):
+        i = testo.index("\n" + nome + " = "); j = testo.index("\n}", i)
+        for m in re.finditer(r"\n  %(\d+)[^\n]*\n  ([^\n]*?)\s*\|", testo[i:j]):
+            d[(sez, int(m.group(1)))] = m.group(2)
+    return d
+
+
+def meta_accordi(riga, quale):
+    """prima ('a') o seconda ('b') meta' di una battuta di accordi, se si divide a meta'."""
+    from fractions import Fraction
+    t, a, b = Fraction(0), [], []
+    for g in riga.split():
+        m = re.match(r"[a-z]+?(\d+)(\.*)", g)
+        if not m:
+            return "s2"
+        d = Fraction(1, int(m.group(1))); tot = d
+        for _ in m.group(2):
+            d /= 2; tot += d
+        (a if t < Fraction(1, 2) else b).append(g)
+        t += tot
+        if t > Fraction(1, 2) and not b and a and t != tot + Fraction(0):
+            pass
+    somma = lambda L: sum((Fraction(1, int(re.match(r"[a-z]+?(\d+)", g).group(1))) * (Fraction(3, 2) if "." in g.split(":")[0] else 1)) for g in L)
+    if somma(a) != Fraction(1, 2):
+        return "s2"
+    return " ".join(a if quale == "a" else b)
+
+
 def lettere(k):
     return chr(97 + k // 26) + chr(97 + k % 26)
 
@@ -211,7 +252,21 @@ def main():
                 ya = S["y0"] if (np_ == 0 and ns == 0) else max(0.0, S["y0"] - agg)   # sopra il primo rigo c'e' il riquadro del titolo
                 yb = min(1.0, S["y1"] + agg)
                 rit = foto.crop((int(cx0), int(ya * fh), int(cx1), int(yb * fh)))
-                rit = ImageOps.autocontrast(rit, cutoff=1).resize((la, int((yb - ya) * fh * scala)))
+                # contrasto misurato sul rigo vero e proprio, poi applicato a tutto il ritaglio
+                nucleo = foto.crop((int(cx0), int(S["y0"] * fh), int(cx1), int(S["y1"] * fh))).convert("L")
+                ist = nucleo.histogram(); tot = sum(ist); acc = 0; lo = 0; hi = 255
+                for k in range(256):
+                    acc += ist[k]
+                    if acc >= tot * 0.01:
+                        lo = k; break
+                acc = 0
+                for k in range(255, -1, -1):
+                    acc += ist[k]
+                    if acc >= tot * 0.01:
+                        hi = k; break
+                if hi > lo + 10:
+                    rit = rit.point(lambda q: max(0, min(255, int((q - lo) * 255.0 / (hi - lo)))))
+                rit = rit.resize((la, int((yb - ya) * fh * scala)))
                 # la parte aggiunta resta leggibile ma schiarita, cosi' si vede qual e' il rigo
                 bianco = Image.new("RGB", rit.size, "white")
                 velo = Image.new("L", rit.size, 0)
@@ -234,7 +289,7 @@ def main():
                 righi.append(dict(pag=np_, n=ns, rit=rit, xs=xs, seg=S["segments"], primo=primo, extra=extra))
         rid = battute_riduzione(tmp) if tre else {}
         # 2. tutte le battute in una sola passata di LilyPond
-        strisce = incidi_battute(lavori, voci, dita, tmp)
+        strisce = incidi_battute(lavori, voci, dita, leggi_accordi(), tmp)
 
         # 3. impaginazione
         pagine = []

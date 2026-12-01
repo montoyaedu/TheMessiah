@@ -3,6 +3,19 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-11-30 · Confronto col manoscritto: battuta sotto battuta, e versione per il maestro.**
+  Righi e stanghette delle quattro pagine sono stati **misurati** (30 righi, 98
+  segmenti) e ogni battuta incisa è ora larga quanto la battuta nella foto e
+  sta sotto di lei. I ritagli seguono il rigo con le sue scritte, senza il
+  riquadro del titolo. Due PDF: uno **pulito per il maestro** (8 pagine, solo
+  manoscritto e incisione) e uno di lavoro con le note dei lettori. **Limiti**:
+  le stanghette sono misurate a occhio da un solo lettore (±0,2–0,5% della
+  larghezza; una decina sono dubbie, elencate qui sotto); dove la foto è
+  inclinata (fine della pagina 3) l'allineamento è meno preciso; incidendo una
+  battuta per volta si perdono le legature e i trattini di dito guida a
+  cavallo di stanghetta. Ho guardato 4 pagine su 8 della versione per il maestro.
+  Stanghette dubbie: pagina 2, tra 2–3, 5–6, 11–12, 21–22 e fine della 10;
+  pagina 1, tra Grave 11–12 e fine della 8.
 - **2026-11-30 · Messiah, manoscritto: segni veri al posto delle descrizioni.**
   Nel layer sono ora incisi **20 parentesi quadre di barré**, **12 note
   cerchiate**, **6 trattini di dito guida** e **3 asterischi**. I due «(arco)»

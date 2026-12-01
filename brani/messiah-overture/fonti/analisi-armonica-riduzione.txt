@@ -1,0 +1,384 @@
+% Armonia dell'Overture del Messiah: ANALISI DEDOTTA (non stampata nella fonte)
+% dalla riduzione per pianoforte G. Schirmer 1912, letta a 300 dpi. Letture NON controllate da un secondo lettore.
+% ii%7 = settima semidiminuita; (p) = accordo di passaggio.
+%G1
+accordi: mi4.:m la8:m/mi mi4.:m/si si8:7
+gradi: i iv6/4 i6/4 V7
+nota: basso mi tenuto (minima) poi pausa: sul 3o tempo la nota piu' grave e' si; ultimo ottavo fa#-la su si (V7 senza terza). Concorda col file esistente.
+%G2
+accordi: si4. mi8:m/sol mi4.:m/+fad mi8:m
+gradi: V i6 (p) i
+nota: 3o tempo: fa# al basso sotto si-sol = accordo di passaggio (4/2); do#-si in trentaduesimi sono note di volta. Concorda.
+%G3
+accordi: lad4.:dim7 fad8:7/lad fad4./lad fad8:7
+gradi: vii°7/V V6/5/V V6/V V7/V
+nota: sul 2o ottavo la m.s. ha la#-mi-la#: c'e' il mi (settima), quindi fa#7/la# e non fa#/la# come nel file esistente.
+%G4
+accordi: si4. si8 sol4./si sol8
+gradi: V V III6 III
+nota: concorda.
+%G5
+accordi: do2 la4:7/dod la4:7
+gradi: VI V6/5/VII V7/VII
+nota: il la (ottavo) nel primo mezzo e il fa# finale sono di passaggio/anticipazione. Concorda.
+%G6
+accordi: re2 si2:m
+gradi: VII v
+nota: concorda.
+%G7
+accordi: mi2:7/sold la4:m fad4:dim
+gradi: V6/5/iv iv ii°
+nota: 4o tempo: fa#-la-do su fa# (do tenuto); si ottavo di passaggio. Concorda.
+%G8
+accordi: si4..:7/red si16:7 mi4:m si4:m/re
+gradi: V6/5 V7 i v6
+nota: nella stampa il re# del basso dura una semiminima col doppio punto e il si e' solo un sedicesimo (il file esistente ha 4. + 8); sul 2o tempo mi-sol sopra re# sono note di volta. Disaccordo solo ritmico.
+%G9
+accordi: do4 la4:m fad2:dim/la
+gradi: VI iv ii°6
+nota: fa# ottavo anticipato sul 2o tempo; trillo su fa#. Concorda.
+%G10
+accordi: mi2:m si2:m/re
+gradi: i v6
+nota: concorda.
+%G11
+accordi: do2:maj7 la4.:m/do si8
+gradi: VI7 iv6 V
+nota: primo mezzo: do al basso con sol-si-mi (= mi minore sopra do, cioe' do con settima maggiore); il file esistente ha do semplice. Lettura alternativa: mi:m/+do.
+%G12
+accordi: si4. si8:7/la mi4:m/sol fad4:m
+gradi: V V4/2 i6 ii(#5)
+nota: PRIMA VOLTA. La stampa non resta su si per tutta la battuta (file esistente: si1): il basso scende si-la-sol-fa#; 3o tempo mi-sol-si su sol, 4o tempo la-do# su fa# (fa# minore, col do# della scala melodica), re# sedicesimo che riporta al mi. Il do# e' letto con ingrandimento ma resta da far controllare.
+%A1
+accordi: mi1:m
+gradi: i
+nota: implicita: soggetto solo (pausa sul 1o tempo, poi si-sol-fa#-mi).
+%A2
+accordi: si2. mi4/sold
+gradi: V V6/iv
+nota: implicita: fa#-si-fa# = dominante, sol# (trillo) = sensibile di la.
+%A3
+accordi: la1:m
+gradi: iv
+nota: implicita: la-mi-la.
+%A4
+accordi: mi2:m si2:7
+gradi: i V7
+nota: implicita, dedotta dal confronto con A14 dove lo stesso disegno ha il basso (mi poi re#).
+%A5
+accordi: mi2:m si2:m
+gradi: i [in si minore] i
+nota: due voci: fine del soggetto (sol-mi-si) e risposta (fa#-re-do#-si). Parzialmente implicita.
+%A6
+accordi: fad2.:m si4/red
+gradi: [si minore] v V/iv
+nota: due voci, implicita: do#-fa#-do# con la naturale sopra (quindi fa# minore, non maggiore); re# = sensibile di mi.
+%A7
+accordi: mi1:m
+gradi: [si minore] iv = i
+nota: due voci (mi-si-mi sotto, sol tenuto sopra).
+%A8
+accordi: si2:m fad2:7
+gradi: [si minore] i V7
+nota: due voci, implicita; il si tenuto sopra risolve su la# (ritardo). Primo mezzo dubbio (mi-fa#-re-mi sotto fa#-si).
+%A9
+accordi: si2 mi2:m/sol
+gradi: V i6
+nota: entra il basso col soggetto (si-sol-fa#-mi); 1o tempo senza basso (si-re#).
+%A10
+accordi: fad4:m7 si4:m re4/fad mi4/sold
+gradi: ii7 v VII6 V6/iv
+nota: basso fa#-si-fa#-sol# (soggetto); sopra la-mi, fa#-re, fa#-la-re, mi-si(do appogg.). Il 1o tempo (fa#-la-mi, senza quinta) e' ambiguo: anche si:7sus/fa#.
+%A11
+accordi: la4:m mi4 la2:m
+gradi: iv V/iv iv
+nota: sol naturale e re di passaggio nel secondo mezzo.
+%A12
+accordi: si4:7/la mi8:m/sol la8:m fad4:m7.5- si4:7
+gradi: V4/2 i6 iv ii%7 V7
+nota: basso a ottavi la-si-sol-la-fa#-si-la-si. 3o tempo: fa#-la-mi senza quinta (il do e' solo l'ottavo precedente): fa#m7(b5) dedotto, alternativa si:7sus/fa#.
+%A13
+accordi: mi4:m/sol mi2.:m
+gradi: i6 i
+%A14
+accordi: mi2:m si2:7/red
+gradi: i V6/5
+nota: sopra la-si-sol-la (la = nota di volta/ritardo).
+%A15
+accordi: mi1:m
+gradi: i
+nota: dal 2o tempo restano una o due voci (sol tenuto, sol-la-si): implicita nel secondo mezzo.
+%A16
+accordi: sol2 re2:7/fad
+gradi: [in sol maggiore] I V6/5
+nota: solo due voci nella m.d., senza basso: implicita, per analogia con A14.
+%A17
+accordi: sol1
+gradi: [sol] I
+nota: basso entra a meta' battuta (sol-la-si).
+%A18
+accordi: do2 re2:7/la
+gradi: [sol] IV V4/3
+nota: basso a ottavi do-re-si-do-la-re-do-re; primo mezzo leggibile anche come sol con note di volta (I).
+%A19
+accordi: sol4/si sol2.
+gradi: [sol] I6 I
+nota: soggetto in sol nella voce alta (re-si-la-sol).
+%A20
+accordi: re4 sol4 re4/fad mi8:m7 re8
+gradi: [sol] V I V6 vi7 V
+nota: 4o tempo: basso mi-re di passaggio, armonia in sostanza re.
+%A21
+accordi: mi4:m7 la2.:m
+gradi: i7 iv
+nota: soggetto su la (mi-do-si-la) nella voce alta: tocco di la minore.
+%A22
+accordi: mi4:m la4:m mi2:m/sol
+gradi: i iv i6
+nota: 1o tempo senza basso (si solo): implicito.
+%A23
+accordi: fad4 si2.:m
+gradi: [in si minore] V i
+nota: soggetto in si minore (fa#-re-do#-si).
+%A24
+accordi: fad4 si4:m fad4:m/la si8/+sol si8/fad
+gradi: [si minore] V i v6 V/iv
+nota: 1o tempo: do# solo, implicito. 4o tempo dubbio: si-re# tenuti sopra il basso sol-fa# con fa#-la# che passano sotto; il re# porta a mi minore.
+%A25
+accordi: mi2:m/sol mi4:m dod4:m7.5-
+gradi: [si minore] iv6 iv ii%7
+nota: basso sol. fa# | mi re do# si: fa#, re e si di passaggio.
+%A26
+accordi: fad4:7/lad si4:m si4:m/fad fad4:7
+gradi: [si minore] V6/5 i i6/4 V7
+nota: cadenza in si.
+%A27
+accordi: si1
+gradi: V
+nota: pedale di si con re#-sol-fa#-sol sopra: il sol e' nota di volta (alternativa: mi:m/si alternato a si). Il si maggiore riporta a mi minore.
+%A28
+accordi: la2:m/do la2:7/dod
+gradi: iv6 V6/5/VII
+nota: inizio progressione (5-6 cromatica).
+%A29
+accordi: re2 si2:7/red
+gradi: VII V6/5
+nota: si del 2o tempo e la della figura = note di volta.
+%A30
+accordi: mi4:m do2./mi
+gradi: i VI6
+nota: mi-sol-si, poi il si sale a do.
+%A31
+accordi: re1/fad
+gradi: VII6 (= [sol] V6)
+%A32
+accordi: sol2 la4:m re4:7/la
+gradi: [in sol maggiore] I ii V4/3
+nota: 4o tempo dubbio: sopra il la del basso mi-fa#-la-do (la:m6 oppure re7 senza re).
+%A33
+accordi: sol2/si la4:m fad4:m7.5-
+gradi: [sol] I6 ii vii%7
+nota: 4o tempo: basso fa#-mi sotto la-sol; semplificato.
+%A34
+accordi: re1
+gradi: [sol] V
+nota: pedale di re (semibrevi) fino ad A37.
+%A35
+accordi: sol1/re
+gradi: [sol] I6/4
+nota: su pedale di re; soggetto in sol (re-si-la-sol).
+%A36
+accordi: re1
+gradi: [sol] V
+nota: su pedale.
+%A37
+accordi: sol1/re
+gradi: [sol] I6/4
+nota: su pedale.
+%A38
+accordi: re2 sol2/si
+gradi: [sol] V I6
+%A39
+accordi: la4:m7 re4:m fa4/la sol4/si
+gradi: [in do maggiore] vi7 ii IV6 V6
+nota: fa naturale scritto; stesso disegno di A10 una terza sopra.
+%A40
+accordi: do4 sol4 do2
+gradi: [do] I V I
+nota: fa# di passaggio nella scala del secondo mezzo.
+%A41
+accordi: re4:7/do sol4/si la4:m7 re4:7
+gradi: [sol] V4/2 I6 ii7 V7
+nota: stesso disegno di A12.
+%A42
+accordi: sol4/si sol4 do2/mi
+gradi: [sol] I6 I IV6 (= [do] V I6)
+%A43
+accordi: re4:m7 do4/sol sol2:7
+gradi: [do] ii7 I6/4 V7
+nota: fa naturale; cadenza verso do.
+%A44
+accordi: do4 mi4 la2:m/do
+gradi: [in la minore] III V i6
+nota: la cadenza a do e' subito deviata: mi-fa#-sol# porta a la minore.
+%A45
+accordi: si4:m7.5- la4:m/mi mi2:7
+gradi: [la minore] ii%7 i6/4 V7
+nota: 1o tempo: si-la-re senza fa (dedotto).
+%A46
+accordi: la4:m mi4 la2:m/do
+gradi: [la minore] i V i6
+nota: 1o tempo senza basso.
+%A47
+accordi: si2:m7.5-/re mi2:7
+gradi: [la minore] ii%6/5 V7
+nota: basso a ottavi re-mi-do-re-si-mi-re-mi; primo mezzo senza fa (anche re:m6): dedotto.
+%A48
+accordi: la2:m/do la4:m la4:m/do
+gradi: [la minore] i6 i i6
+nota: inizio della progressione per quinte la-re-sol-do-fa#-si-mi.
+%A49
+accordi: re4:7 re4:7/fad re4:7 re4:7/fad
+gradi: V7/III (= [sol] V7)
+nota: basso re-fa#-re-fa#; do naturale.
+%A50
+accordi: sol2. re4:7/fad
+gradi: III (V6/5/III)
+nota: 4o tempo: fa# al basso, passaggio.
+%A51
+accordi: do1/mi
+gradi: VI6
+nota: basso mi (ottave) per tutta la battuta, sopra sol-do-si-do: letto do/mi; alternativa mi:m con do nota di volta.
+%A52
+accordi: re1:7/fad
+gradi: ii°6 con re (= V6/5/III)
+nota: fa#-la-do col re nelle voci interne: funzione di ii° di mi (fa# dim) piu' che di dominante di sol. Basso fa# letto con ingrandimento.
+%A53
+accordi: si2:7/red si2:7
+gradi: V6/5 V7
+nota: ritorno a mi minore.
+%A54
+accordi: mi4:m si4:7/fad mi4:m/sol mi4:7/sold
+gradi: i V4/3 i6 V6/5/iv
+nota: basso cromatico mi-fa#-sol-sol#; re naturale scritto sul 4o tempo.
+%A55
+accordi: fad2:m/la fad2:7/lad
+gradi: ii6(#5) V6/5/V
+nota: il sol#-la attesi (la minore) NON arrivano: sopra il la c'e' la-do#-fa#. Do# letto con ingrandimento, da far controllare; secondo mezzo la# al basso.
+%A56
+accordi: si4 si4:7/la mi4:m/sol mi8:m/+fad la8:m/mi
+gradi: V V4/2 i6 (p) iv6/4
+nota: terze/seste parallele in moto contrario al basso si-la-sol-fa#-mi: il 4o tempo e' di passaggio.
+%A57
+accordi: si4/red si2.
+gradi: V6 V
+nota: da meta' battuta comincia il pedale di si (fino ad A61).
+%A58
+accordi: mi1:m/si
+gradi: i6/4
+nota: su pedale di si (semibreve si-mi-sol-si).
+%A59
+accordi: si2:sus4 si2
+gradi: V4-3
+nota: su pedale; mi ritardo che scende a re#.
+%A60
+accordi: mi1:m/si
+gradi: i6/4
+nota: su pedale.
+%A61
+accordi: si2 mi2:m/sol
+gradi: V i6
+nota: fine del pedale.
+%A62
+accordi: si4:7/fad si2.:7
+gradi: V4/3 V7
+nota: soggetto con re# (fa#-re#-do#-si) su si.
+%A63
+accordi: mi4:m/si si4:aug mi2:m/sol
+gradi: i6/4 V(+) i6
+nota: 2o tempo: si al basso con re#-sol (sol = ritardo): scritto come si aumentato, in sostanza V.
+%A64
+accordi: do2 la2:m/do
+gradi: VI iv6
+nota: progressione 5-6 su basso do (minima col punto).
+%A65
+accordi: re2 si2:m/re
+gradi: VII v6
+nota: idem un grado sopra.
+%A66
+accordi: mi1:m
+gradi: i
+nota: soggetto nella voce alta (si-sol-fa#-mi).
+%A67
+accordi: la4:m la4:m/mi la2:m/do
+gradi: iv iv6/4 iv6
+nota: 1o tempo senza basso e poco chiaro (mi acuto + nota di tenore): dubbio.
+%A68
+accordi: re4:7 si4:m/re do4:maj7 la4:m/do
+gradi: VII7 v6 VI7 iv6
+nota: catena di ritardi 7-6 su basso re, do.
+%A69
+accordi: si2 mi2:m
+gradi: V i
+nota: secondo mezzo: basso mi-mi-fa#-sol a ottavi.
+%A70
+accordi: la4:m mi4:m/sol si4:7/fad si4:7
+gradi: iv i6 V4/3 V7
+nota: stesso disegno di basso di A12.
+%A71
+accordi: mi4:m/sol mi4:m la2:m
+gradi: i6 i iv
+%A72
+accordi: re4:7 re4:7/fad sol2
+gradi: V7/III V6/5/III III
+nota: breve tocco di sol maggiore.
+%A73
+accordi: do2:maj7 la2:m/do
+gradi: VI7 iv6
+nota: primo mezzo: do con mi-sol-si (si legato dalla battuta prima); secondo mezzo seste parallele che salgono: semplificato.
+%A74
+accordi: si2 mi2:m
+gradi: V i
+nota: secondo mezzo implicito: l'accordo di si dura una minima, poi resta solo il soggetto (sol-fa#-mi). Alternativa: si per tutta la battuta.
+%A75
+accordi: si4 mi4:m si4:m/re mi8/+do mi8/si
+gradi: V i v6 V/iv
+nota: 1o tempo: fa# solo, implicito. 4o tempo: mi-sol#-si sopra basso do-si di passaggio.
+%A76
+accordi: la2:m/do la4:m fad4:dim
+gradi: iv6 iv ii°
+nota: basso do. si | la sol fa# mi: si, sol naturale e mi di passaggio.
+%A77
+accordi: si4:7/red mi4:m mi4:m/si si4:7
+gradi: V6/5 i i6/4 V7
+nota: cadenza.
+%A78
+accordi: la4:m/do la4:m/mi mi2:7/sold
+gradi: iv6 iv6/4 V6/5/iv
+nota: cadenza evitata: il basso do-mi letto con ingrandimento (righe aggiuntive), da far controllare.
+%A79
+accordi: la2:m mi2:7/si
+gradi: iv V4/3/iv
+%A80
+accordi: la2:m/do mi2:7/sold
+gradi: iv6 V6/5/iv
+%A81
+accordi: la2:m la4:m/do fad4:m7.5-/do
+gradi: iv iv6 ii%4/3
+nota: 4o tempo dubbio (ottavi la-sol / fa#-do-mi).
+%A82
+accordi: si2 r4 si4:7/la
+gradi: V - V4/2
+nota: 3o tempo: pausa in tutte le voci.
+%A83
+accordi: mi2.:m/sol la4:m
+gradi: i6 iv
+nota: Piu' lento; re naturale-do in sedicesimi di passaggio.
+%A84
+accordi: mi2:m/si si2:7
+gradi: i6/4 V7
+nota: la nella voce interna = settima; mi ottavo anticipato.
+%A85
+accordi: mi1:m
+gradi: i
+nota: accordo finale mi-mi-sol-mi: MINORE nella stampa (sol naturale, nessuna terza piccarda).

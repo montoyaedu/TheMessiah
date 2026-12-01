@@ -13,6 +13,7 @@
 \include "armonia/accordi.ly"
 \include "armonia/grave.ly"
 \include "armonia/allegro.ly"
+\include "armonia/manoscritto.ly"
 \include "layers/provenienza.ly"
 \include "layers/grave-voci.ly"
 \include "layers/allegro-voci.ly"
