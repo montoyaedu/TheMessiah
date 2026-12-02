@@ -3,6 +3,18 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
+  Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
+  l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è
+  scritto per esteso due volte (le nostre 12 battute sono la prima). Nuovo PDF
+  a tre righe: sopra le battute della riduzione, in mezzo il manoscritto, sotto
+  l'incisione. Manoscritto e incisione restano allineati battuta sotto battuta;
+  ogni battuta della riduzione **comincia** sopra la sua, a scala ridotta e
+  uguale per tutto il rigo, quindi non ne riempie la larghezza. La stampa
+  conferma che alla battuta 74 dopo l'accordo c'è il soggetto. **Ho guardato
+  solo la prima pagina.** Le sigle degli accordi non ci sono ancora: l'analisi
+  armonica è in corso. Le note dell'Allegro sono ancora quelle di prima della
+  terza lettura.
 - **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
   Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
   cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento

@@ -12,6 +12,29 @@ LilyPond. Vedi [Come contribuire](#come-contribuire).
 > M. Vercesi (ne sono incise solo alcune parti). Le partiture qui sotto sono
 > quindi **bozze di lavoro**, non edizioni da cui studiare o suonare in pubblico.
 
+## Manuale: cambiare una nota, un dito, una sigla
+
+Tutto è testo, una battuta per riga. La guida completa è
+**[docs/modificare-i-layer.md](docs/modificare-i-layer.md)**; in breve:
+
+1. **Trova la riga.** Nella cartella del brano (`brani/<brano>/`) le note sono
+   in `music/`, dita e segni in `dita/`, le sigle in `armonia/`. Dentro il file
+   cerca `%` e il numero della battuta: la riga sotto è quella battuta.
+2. **Cambiala.** `fad'4.` è un fa diesis di un quarto col punto, `<...>` un
+   accordo; nei segni `s4-3` è il dito 3 sulla nota di quel quarto, `s4\sx 3` lo
+   mette a sinistra. I segni della chitarra sono in
+   [docs/segni-chitarra.md](docs/segni-chitarra.md).
+3. **Provala.** `make prova BATTUTA=G4` incide in pochi secondi solo il rigo
+   che contiene quella battuta (G = Grave, A = Allegro), in `build/`.
+4. **Verifica.** `make verifica` dice se una battuta non torna o se un segno è
+   rimasto senza nota.
+5. **Dichiara la fonte** in un commento accanto alla riga, e aggiungi una voce
+   qui sotto, in «Ultimi lavori».
+
+Servono [LilyPond](https://lilypond.org) 2.24, `make` e Python con Pillow.
+Prova e verifica oggi valgono per l'Overture del Messiah dal manoscritto; per
+gli altri brani si usa `make build/<brano>/<edizione>.pdf`.
+
 ## Perché questo repository
 
 Per incidere musica esistono soprattutto programmi proprietari, spesso a un
@@ -42,6 +65,15 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-02 · README: il manuale in alto.** Il riassunto in cinque passi di
+  come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
+  testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida
+  completa. *Solo testo.*
+
+  | Che cosa | Dove |
+  |---|---|
+  | Manuale breve | [in testa a questo file](#manuale-cambiare-una-nota-un-dito-una-sigla) |
+  | Guida completa | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
 - **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
   guida passo passo (trovare la riga, come si legge, provare, dichiarare la
   fonte, farsi una diteggiatura propria) e due comandi: `make prova
@@ -53,11 +85,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   a mano sarebbe stata sovrascritta; da ora i file in `brani/` sono la fonte e
   si modificano direttamente (scritto anche in `CLAUDE.md`). Provati i due
   comandi su una battuta; la guida non è ancora stata seguita da una persona.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Guida | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
-  | Comandi | [`Makefile`](Makefile) (`prova`, `verifica`), [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) (`--solo`) |
 - **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
   Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
   sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto
@@ -132,18 +159,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   lettura dell'Allegro è stata interrotta e non ha lasciato risultati**: le
   note dell'Allegro sono ancora quelle del secondo lettore. *Ho guardato una
   pagina del PDF a tre righe (Grave 5–12).*
-- **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
-  Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
-  l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è
-  scritto per esteso due volte (le nostre 12 battute sono la prima). Nuovo PDF
-  a tre righe: sopra le battute della riduzione, in mezzo il manoscritto, sotto
-  l'incisione. Manoscritto e incisione restano allineati battuta sotto battuta;
-  ogni battuta della riduzione **comincia** sopra la sua, a scala ridotta e
-  uguale per tutto il rigo, quindi non ne riempie la larghezza. La stampa
-  conferma che alla battuta 74 dopo l'accordo c'è il soggetto. **Ho guardato
-  solo la prima pagina.** Le sigle degli accordi non ci sono ancora: l'analisi
-  armonica è in corso. Le note dell'Allegro sono ancora quelle di prima della
-  terza lettura.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
