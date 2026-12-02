@@ -78,6 +78,20 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
+  chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
+  risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
+  ripetuti allo scaricamento dei pacchetti, e i **percorsi completi** passati a
+  LilyPond (con quelli relativi, dentro il contenitore, non trovava il file;
+  il perché esatto non l'ho accertato). Gli stessi percorsi completi sono ora
+  in tutte le regole del Makefile. **Provato sul Mac solo `./musica`**;
+  `./musica prova`, `pubblica` e `confronto` non ancora. Aggiunto `./musica
+  diagnosi`, che mostra che cosa vede il contenitore.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Script | [`musica`](musica) |
+  | Regole di compilazione | [`Makefile`](Makefile) |
 - **2026-12-02 · Docker: primo collaudo su Mac, fallito allo scaricamento.** Lo
   script `./musica` parte e costruisce l'immagine, ma su un Mac (Colima) la
   costruzione si è fermata con «Hash Sum mismatch» su cinque pacchetti di
@@ -86,11 +100,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   a cinque volte. **Non verificato**: dove lavora l'assistente Docker non gira;
   resta da rifare la prova sul Mac. Aggiunta alla guida una sezione sui
   problemi di costruzione.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Contenitore | [`docker/Dockerfile`](docker/Dockerfile) |
-  | Che cosa fare se non si costruisce | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
 - **2026-12-02 · Docker, avviso sullo stato, README in inglese.** (1) Un
   contenitore Docker con tutto l'ambiente (LilyPond 2.24, make, Python, poppler)
   e lo script `./musica` per usarlo da fuori: `./musica prova G4`, `./musica`,
@@ -147,19 +156,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   è di un solo lettore per gruppo di battute e non è a sua volta controllata.
   Non incisa: una quarta voce alle battute 50, 58 e 64. Indecidibili: 63 (fa♯
   o sol), 64, 66, 71, 81. *Non ho riguardato i PDF rigenerati.*
-- **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
-  **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
-  tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
-  una pausa di ottavo, non col do legato), 43 (basso sol, non la), 45, 46 (un
-  la in più), 48 (un do nel basso dove c'era un vuoto), 55, 58 (quarti invece
-  di ottavi: **dedotto**, sicurezza medio-bassa), 61, 62 (il si del basso è
-  legato alla 63). Le altre sono confermate, comprese le correzioni del secondo
-  lettore ai bassi (45, 50, 54); la stanghetta dubbia tra 21 e 22 è giusta;
-  nessuna linea intera mancante. **Un solo lettore per battuta.** Non incise:
-  una quarta voce alla 58 e alla 50 (servirebbe una voce in più). Indecidibili:
-  23, 26, 29, 31, 39, 52, 55, 61 e altri, elencati nei file. Dieci battute
-  (44–57) lette solo a mezzo ingrandimento. Le battute 63–85 sono ancora in
-  rilettura. *Non ho riguardato i PDF rigenerati.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

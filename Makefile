@@ -30,15 +30,15 @@ all: $(NAMES:%=build/%.pdf)
 .SECONDEXPANSION:
 build/%.pdf: brani/$$(*D)/editions/$$(*F).ly $(SOURCES)
 	@mkdir -p $(@D)
-	$(LILY) -o build/$* $<
+	$(LILY) -o $(CURDIR)/build/$* $(CURDIR)/$<
 
 png:
 	for f in $(NAMES); do mkdir -p build/$$(dirname $$f); \
-	  $(LILY) --png -dresolution=110 -o build/$$f brani/$$(dirname $$f)/editions/$$(basename $$f).ly || exit 1; done
+	  $(LILY) --png -dresolution=110 -o $(CURDIR)/build/$$f $(CURDIR)/brani/$$(dirname $$f)/editions/$$(basename $$f).ly || exit 1; done
 
 svg:
 	for f in $(NAMES); do mkdir -p build/$$(dirname $$f); \
-	  $(LILY) --svg -o build/$$f brani/$$(dirname $$f)/editions/$$(basename $$f).ly || exit 1; done
+	  $(LILY) --svg -o $(CURDIR)/build/$$f $(CURDIR)/brani/$$(dirname $$f)/editions/$$(basename $$f).ly || exit 1; done
 
 stampa:
 	@test "$(BRANO)" != "*" || { echo "indica il brano: make stampa BRANO=messiah-overture"; exit 1; }
@@ -51,7 +51,7 @@ stampa:
 	   printf '%s\n' '\include "../../brani/$(BRANO)/brano.ly"'; \
 	   printf '%s\n' '\include "../../brani/$(BRANO)/intestazione.ly"'; \
 	   printf '%s\n' '\$(PARTITURA)'; } > build/$(BRANO)/stampa-$(IMPAGINAZIONE).ly
-	$(LILY) -o build/$(BRANO)/stampa-$(IMPAGINAZIONE) build/$(BRANO)/stampa-$(IMPAGINAZIONE).ly
+	$(LILY) -o $(CURDIR)/build/$(BRANO)/stampa-$(IMPAGINAZIONE) $(CURDIR)/build/$(BRANO)/stampa-$(IMPAGINAZIONE).ly
 
 # make pubblica -> ricompila tutto, copia i PDF delle edizioni in pdf/<brano>/
 #                  e aggiorna la tabella in testa al README

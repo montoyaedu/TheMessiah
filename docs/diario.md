@@ -3,6 +3,19 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
+  **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
+  tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
+  una pausa di ottavo, non col do legato), 43 (basso sol, non la), 45, 46 (un
+  la in più), 48 (un do nel basso dove c'era un vuoto), 55, 58 (quarti invece
+  di ottavi: **dedotto**, sicurezza medio-bassa), 61, 62 (il si del basso è
+  legato alla 63). Le altre sono confermate, comprese le correzioni del secondo
+  lettore ai bassi (45, 50, 54); la stanghetta dubbia tra 21 e 22 è giusta;
+  nessuna linea intera mancante. **Un solo lettore per battuta.** Non incise:
+  una quarta voce alla 58 e alla 50 (servirebbe una voce in più). Indecidibili:
+  23, 26, 29, 31, 39, 52, 55, 61 e altri, elencati nei file. Dieci battute
+  (44–57) lette solo a mezzo ingrandimento. Le battute 63–85 sono ancora in
+  rilettura. *Non ho riguardato i PDF rigenerati.*
 - **2026-12-01 · Messiah, Allegro 1–20: terza lettura, e un errore dei PDF di confronto.**
   **L'inizio dell'Allegro «diviso male» era un difetto nostro di
   impaginazione, non di lettura**: nei PDF di confronto ogni battuta è incisa

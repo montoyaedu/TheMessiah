@@ -44,8 +44,7 @@ Everything is text, one bar per line. The full guide (in Italian) is
 and everything else: you only need [Docker](https://www.docker.com/products/docker-desktop/)
 (on a Mac: Docker Desktop, running). Without Docker: `make prova BATTUTA=G4`
 and `make verifica`, with LilyPond 2.24, make, Python with Pillow and numpy,
-and poppler installed. The container and the script have not yet been tried
-on a real machine. File names, variable names and comments are in Italian.
+and poppler installed. The container has been tried on one Mac (Colima) for the check command only. File names, variable names and comments are in Italian.
 
 ## Why this repository
 
