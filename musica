@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# Esegue un comando dentro il contenitore Docker con tutto l'ambiente
+# (LilyPond, make, Python...), lavorando sui file di questa cartella.
+# Sul computer serve solo Docker (su Mac: Docker Desktop, acceso).
+#
+#   ./musica                          # verifica: le battute tornano? ogni segno ha la sua nota?
+#   ./musica prova G4                 # incide il rigo con la battuta 4 del Grave  -> build/prova-G4.png
+#   ./musica prova A23                # ... la 23 dell'Allegro
+#   ./musica pubblica                 # ricompila tutto e aggiorna i PDF in pdf/
+#   ./musica confronto                # rigenera i tre PDF di confronto col manoscritto
+#   ./musica make build/mendelssohn-elijah/elijah.pdf      # un comando qualsiasi
+#   ./musica shell                    # una riga di comando dentro il contenitore
+#   ./musica ricostruisci             # rifa' l'immagine (dopo aver cambiato docker/Dockerfile)
+#
+# La prima volta costruisce l'immagine (qualche minuto, serve la rete); poi parte subito.
+set -euo pipefail
+
+QUI="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+IMMAGINE="themessiah-lilypond"
+
+command -v docker >/dev/null 2>&1 || {
+  echo "Docker non c'e'. Su Mac: installa Docker Desktop (https://www.docker.com/products/docker-desktop/) e aprilo." >&2
+  exit 1
+}
+docker info >/dev/null 2>&1 || {
+  echo "Docker e' installato ma non e' acceso. Su Mac: apri l'applicazione Docker Desktop e aspetta che sia pronta." >&2
+  exit 1
+}
+
+costruisci() {
+  echo "Costruisco l'immagine $IMMAGINE (solo la prima volta, qualche minuto)..." >&2
+  docker build -t "$IMMAGINE" "$QUI/docker"
+}
+
+if [ "${1:-}" = "ricostruisci" ]; then
+  costruisci
+  exit 0
+fi
+docker image inspect "$IMMAGINE" >/dev/null 2>&1 || costruisci
+
+# terminale interattivo solo se c'e' un terminale
+TTY=()
+if [ -t 0 ] && [ -t 1 ]; then TTY=(-it); fi
+
+esegui() {
+  docker run --rm ${TTY[@]+"${TTY[@]}"} \
+    --user "$(id -u):$(id -g)" -e HOME=/tmp \
+    -v "$QUI":/lavoro -w /lavoro \
+    "$IMMAGINE" "$@"
+}
+
+case "${1:-verifica}" in
+  verifica)   esegui make verifica ;;
+  prova)      [ -n "${2:-}" ] || { echo "indica la battuta: ./musica prova G4   (oppure A23)" >&2; exit 1; }
+              esegui make prova BATTUTA="$2"
+              echo "guarda: build/prova-$(echo "$2" | tr '[:lower:]' '[:upper:]').png" ;;
+  pubblica)   esegui make pubblica ;;
+  confronto)  esegui python3 strumenti/confronto_manoscritto.py --tre
+              esegui python3 strumenti/confronto_manoscritto.py --maestro
+              esegui python3 strumenti/confronto_manoscritto.py ;;
+  shell)      esegui bash ;;
+  *)          esegui "$@" ;;
+esac

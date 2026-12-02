@@ -59,7 +59,24 @@ settima. `:m` minore, `:7` settima, `:dim7` diminuita, `/sol` basso sul sol.
 
 ## 3. Provare
 
-Servono [LilyPond](https://lilypond.org) 2.24, `make` e Python con Pillow.
+Due modi di avere l'ambiente:
+
+- **Con Docker (consigliato, niente da installare a parte Docker).** Su Mac:
+  installare [Docker Desktop](https://www.docker.com/products/docker-desktop/),
+  aprirlo, e dalla cartella del repository usare lo script `./musica`. La prima
+  volta costruisce l'immagine (qualche minuto), poi parte subito. I file
+  restano sul proprio computer: il contenitore lavora sulla cartella.
+- **Installando** (Linux): LilyPond 2.24, `make`, Python con Pillow e numpy,
+  poppler, i caratteri DejaVu (su Debian/Ubuntu: `apt install lilypond make
+  python3-pil python3-numpy poppler-utils fonts-dejavu-core`). Su Mac senza
+  Docker si compilano le partiture, ma gli strumenti di confronto cercano i
+  caratteri in una cartella di Linux: lì conviene Docker.
+
+Negli esempi qui sotto, chi usa Docker scrive `./musica prova G4` al posto di
+`make prova BATTUTA=G4`, `./musica` al posto di `make verifica`, `./musica
+pubblica` al posto di `make pubblica`, e `./musica confronto` per i tre PDF di
+confronto. Qualunque altro comando si fa precedere da `./musica`
+(per esempio `./musica make build/mendelssohn-elijah/elijah.pdf`).
 
     make prova BATTUTA=G4     # il rigo che contiene la battuta 4 del Grave
     make prova BATTUTA=A23    # … la 23 dell'Allegro
@@ -105,7 +122,7 @@ Il layer del manoscritto è **una** diteggiatura. Per la propria:
 
 Così restano tutte e due, e si stampa quella che si vuole.
 
-## Senza installare niente
+## Senza un computer
 
 Si può modificare un file anche dal sito di GitHub (la matita in alto a
 destra del file), ma lì **non si vede il risultato**: per provarlo serve un

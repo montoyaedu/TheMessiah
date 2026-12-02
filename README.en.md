@@ -1,7 +1,7 @@
 [Italiano](README.md) · **English**
 
 <!-- Traduzione di README.md. L'italiano fa fede: questo file non si modifica
-     a mano, si rigenera dall'originale. Tradotto dalla versione del 2026-11-27. -->
+     a mano, si rigenera dall'originale. Riallineato alla versione del 2026-12-02 (avviso sullo stato, manuale, come lavora il maestro, brani in corso). -->
 
 # Classical guitar transcriptions with LilyPond and an AI assistant
 
@@ -12,11 +12,40 @@
 say what does not work, people who can read a source better than we do, people
 who know LilyPond. See [How to contribute](#how-to-contribute).
 
-> **State of the work: everything still to be verified.** So far there has
-> been no time to check the AI-made transcriptions on the instrument and
-> against the sources, nor to transcribe the whole of maestro M. Vercesi's
-> original manuscript (only some parts are engraved). The scores below are
-> therefore **working drafts**, not editions to study from or perform.
+> **State of the work: drafts, to be verified by playing.** Maestro M.
+> Vercesi's transcription of the Messiah Overture is now engraved **in full**
+> from the manuscript (Grave and 85 bars of Allegro), with fingerings and
+> signs: it has been read three times by the AI, the third time against the
+> piano reduction, but it **has not yet been played through nor confirmed by
+> the maestro**; the review on the instrument has only just begun. The other
+> pieces are reductions written with the AI and never tried on the instrument.
+> All scores are **working drafts**, not editions to study from or perform.
+
+## Manual: changing a note, a fingering, a chord symbol
+
+Everything is text, one bar per line. The full guide (in Italian) is
+[docs/modificare-i-layer.md](docs/modificare-i-layer.md); in short:
+
+1. **Find the line.** In the piece folder (`brani/<piece>/`) notes are in
+   `music/`, fingerings and signs in `dita/`, chord symbols in `armonia/`.
+   Inside the file look for `%` and the bar number: the line below is that bar.
+2. **Change it.** `fad'4.` is a dotted-quarter F sharp, `<...>` a chord; in the
+   signs layer `s4-3` is finger 3 on the note of that quarter, `s4\sx 3` puts
+   it to the left of the note. Guitar signs are listed in
+   [docs/segni-chitarra.md](docs/segni-chitarra.md).
+3. **Try it.** `./musica prova G4` engraves in a few seconds only the system
+   containing that bar (G = Grave, A = Allegro) into `build/`.
+4. **Check.** `./musica` tells you if a bar does not add up or a sign has lost
+   its note.
+5. **State the source** in a comment next to the line, and add an entry to the
+   work log.
+
+`./musica` runs the commands inside a Docker container that has LilyPond 2.24
+and everything else: you only need [Docker](https://www.docker.com/products/docker-desktop/)
+(on a Mac: Docker Desktop, running). Without Docker: `make prova BATTUTA=G4`
+and `make verifica`, with LilyPond 2.24, make, Python with Pillow and numpy,
+and poppler installed. The container and the script have not yet been tried
+on a real machine. File names, variable names and comments are in Italian.
 
 ## Why this repository
 
@@ -185,6 +214,18 @@ notes with the thumb, very hard while the other fingers carry the rest. The
 "all voices on one staff" version is there to see what exists, not to be
 played as it stands.
 
+### How the maestro works
+
+Going from the piano reduction to the guitar is not copying: it is choosing.
+Maestro M. Vercesi **chooses the voicing** of each chord, **sacrifices the
+fifth** when needed, tries **not to unbalance the voices**, **moves octaves**
+where necessary, and wants the layout to suit the instrument and **the voices
+to behave correctly**, even when that makes them cross. *(As described by the
+guitarist who took the lessons.)* Transcriptions are not sacred texts: the
+manuscript fixes choices made in lessons; fingerings and ways of playing can
+change, and each guitarist decides according to the effect they want. That is
+why fingerings are separate layers.
+
 ## To do: learn from those who have done it before
 
 The structure of these sources grew along the way. **It has not yet been
@@ -202,7 +243,7 @@ manuscripts.
 
 | Piece | State | Open |
 |---|---|---|
-| **Handel, Messiah, Overture** (`messiah-overture`), transcription by M. Vercesi | Grave in draft; Allegro bars 1–38 and the last 11 from the manuscript | Allegro bars 39–74 missing; comparison with the manuscript; maestro M. Vercesi's fingerings |
+| **Handel, Messiah, Overture** (`messiah-overture`), transcription by M. Vercesi | Complete manuscript in the sources, read three times (Grave 1–12, Allegro 1–85), the third against the piano reduction; fingerings, chord symbols and a three-row comparison (reduction, manuscript, engraving) | Review on the instrument, just begun; the maestro's confirmation; then replace the older draft editions with the manuscript text |
 | **Handel, Messiah no. 2, "Comfort ye"** (`messiah-comfort-ye`) | Bars 1–13 | Bars 14–37 |
 | **Mendelssohn, Elijah, Introduction and Overture** (`mendelssohn-elijah`) | Recitative complete; whole Overture, 77 bars; rhythms and pitches checked; inner voices in bars 21–38 and 57–77 | Inner voices in bars 39–56; second check of bars 57–77; bar 71 (G or G sharp: the editions disagree); never tried on the instrument |
 | **Vivaldi, Concerto RV 93** (`vivaldi-rv93`) | First movement (51 bars) re-read from the autograph and checked by a second reader, all voices on one staff | Making it guitaristic (tempo, notes to sacrifice); Largo and third movement |
@@ -216,6 +257,7 @@ manuscripts.
 - [docs/cronologia-chat.md](docs/cronologia-chat.md): the conversation with
   the assistant, to trace the choices.
 - [brani/README.md](brani/README.md): how a piece folder is made.
+- [docs/revisione/](docs/revisione/): the comparison sheets (piano reduction, manuscript, engraving).
 - [LICENZE.md](LICENZE.md): licences. In short: code is MIT; the reductions
   written here and the texts are CC BY-SA 4.0; the sources are public domain;
   the Messiah Overture folder is all rights reserved (maestro M. Vercesi).

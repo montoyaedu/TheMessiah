@@ -3,6 +3,21 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
+  Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
+  riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei
+  commenti del sorgente. **È un'analisi nostra, dedotta: niente di questo è
+  scritto nelle fonti; un solo lettore, non controllata.** Nelle entrate a voce
+  sola (Allegro 1–4, 16) l'armonia è solo sottintesa; una ventina di punti sono
+  segnati dubbi nel file. Rispetto alle vecchie sigle del Grave cambiano le
+  battute 3, 8, 11 e soprattutto la 12. Le sigle sono un layer: di default ci
+  sono nella bozza dal manoscritto e nei tre PDF di confronto, e si tolgono
+  con un'opzione. Annotato nel README **come lavora il maestro** (sceglie il
+  voicing, sacrifica la quinta, non sbilancia le voci, sposta le ottave, cura
+  il comportamento delle voci), dalle parole del chitarrista. **La terza
+  lettura dell'Allegro è stata interrotta e non ha lasciato risultati**: le
+  note dell'Allegro sono ancora quelle del secondo lettore. *Ho guardato una
+  pagina del PDF a tre righe (Grave 5–12).*
 - **2026-12-01 · Messiah: confronto a tre righe (riduzione, manoscritto, incisione).**
   Misurate le battute della riduzione Schirmer sulle quattro pagine a stampa:
   l'Allegro conta esattamente 85 battute fino all'accordo finale, e il Grave è

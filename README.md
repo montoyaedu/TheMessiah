@@ -6,11 +6,15 @@
 dicono cosa non funziona, chi sa leggere una fonte meglio di noi, chi conosce
 LilyPond. Vedi [Come contribuire](#come-contribuire).
 
-> **Stato del lavoro: tutto da verificare.** Per ora non c'è ancora stato il
-> tempo di controllare sullo strumento e sulle fonti le trascrizioni create
-> dall'AI, né di trascrivere per intero il manoscritto originale del maestro
-> M. Vercesi (ne sono incise solo alcune parti). Le partiture qui sotto sono
-> quindi **bozze di lavoro**, non edizioni da cui studiare o suonare in pubblico.
+> **Stato del lavoro: bozze, da verificare suonando.** La trascrizione del
+> maestro M. Vercesi dell'Overture del Messiah è ora incisa **per intero** dal
+> manoscritto (Grave e 85 battute di Allegro), con diteggiature e segni: è
+> stata letta tre volte dall'AI, la terza col confronto della riduzione per
+> pianoforte, ma **non è ancora stata suonata per intero né confermata dal
+> maestro**; la revisione sullo strumento è appena cominciata. Gli altri brani
+> sono riduzioni scritte con l'AI, mai provate sullo strumento. Tutte le
+> partiture sono **bozze di lavoro**, non edizioni da cui studiare o suonare in
+> pubblico.
 
 ## Manuale: cambiare una nota, un dito, una sigla
 
@@ -31,9 +35,18 @@ Tutto è testo, una battuta per riga. La guida completa è
 5. **Dichiara la fonte** in un commento accanto alla riga, e aggiungi una voce
    qui sotto, in «Ultimi lavori».
 
-Servono [LilyPond](https://lilypond.org) 2.24, `make` e Python con Pillow.
-Prova e verifica oggi valgono per l'Overture del Messiah dal manoscritto; per
-gli altri brani si usa `make build/<brano>/<edizione>.pdf`.
+**Senza installare LilyPond**: basta [Docker](https://www.docker.com/products/docker-desktop/)
+(su Mac: Docker Desktop, acceso) e lo script `./musica`, che fa girare gli
+stessi comandi dentro un contenitore già pronto:
+
+    ./musica prova G4      # al posto di: make prova BATTUTA=G4
+    ./musica               # al posto di: make verifica
+    ./musica pubblica      # ricompila tutto e aggiorna i PDF
+
+Chi preferisce installare: [LilyPond](https://lilypond.org) 2.24, `make`,
+Python con Pillow e numpy, poppler. Prova e verifica oggi valgono per
+l'Overture del Messiah dal manoscritto; per gli altri brani si usa
+`./musica make build/<brano>/<edizione>.pdf`.
 
 ## Perché questo repository
 
@@ -65,15 +78,27 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-02 · Docker, avviso sullo stato, README in inglese.** (1) Un
+  contenitore Docker con tutto l'ambiente (LilyPond 2.24, make, Python, poppler)
+  e lo script `./musica` per usarlo da fuori: `./musica prova G4`, `./musica`,
+  `./musica pubblica`. **Non provato**: dove lavora l'assistente Docker non
+  gira, quindi né l'immagine né lo script sono mai stati eseguiti; è
+  controllata solo la sintassi dello script, e l'elenco dei pacchetti ricalca
+  l'ambiente in cui tutto funziona. Va provato su un Mac. (2) L'avviso in testa
+  diceva ancora che il manoscritto era inciso solo in parte: aggiornato. (3) Il
+  README in inglese è riallineato a questo (tradotto dall'assistente, non
+  riletto da un madrelingua).
+
+  | Che cosa | Dove |
+  |---|---|
+  | Contenitore | [`docker/Dockerfile`](docker/Dockerfile) |
+  | Script | [`musica`](musica) |
+  | Guida | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
+  | README in inglese | [`README.en.md`](README.en.md) |
 - **2026-12-02 · README: il manuale in alto.** Il riassunto in cinque passi di
   come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
   testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida
   completa. *Solo testo.*
-
-  | Che cosa | Dove |
-  |---|---|
-  | Manuale breve | [in testa a questo file](#manuale-cambiare-una-nota-un-dito-una-sigla) |
-  | Guida completa | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
 - **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
   guida passo passo (trovare la riga, come si legge, provare, dichiarare la
   fonte, farsi una diteggiatura propria) e due comandi: `make prova
@@ -144,21 +169,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   lettore.** Poco sicuri: il fa♯ aggiunto alla 8 (dedotto), il basso e il la
   della 11. Indecidibili: 12, 18, 19, 20. Le battute 21–85 sono ancora in
   rilettura. *Ho guardato una pagina del PDF (Allegro 1–7).*
-- **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
-  Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
-  riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei
-  commenti del sorgente. **È un'analisi nostra, dedotta: niente di questo è
-  scritto nelle fonti; un solo lettore, non controllata.** Nelle entrate a voce
-  sola (Allegro 1–4, 16) l'armonia è solo sottintesa; una ventina di punti sono
-  segnati dubbi nel file. Rispetto alle vecchie sigle del Grave cambiano le
-  battute 3, 8, 11 e soprattutto la 12. Le sigle sono un layer: di default ci
-  sono nella bozza dal manoscritto e nei tre PDF di confronto, e si tolgono
-  con un'opzione. Annotato nel README **come lavora il maestro** (sceglie il
-  voicing, sacrifica la quinta, non sbilancia le voci, sposta le ottave, cura
-  il comportamento delle voci), dalle parole del chitarrista. **La terza
-  lettura dell'Allegro è stata interrotta e non ha lasciato risultati**: le
-  note dell'Allegro sono ancora quelle del secondo lettore. *Ho guardato una
-  pagina del PDF a tre righe (Grave 5–12).*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
