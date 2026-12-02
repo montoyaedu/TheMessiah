@@ -10,6 +10,7 @@
 #   ./musica confronto                # rigenera i tre PDF di confronto col manoscritto
 #   ./musica make build/mendelssohn-elijah/elijah.pdf      # un comando qualsiasi
 #   ./musica shell                    # una riga di comando dentro il contenitore
+#   ./musica diagnosi                 # se qualcosa non va: che cosa vede il contenitore
 #   ./musica ricostruisci             # rifa' l'immagine (dopo aver cambiato docker/Dockerfile)
 #
 # La prima volta costruisce l'immagine (qualche minuto, serve la rete); poi parte subito.
@@ -59,5 +60,9 @@ case "${1:-verifica}" in
               esegui python3 strumenti/confronto_manoscritto.py --maestro
               esegui python3 strumenti/confronto_manoscritto.py ;;
   shell)      esegui bash ;;
+  diagnosi)   echo "--- sul computer"; pwd; git -C "$QUI" log -1 --format='%h %ad %s' --date=short 2>&1
+              ls "$QUI/brani/messiah-overture/editions" 2>&1 | head -30
+              echo "--- nel contenitore"
+              esegui sh -c 'id; pwd; lilypond --version | head -1; ls -la /lavoro | head -12; echo "edizioni:"; ls -la brani/messiah-overture/editions 2>&1 | head -30; echo "lettura:"; head -3 brani/messiah-overture/editions/overture-manoscritto-bozza.ly 2>&1' ;;
   *)          esegui "$@" ;;
 esac

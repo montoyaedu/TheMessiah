@@ -69,7 +69,7 @@ prova:
 # make verifica  -> compila la bozza dal manoscritto e mostra solo errori e segni rimasti senza nota
 verifica:
 	@mkdir -p build/messiah-overture
-	@$(LILY) -o build/messiah-overture/verifica brani/messiah-overture/editions/overture-manoscritto-bozza.ly 2>&1 \
+	@$(LILY) -o $(CURDIR)/build/messiah-overture/verifica $(CURDIR)/brani/messiah-overture/editions/overture-manoscritto-bozza.ly 2>&1 \
 	  | grep -E "error|errore|nessuna nota|barcheck|bar check" \
 	  || echo "nessun errore: le battute tornano e ogni segno ha la sua nota"
 
