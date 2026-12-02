@@ -3,6 +3,20 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
+  Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
+  cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento
+  confrontandolo con lei: **quattro battute cambiano**. Alla **8 c'erano
+  davvero le terze** (segnalate dal chitarrista; sono anche nella riduzione),
+  il basso del terzo tempo è il mi grave e sul quarto c'è un fa♯; alla 11 la
+  voce interna è la–sol in ottavi; alla 12 c'è un la sotto il do♯. Otto battute
+  confermate. **Una sola lettura, non ancora controllata da un secondo
+  lettore.** Poco sicuri: il re♯ e il ritmo del basso alla 8, la fine della 12
+  (foto sfocata). Non aggiunte perché sulla pagina non si vedono, ma presenti
+  nella riduzione: note alle battute 1, 3, 6, 8, 10 e 12 (elencate nel file).
+  Parole rilette: «Barré 5 corde» (il 5 regge), «Barré 4 corde», «Stop al
+  pollice», «TR» (confermato: la riduzione ha il trillo lì). L'Allegro è ancora
+  in rilettura.
 - **2026-12-01 · Messiah, manoscritto: barré fino al basso, battuta 74, terza lettura avviata.**
   (1) Le parentesi di barré possono ora abbracciare più voci: in otto battute
   dell'Allegro (55, 56, 58, 59, 69, 70, 77 fino al basso; 32 fino alla voce di

@@ -42,6 +42,22 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
+  guida passo passo (trovare la riga, come si legge, provare, dichiarare la
+  fonte, farsi una diteggiatura propria) e due comandi: `make prova
+  BATTUTA=G4` incide in pochi secondi solo il rigo che contiene quella battuta,
+  con riduzione e manoscritto sopra; `make verifica` dice se una battuta non
+  torna o se un segno è rimasto senza nota. **Cambia una regola di lavoro**:
+  finora note e diteggiature del manoscritto venivano rigenerate
+  dall'assistente a partire da file tenuti fuori dal repository, e una modifica
+  a mano sarebbe stata sovrascritta; da ora i file in `brani/` sono la fonte e
+  si modificano direttamente (scritto anche in `CLAUDE.md`). Provati i due
+  comandi su una battuta; la guida non è ancora stata seguita da una persona.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Guida | [`docs/modificare-i-layer.md`](docs/modificare-i-layer.md) |
+  | Comandi | [`Makefile`](Makefile) (`prova`, `verifica`), [`strumenti/confronto_manoscritto.py`](strumenti/confronto_manoscritto.py) (`--solo`) |
 - **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
   Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
   sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto
@@ -51,11 +67,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   tolto, era con ogni probabilità lo stesso 4). **Corrette su indicazione di
   chi suona, e verificate sul ritaglio di queste due battute.** I ritagli del
   manoscritto sono ora in grigio, senza dominanti di colore.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Layer | [`brani/messiah-overture/dita/manoscritto.ly`](brani/messiah-overture/dita/manoscritto.ly) (Grave, battute 1 e 4) |
-  | PDF | [tre righe](docs/revisione/messiah-tre-righe.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [di lavoro](docs/revisione/messiah-manoscritto-confronto.pdf) |
 - **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
   numeri di corda, lettere della mano destra, scritte e segni stavano troppo
   vicini alle note. Ora una regola della libreria comune li allontana un po'
@@ -133,20 +144,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   solo la prima pagina.** Le sigle degli accordi non ci sono ancora: l'analisi
   armonica è in corso. Le note dell'Allegro sono ancora quelle di prima della
   terza lettura.
-- **2026-12-01 · Messiah, Grave: terza lettura con la riduzione per pianoforte.**
-  Aggiunta alle fonti la riduzione Schirmer 1912 (pubblico dominio), quella da
-  cui è partito il maestro. Il Grave è stato riletto a forte ingrandimento
-  confrontandolo con lei: **quattro battute cambiano**. Alla **8 c'erano
-  davvero le terze** (segnalate dal chitarrista; sono anche nella riduzione),
-  il basso del terzo tempo è il mi grave e sul quarto c'è un fa♯; alla 11 la
-  voce interna è la–sol in ottavi; alla 12 c'è un la sotto il do♯. Otto battute
-  confermate. **Una sola lettura, non ancora controllata da un secondo
-  lettore.** Poco sicuri: il re♯ e il ritmo del basso alla 8, la fine della 12
-  (foto sfocata). Non aggiunte perché sulla pagina non si vedono, ma presenti
-  nella riduzione: note alle battute 1, 3, 6, 8, 10 e 12 (elencate nel file).
-  Parole rilette: «Barré 5 corde» (il 5 regge), «Barré 4 corde», «Stop al
-  pollice», «TR» (confermato: la riduzione ha il trillo lì). L'Allegro è ancora
-  in rilettura.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
@@ -425,6 +422,7 @@ Preludio n. 1 di Villa-Lobos.
 - [docs/cronologia-chat.md](docs/cronologia-chat.md): la conversazione con
   l'assistente, per risalire alle scelte (istantanea, solo testo).
 - [brani/README.md](brani/README.md): come è fatta la cartella di un brano.
+- [docs/modificare-i-layer.md](docs/modificare-i-layer.md): come cambiare a mano una nota, un dito o una sigla, e come provarlo.
 - [docs/segni-chitarra.md](docs/segni-chitarra.md): come si incidono i segni della chitarra classica.
 - [LICENZE.md](LICENZE.md): le licenze. In breve: codice MIT; riduzioni scritte qui e testi CC BY-SA 4.0;
   fonti di pubblico dominio; l'Overture del Messiah a diritti riservati del

@@ -4,6 +4,9 @@
 Uso (dalla radice):
   python3 strumenti/confronto_manoscritto.py              # versione di lavoro, con le note dei lettori
   python3 strumenti/confronto_manoscritto.py --maestro    # versione pulita, da condividere
+  python3 strumenti/confronto_manoscritto.py --tre        # con la riga della riduzione per pianoforte
+  python3 strumenti/confronto_manoscritto.py --solo G4    # prova veloce: solo il rigo che contiene quella
+                                                          # battuta (G = Grave, A = Allegro), in build/prova-G4.png
 
 Scrive in docs/revisione/:
   messiah-manoscritto-confronto.pdf        (di lavoro)
@@ -242,9 +245,12 @@ def taglia_bianco(im, margine=6):
 
 
 def main():
-    tre = "--tre" in sys.argv
+    solo = sys.argv[sys.argv.index("--solo") + 1].upper() if "--solo" in sys.argv else None
+    tre = "--tre" in sys.argv or bool(solo)
     maestro = "--maestro" in sys.argv or tre
     out_pdf = "docs/revisione/messiah-%s.pdf" % ("tre-righe" if tre else ("manoscritto-per-il-maestro" if maestro else "manoscritto-confronto"))
+    if solo:
+        out_pdf = "build/prova-%s.pdf" % solo
     geo = json.load(open(GEO, encoding="utf-8"))
     letture, voci = leggi_letture(), leggi_ly()
     dita = leggi_ly(DITA, "Dita") if os.path.exists(DITA) else {}
@@ -263,6 +269,8 @@ def main():
             cx0, cx1 = P["crop_x0"] * fw, P["crop_x1"] * fw
             scala = la / (cx1 - cx0)
             for ns, S in enumerate(P["systems"]):
+                if solo and solo not in [re.match(r"[GA]\d+", e).group() for e in S["segments"]]:
+                    continue
                 # piu' spazio sopra e sotto il rigo, per non perdere i segni lontani
                 agg = ARIA * (S["staff_y1"] - S["staff_y0"])
                 ya = S["y0"] if (np_ == 0 and ns == 0) else max(0.0, S["y0"] - agg)   # sopra il primo rigo c'e' il riquadro del titolo
@@ -390,6 +398,12 @@ def main():
         pagine.append(pag)
     os.makedirs(os.path.dirname(out_pdf), exist_ok=True)
     pagine[0].save(out_pdf, save_all=True, append_images=pagine[1:], resolution=DPI, quality=82)
+    if solo:
+        if not righi:
+            sys.exit("battuta non trovata: %s (esempi: G4, A23)" % solo)
+        bb = ImageOps.invert(pagine[0].convert("L")).getbbox()
+        pagine[0].crop((0, 0, W, min(H, bb[3] + 40))).save(out_pdf[:-4] + ".png")
+        print("scritto", out_pdf[:-4] + ".png")
     print("scritto", out_pdf, "pagine", len(pagine), "righi", len(righi), "battute", len(lavori))
     anteprime = [a for a in sys.argv[1:] if a.isdigit()]
     cart = [a for a in sys.argv[1:] if os.path.isdir(a)]

@@ -10,3 +10,7 @@
 - Le letture dalle scansioni vanno fatte controllare da un lettore indipendente
   prima di darle per buone.
 - Scrivi in italiano nei file del progetto.
+- I file in `brani/` sono la fonte: modificali direttamente, una riga per
+  battuta. Non rigenerarli da file tenuti fuori dal repository (chi li ha
+  corretti a mano perderebbe il lavoro). Dopo una modifica: `make verifica` e
+  `make prova BATTUTA=...` (vedi `docs/modificare-i-layer.md`).

@@ -59,7 +59,21 @@ pubblica: all
 	@for f in $(NAMES); do mkdir -p pdf/$$(dirname $$f); cp build/$$f.pdf pdf/$$f.pdf; done
 	python3 strumenti/tabella_pdf.py
 
+# make prova BATTUTA=G4  -> il rigo del manoscritto che contiene quella battuta (G = Grave,
+#                           A = Allegro): riduzione, manoscritto e incisione, in build/prova-G4.png
+prova:
+	@test -n "$(BATTUTA)" || { echo "indica la battuta: make prova BATTUTA=G4  (oppure A23)"; exit 1; }
+	@mkdir -p build
+	python3 strumenti/confronto_manoscritto.py --solo $(BATTUTA)
+
+# make verifica  -> compila la bozza dal manoscritto e mostra solo errori e segni rimasti senza nota
+verifica:
+	@mkdir -p build/messiah-overture
+	@$(LILY) -o build/messiah-overture/verifica brani/messiah-overture/editions/overture-manoscritto-bozza.ly 2>&1 \
+	  | grep -E "error|errore|nessuna nota|barcheck|bar check" \
+	  || echo "nessun errore: le battute tornano e ogni segno ha la sua nota"
+
 clean:
 	rm -rf build
 
-.PHONY: all png svg stampa pubblica clean
+.PHONY: all png svg stampa pubblica prova verifica clean
