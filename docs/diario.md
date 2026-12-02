@@ -3,6 +3,21 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Allegro 1–20: terza lettura, e un errore dei PDF di confronto.**
+  **L'inizio dell'Allegro «diviso male» era un difetto nostro di
+  impaginazione, non di lettura**: nei PDF di confronto ogni battuta è incisa
+  a parte nella larghezza della sua battuta nella foto; la prima, con chiave,
+  tonalità e tempo, non ci stava e sforava, così la sua stanghetta cadeva
+  dentro la seconda. Ora una battuta che non ci sta viene stretta in
+  orizzontale (succede a due: Allegro 1 e Grave 12). Manoscritto, sorgente e
+  misure erano giusti, e la riduzione conferma la divisione. Terza lettura
+  delle battute 1–20 con la riduzione: **otto battute ritoccate** (5, 7, 8, 10,
+  11, 15, 19, 20: una pausa e una testa doppia che non c'erano, tre legature,
+  il do naturale alla 10, le teste della 11 ridistribuite tra le voci); il do♯
+  della battuta 6 è confermato; nessuna linea intera mancante. **Un solo
+  lettore.** Poco sicuri: il fa♯ aggiunto alla 8 (dedotto), il basso e il la
+  della 11. Indecidibili: 12, 18, 19, 20. Le battute 21–85 sono ancora in
+  rilettura. *Ho guardato una pagina del PDF (Allegro 1–7).*
 - **2026-12-01 · Messiah: sigle degli accordi sull'incisione del manoscritto.**
   Analisi armonica di tutte le battute (Grave 1–12, Allegro 1–85) fatta sulla
   riduzione Schirmer: sigle sopra ogni battuta incisa, gradi in mi minore nei

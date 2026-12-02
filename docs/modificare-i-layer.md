@@ -122,6 +122,15 @@ Il layer del manoscritto è **una** diteggiatura. Per la propria:
 
 Così restano tutte e due, e si stampa quella che si vuole.
 
+## Se Docker non riesce a costruire l'immagine
+
+- **«Hash Sum mismatch»** durante lo scaricamento dei pacchetti: la rete (un
+  proxy, un antivirus, una VPN) altera i file. L'immagine riprova da sola
+  cinque volte; se non basta, rilanciare `./musica ricostruisci`, magari da
+  un'altra rete o con la VPN spenta.
+- **«Docker non è acceso»**: aprire Docker Desktop (o `colima start`) e riprovare.
+- Dopo aver cambiato `docker/Dockerfile`: `./musica ricostruisci`.
+
 ## Senza un computer
 
 Si può modificare un file anche dal sito di GitHub (la matita in alto a
