@@ -2,7 +2,8 @@
 \language "italiano"
 
 % MENDELSSOHN, Elijah -- OVERTURE (fuga in re minore)
-% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 solo canto e basso): il pedale di la,
+% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 ci sono canto e basso;
+% la voce interna resta vuota, vedi elijahInterna): il pedale di la,
 % il soggetto, la sua coda, la risposta alla quinta col controsoggetto,
 % la terza entrata del soggetto e l'inizio della quarta (dalla battuta 10
 % soprattutto la voce superiore).
@@ -18,7 +19,8 @@
 % con una griglia delle altezze.
 % OMESSO: il raddoppio all'ottava della mano sinistra.
 % NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore;
-% le voci interne dalla battuta 39.
+% le voci interne dalla battuta 39 (lette solo in parte: 39-41 senza durate,
+% 42-56 non lette) restano vuote, vedi elijahInterna.
 % RITMO del soggetto: sul secondo tempo croma + due semicrome; la nota
 % d'arrivo viene RIBATTUTA sul terzo tempo (non legata). Controllato da un
 % revisore indipendente, battuta per battuta, sullo spartito.
@@ -409,6 +411,10 @@ elijahBasso = {
 % separato (una linea per battuta, tra canto e basso) e abbassata di
 % un'ottava come il canto. C'e' solo dove un controllo automatico la trova
 % compatibile a coppie con canto e basso; le altre battute sono vuote.
+% Battute 39-56 (pagina 12 del PDF, Novello): tutte vuote. Per 39-41 un lettore
+% ha rilevato solo le altezze per colonna, senza durate, quindi non si sa dove
+% cade ogni nota; per 42-56 non c'e' lettura e il secondo lettore non ha verificato
+% nulla. Nessuna nota e' inventata; non sono state suonate ne' controllate da altri.
 elijahInterna = {
     \key re \minor
     \time 4/4
@@ -451,7 +457,42 @@ elijahInterna = {
     s1 |
     %38
     s1 |
-    s1*18   % 39-56: voci interne non ancora scritte
+    %39
+    s1 |   % vuota: la lettura ha le altezze per colonna ma non le durate; non le ho inventate
+    %40
+    s1 |   % vuota: la lettura ha le altezze per colonna ma non le durate; non le ho inventate
+    %41
+    s1 |   % vuota: la lettura ha le altezze per colonna ma non le durate; non le ho inventate
+    %42
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %43
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %44
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %45
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %46
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %47
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %48
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %49
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %50
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %51
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %52
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %53
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %54
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %55
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
+    %56
+    s1 |   % vuota: battuta non letta (il primo lettore ha lasciato una sola pausa)
     %57
     mi8 fa8 sol8 fa8 mi8 fa8 sol8 fa8 |
     %58

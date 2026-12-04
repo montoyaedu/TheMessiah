@@ -78,6 +78,33 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-04 · Elijah, battute 39–56 (ramo dell'esperimento): nessuna battuta scritta.**
+  Il materiale di partenza diceva che due lettori avevano letto e controllato
+  le battute 39–56 della riduzione Novello (pagina 12 del PDF). Nella lettura
+  consegnata non è così: per **39–41** il lettore ha rilevato le altezze per
+  colonna di attacco, ma **non le durate**, quindi non si sa su quale battito
+  cade ogni nota (non le ho inventate); per **42–56** la lettura è una pausa,
+  cioè non letta. Risultato: **voce interna vuota in tutte le 18 battute** (`s1`,
+  ciascuna col commento sul perché), e **nessun accordo** per 39–56; la battuta
+  38 resta com'era. `verifica_interna.py --da 39 --a 56` dà «vuota» su tutte e
+  18, senza PROBLEMI né MANCA. Nell'intestazione di `overture.ly` corretti i due
+  punti che dicevano che le voci interne dalla 39 non erano lette: ora dicono
+  che sono lette solo in parte e restano vuote. `make pubblica
+  BRANO=mendelssohn-elijah` compila senza errori né avvisi; la musica non cambia
+  (le righe `s1*18` sono diventate 18 righe `s1`, con commenti), e i PDF risultano
+  diversi solo nei byte: non li ho confrontati pagina per pagina.
+  **Letta**: Novello, pagina 12 del PDF, solo per 39–41 e solo in parte (altezze
+  senza durate), da un lettore del ramo; il secondo lettore del ramo non ha
+  verificato le letture di 42–56, che non ci sono. **Non verificato**: nessuno
+  fuori dal ramo ha controllato; mai suonata; il controllo delle diteggiature è
+  solo meccanico. Per leggere 39–56 servono le durate (o una nuova lettura con
+  battito per battito) prima di scrivere qualsiasi voce.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Voce interna, battute 39–56 (vuote) | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) |
+  | Accordi, battute 39–56 (vuote) | [`brani/mendelssohn-elijah/armonia/accordi.ly`](brani/mendelssohn-elijah/armonia/accordi.ly) |
+  | PDF rigenerati | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del
@@ -87,10 +114,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
   come base comune per un esperimento di confronto tra assistenti diversi
   sullo stesso compito (Elijah, battute 39–56), che parte adesso.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Strumento | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi

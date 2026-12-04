@@ -110,8 +110,46 @@ elijahAccordi = \chordmode {
   %37
   fa4        fa4:7/la   sib2            |
   %38
-  sib1                                  |  %39-56  accordi non ancora scritti
-  s1*18
+  sib1                                  |
+  % Battute 39-56: nessun accordo dedotto. Le note lette per queste battute
+  % (vedi elijahInterna) non bastano: per 39-41 mancano le durate, per 42-56
+  % non c'e' lettura. Le battute restano vuote, una per riga, senza accordi.
+  %39
+  s1 |
+  %40
+  s1 |
+  %41
+  s1 |
+  %42
+  s1 |
+  %43
+  s1 |
+  %44
+  s1 |
+  %45
+  s1 |
+  %46
+  s1 |
+  %47
+  s1 |
+  %48
+  s1 |
+  %49
+  s1 |
+  %50
+  s1 |
+  %51
+  s1 |
+  %52
+  s1 |
+  %53
+  s1 |
+  %54
+  s1 |
+  %55
+  s1 |
+  %56
+  s1 |
   % 57-77: a differenza delle battute prima, questi accordi sono LETTI sulla
   % riduzione Novello (tutte le note di ogni accordo) da un lettore separato;
   % NON ancora controllati da un secondo lettore. Semplificati al quarto
