@@ -2,7 +2,7 @@
 \language "italiano"
 
 % MENDELSSOHN, Elijah -- OVERTURE (fuga in re minore)
-% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 solo canto e basso): il pedale di la,
+% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 canto, basso e una voce interna parziale): il pedale di la,
 % il soggetto, la sua coda, la risposta alla quinta col controsoggetto,
 % la terza entrata del soggetto e l'inizio della quarta (dalla battuta 10
 % soprattutto la voce superiore).
@@ -17,8 +17,10 @@
 % FONTE: spartito Novello (fonti/), pagina 10 del PDF; rigo superiore letto
 % con una griglia delle altezze.
 % OMESSO: il raddoppio all'ottava della mano sinistra.
-% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore;
-% le voci interne dalla battuta 39.
+% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore.
+% Le voci interne delle battute 39-56 sono lette (Novello, pagina 12 del PDF) da un
+% lettore e controllate da un secondo dello stesso ramo dell'esperimento; mai
+% suonate; dove non passano il controllo meccanico sono pause o battute vuote.
 % RITMO del soggetto: sul secondo tempo croma + due semicrome; la nota
 % d'arrivo viene RIBATTUTA sul terzo tempo (non legata). Controllato da un
 % revisore indipendente, battuta per battuta, sullo spartito.
@@ -409,6 +411,10 @@ elijahBasso = {
 % separato (una linea per battuta, tra canto e basso) e abbassata di
 % un'ottava come il canto. C'e' solo dove un controllo automatico la trova
 % compatibile a coppie con canto e basso; le altre battute sono vuote.
+% Battute 39-56: letta da un lettore sulla riduzione Novello (pagina 12 del PDF)
+% e controllata da un secondo lettore dello stesso ramo dell'esperimento; nessun
+% altro l'ha controllata e non e' mai stata suonata. Ottava bassa come il canto
+% (o all'altezza stampata dove serve); le note che non passano il controllo sono pause.
 elijahInterna = {
     \key re \minor
     \time 4/4
@@ -451,7 +457,42 @@ elijahInterna = {
     s1 |
     %38
     s1 |
-    s1*18   % 39-56: voci interne non ancora scritte
+    %39
+    r16 r16 r16 r16 sib8 la16 sol16 fa16 fa16 sol16 la16 sib8 la16 sol16 |   % (un'ottava sotto la stampa; semplificata: 4 note su 14 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %40
+    fa16 la16 sold16 la16 mi'8 re'16 r16 do'4 r8 r16 r16 |   % (un'ottava sotto la stampa; semplificata: 3 note su 10 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %41
+    la,16 la,16 si,16 do16 si,16 si,16 dod16 red16 mi16 mi16 fad16 sol16 la16 r16 r8 |   % (un'ottava sotto la stampa; semplificata: 1 note su 14 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %42
+    r16 r16 red'16 r16 do'16 r16 r8 r16 r16 red'16 r16 do'16 r16 r8 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %43
+    r4 fad4 do'4 fad4 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %44
+    sold16 r16 r16 r16 fad16 sold16 si16 si16 la16 r16 r8 do'4 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %45
+    si8 la8 si8 fad8 r4 r4 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %46
+    r8 sold8 la8 do'8 re'8 sold8 la8 do'8 |   % (all'altezza stampata; letta senza semplificazioni)
+    %47
+    sold8 si8 fa8 mi16 r16 si16 si16 do'16 si16 do'4 |   % (un'ottava sotto la stampa; semplificata: 1 note su 10 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %48
+    r16 r16 sib16 r16 sib16 mi16 r16 r16 r16 r16 la16 r16 la16 mi16 r16 r16 |   % (un'ottava sotto la stampa; semplificata: 6 note su 12 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %49
+    sib8 sib8 sib8 sib8 sib8 sib8 sib8 la16 sib16 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %50
+    la4 mib4 la4 mib4 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %51
+    la'8 la'8 fad'16 mi'16 re'16 do'16 mi'8 re'8 r16 re'16 r16 r16 |   % (all'altezza stampata; semplificata: 2 note su 11 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %52
+    r8 sol8 r16 re16 do16 r16 mi8 sol8 r16 sol16 sol16 sol16 |   % (un'ottava sotto la stampa; semplificata: 2 note su 10 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %53
+    r8 la8 r16 mi16 re16 r16 r8 re'8 r16 fa16 sol16 la16 |   % (un'ottava sotto la stampa; semplificata: 3 note su 10 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %54
+    la8 re'8 r16 r16 fad16 sib16 r8 mi'8 r8 la16 r16 |   % (un'ottava sotto la stampa; letta senza semplificazioni)
+    %55
+    la8 fad'8 r16 r16 sol16 mi16 mi8 mi'8 r8 fa16 r16 |   % (un'ottava sotto la stampa; semplificata: 1 note su 8 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
+    %56
+    r8 mi'8 fa'8 r8 r8 mi'8 fa'8 r8 |   % (all'altezza stampata; semplificata: 1 note su 5 lette sono diventate pause, stessi valori, perche' il controllo le trovava sopra il canto, sotto il basso o non diteggiabili)
     %57
     mi8 fa8 sol8 fa8 mi8 fa8 sol8 fa8 |
     %58
