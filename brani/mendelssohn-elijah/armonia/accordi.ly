@@ -110,8 +110,48 @@ elijahAccordi = \chordmode {
   %37
   fa4        fa4:7/la   sib2            |
   %38
-  sib1                                  |  %39-56  accordi non ancora scritti
-  s1*18
+  sib1                                  |
+  % 39-56: accordi DEDOTTI dalle note lette sulla riduzione Novello (pagina 12
+  % del PDF) dai due lettori di un ramo dell'esperimento (uno legge, l'altro
+  % controlla); NON controllati da nessun altro, mai ascoltati. Al quarto, o
+  % all'ottavo dove l'armonia cambia piu' in fretta. Analisi incerta
+  % soprattutto alla fine delle battute 54 e 55 e in tutta la 56.
+  %39
+  sol4:m/sib  la4:7.9-  re4:m  la4:7.9-/sol |
+  %40
+  re4:m  mi4:7  la4:m  mi4:7.9-/re |
+  %41
+  la4:m  si4:7  mi4:m  la8:m la8:m/do |
+  %42
+  si4:7  si4:7.9-/do  si4:7  si4:7.9-/do |
+  %43
+  si4  si8:7.9-/la mi8:m/sol  si8:7/fad mi8:m/sol  mi4:m |
+  %44
+  mi8:7 mi8:7/re  mi4  la8:m/mi la8:m/do  la4:m |
+  %45
+  mi8:m si8:7/fad  mi8:m/sol si8:7/la  mi8:m/sol la8:m  mi8:m/si la8:m/do |
+  %46  settima diminuita sold si re fa (non mi:7)
+  mi4:7.9-/re  la4:m/do  mi4:7.9-/si  la4:m/do |
+  %47  settima diminuita che risolve su do
+  sold4:dim7/si  si4:dim7/re  si8:dim7/fa do8/mi  do4 |
+  %48
+  do2:7/mi  fa2 |
+  %49  sull'ultimo ottavo la do mib (non fa:7)
+  sol4:m7  do8:7/sol sol8:m7  do8:7/sol sib8/fa  do8:7/mi la8:dim |
+  %50  sul secondo e quarto tempo solo la do mib sul basso do
+  re4:7/fad  la4:dim/do  re4:7/fad  la4:dim/do |
+  %51
+  re4:7/fad  re4:7.9-/mib  re8:7.9-/fad sol8:m  sol4:m/sib |
+  %52
+  sol2:7/fa  do4/mi  do4 |
+  %53
+  la2:7/sol  re4:m/fa  re4:m |
+  %54  (ultimo ottavo di analisi incerta)
+  re4:7/fad  sol8:m sol8:m7/fa  do8:7/mi do8:7  fa8 fa8:maj7/mi |
+  %55  (secondo quarto di analisi incerta)
+  si4:7/red  mi8:m7.5- sol8:m/re  la8:7/dod la8:7  re8:m re8:m7/do |
+  %56  (trama a due-tre parti: analisi molto incerta; sib:7 sta per la sesta eccedente sib-sold)
+  sol8:7/si la8/dod  re8:m mi8/si  sib8:7 la8/dod  re4:m |
   % 57-77: a differenza delle battute prima, questi accordi sono LETTI sulla
   % riduzione Novello (tutte le note di ogni accordo) da un lettore separato;
   % NON ancora controllati da un secondo lettore. Semplificati al quarto

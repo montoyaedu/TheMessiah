@@ -2,7 +2,8 @@
 \language "italiano"
 
 % MENDELSSOHN, Elijah -- OVERTURE (fuga in re minore)
-% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 solo canto e basso): il pedale di la,
+% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 canto, basso e una
+% voce interna dove sta sotto le dita, vedi elijahInterna): il pedale di la,
 % il soggetto, la sua coda, la risposta alla quinta col controsoggetto,
 % la terza entrata del soggetto e l'inizio della quarta (dalla battuta 10
 % soprattutto la voce superiore).
@@ -17,8 +18,9 @@
 % FONTE: spartito Novello (fonti/), pagina 10 del PDF; rigo superiore letto
 % con una griglia delle altezze.
 % OMESSO: il raddoppio all'ottava della mano sinistra.
-% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore;
-% le voci interne dalla battuta 39.
+% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore.
+% Dalla battuta 39 e' letta una sola linea interna per battuta (non tutte
+% le parti della riduzione): 39-56 e 57-77, vedi il commento a elijahInterna.
 % RITMO del soggetto: sul secondo tempo croma + due semicrome; la nota
 % d'arrivo viene RIBATTUTA sul terzo tempo (non legata). Controllato da un
 % revisore indipendente, battuta per battuta, sullo spartito.
@@ -405,6 +407,12 @@ elijahBasso = {
 % controllata da un secondo), 8a bassa come il canto; nella 63 e in meta' della
 % 64 e' il tenore del rigo di basso all'altezza stampata; 68-70 alleggerite
 % (senza le semicrome parallele); 74-75 vuote (andrebbe sotto il mi basso).
+% Battute 39-56: lette sulla Novello (pagina 12 del PDF) da un lettore e
+% controllate da un secondo lettore dello stesso ramo dell'esperimento; non
+% controllate da nessun altro, mai suonate. Una linea per battuta (in piu'
+% punti note d'accordo, non una parte stampata), di norma 8a bassa; 46, 51 e
+% 56 all'altezza stampata. Dieci battute sono semplificate (note tolte, mai
+% aggiunte) per passare strumenti/verifica_interna.py: vedi a fine riga.
 % Voce interna delle battute 21-38, letta sullo spartito da un lettore
 % separato (una linea per battuta, tra canto e basso) e abbassata di
 % un'ottava come il canto. C'e' solo dove un controllo automatico la trova
@@ -451,7 +459,42 @@ elijahInterna = {
     s1 |
     %38
     s1 |
-    s1*18   % 39-56: voci interne non ancora scritte
+    %39
+    s4 sib8 la16 sol16 fa16 fa16 sol16 la16 sib8 la16 sol16 |   % 8a sotto la stampa; intera
+    %40
+    fa16 la16 sold16 la16 mi'8 re'16 s16 do'4 s8 s16 s16 |   % 8a sotto la stampa; semplificata: tolte le ultime tre note (sold mi re), che finivano sotto il basso
+    %41
+    la,16 la,16 si,16 do16 si,16 si,16 dod16 red16 mi16 mi16 fad16 sol16 s4 |   % 8a sotto la stampa (e' il tenore); semplificata: tolto il la finale, che il do' del basso scavalcava
+    %42
+    s8 si16 s16 do'16 s16 s8 s8 si16 s16 do'16 s16 s8 |   % 8a sotto la stampa; intera (note d'accordo, non una linea stampata)
+    %43
+    s4 do'16 la16 sol16 la16 la16 do'16 si16 fad16 sol16 la16 si16 do'16 |   % 8a sotto la stampa; intera
+    %44
+    s4 fad16 sold16 la16 si16 la16 s16 s8 do'16 re'16 mi'16 s16 |   % 8a sotto la stampa; semplificata: tolti il sold del primo quarto (il canto gli scende sotto) e il fad' finale (sopra il canto)
+    %45
+    si8 la8 si8 fad8 s4 s8 s16 mi16 |   % 8a sotto la stampa; intera
+    %46
+    s8 sold8 la8 do'8 re'4 la8 do'8 |   % altezza della stampa (qui anche canto e basso lo sono); intera; un'ottava sotto finiva sotto il basso
+    %47
+    re8 s8 fa8 mi16 s16 si16 si16 do'16 si16 do'4 |   % 8a sotto la stampa; semplificata: tolti il fa del secondo ottavo e il re dell'ottava semicroma, che finivano sotto il basso
+    %48
+    s8 s8 s16 mi16 s16 s16 s8 s8 do'8 sib16 la16 |   % 8a sotto la stampa; semplificata: restano 4 note su 10 (le altre finivano sotto il basso o sopra il canto)
+    %49
+    s8 s8 s8 s8 s8 fa8 sol8 la16 sib16 |   % 8a sotto la stampa; semplificata: restano le ultime 4 note su 9 (le prime cinque finivano sotto il sol tenuto del basso)
+    %50
+    s8 do8 do4 s8 do8 do4 |   % 8a sotto la stampa; intera
+    %51
+    do''8 do''8 fad'16 mib'16 re'16 do'16 mib'8 re'8 s16 re'16 s16 s16 |   % altezza della stampa (come il canto qui); semplificata: tolte le ultime due note (do' sib), sotto il basso che qui e' un'ottava sopra
+    %52
+    s8 sol8 s16 re16 do16 s16 mi8 sol8 s16 sol16 sol16 sol16 |   % 8a sotto la stampa; semplificata: tolti i due si gravi (primo ottavo e ottava semicroma), sotto il basso
+    %53
+    s8 la8 s16 mi16 re16 s16 s8 la8 s16 fa16 sol16 la16 |   % 8a sotto la stampa; semplificata: tolti i due dod (sotto il basso) e il fa del terzo quarto (le tre voci insieme non si prendono)
+    %54
+    la8 re'8 s8 sib16 s16 sib8 do'8 s8 la16 s16 |   % 8a sotto la stampa; intera (note d'accordo, non una linea stampata)
+    %55
+    la8 si8 s16 s16 re16 mi16 sol8 la8 s8 fa16 s16 |   % 8a sotto la stampa; semplificata: tolto il do della sesta semicroma, sotto il basso
+    %56
+    fa'16 s16 mi'8 fa'8 s8 s8 mi'8 fa'8 fa'8 |   % altezza della stampa (qui anche canto e basso lo sono); intera; un'ottava sotto finiva sotto il basso
     %57
     mi8 fa8 sol8 fa8 mi8 fa8 sol8 fa8 |
     %58

@@ -78,6 +78,36 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-04 · Elijah, Overture 39–56: voce interna e accordi (un ramo dell'esperimento).**
+  Le battute 39–56 avevano solo canto e basso. Ora **tutte e diciotto hanno una
+  voce interna**: otto intere (39, 42, 43, 45, 46, 50, 54, 56) e **dieci
+  semplificate** (40, 41, 44, 47, 48, 49, 51, 52, 53, 55), cioè con alcune note
+  tolte, mai aggiunte, perché finivano sotto il basso, sopra il canto o non si
+  prendevano insieme alle altre due voci; nelle 48 e 49 restano solo quattro
+  note. **Nessuna battuta è rimasta vuota.** Di norma la linea è un'ottava
+  sotto la stampa, come il canto; 46, 51 e 56 sono all'altezza stampata.
+  Aggiunti anche gli **accordi delle battute 39–56**, al quarto o all'ottavo:
+  sono *dedotti* dalle note lette, non letti. **Fonte**: riduzione Novello,
+  pagina 12 del PDF; la Peters è stata confrontata solo in alcune battute, e
+  dove differisce (43, 45, 48, 54) si è seguita la Novello. Le note sono
+  *lette* da un lettore e controllate da un secondo lettore dello stesso ramo
+  dell'esperimento; in varie battute (per esempio 42, 46, 50, 52–54) la linea è
+  fatta di note d'accordo scelte, non di una parte stampata; nella 51 il mi♭
+  del terzo tempo è *dedotto* dalla regola delle alterazioni, e nella 41 i
+  segni davanti a si, do♯ e re♯ sono una lettura probabile, non certa.
+  **Non verificato**: nessuno fuori dal ramo ha controllato né le note né gli
+  accordi; mai suonata; il controllo di suonabilità (18 battute OK) è
+  meccanico: dice che le note si possono prendere, non che il passo si suoni a
+  tempo. L'analisi degli accordi è incerta soprattutto alla fine delle 54 e 55
+  e in tutta la 56. Le cinque edizioni compilano senza avvisi; dei PDF
+  rigenerati ho guardato una sola pagina (battute 47–55), a bassa risoluzione.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Voce interna (sorgente) | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly), `elijahInterna` |
+  | Accordi (sorgente) | [`brani/mendelssohn-elijah/armonia/accordi.ly`](brani/mendelssohn-elijah/armonia/accordi.ly), `elijahAccordi` |
+  | Strumento usato | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
+  | PDF generati | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) (le cinque edizioni di Elijah) |
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del
@@ -87,10 +117,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
   come base comune per un esperimento di confronto tra assistenti diversi
   sullo stesso compito (Elijah, battute 39–56), che parte adesso.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Strumento | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
