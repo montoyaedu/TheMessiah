@@ -78,6 +78,32 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-04 · Esperimento: lo stesso compito a quattro assistenti diversi.**
+  Quattro «rami», ognuno sul suo branch e con un assistente diverso, hanno
+  scritto voce interna e sigle delle battute 39–56 dell'Ouverture di Elijah
+  dalla riduzione Novello, con la stessa catena (lettore, secondo lettore,
+  integratore). Tre rami hanno riempito tutte e 18 le battute; il quarto non è
+  riuscito a leggere la pagina, ha lasciato le battute vuote e lo ha detto.
+  Le tre letture sono state poi giudicate alla cieca, contro la scansione, da
+  due giudici indipendenti, che danno la stessa graduatoria: il ramo di
+  controllo non ha errori nelle note che suonano sui tempi e ha da 1 a 3 valori
+  discutibili su 154 note; il ramo c ha 3 errori nei suoni e 6–8 nella voce
+  interna; il ramo b 9 e 19–23. I tre rami che hanno letto hanno speso quantità
+  simili di token in uscita (370–400 mila), il quarto meno della metà.
+  **Su `main` non è stata portata nessuna delle quattro versioni**: le battute
+  39–56 restano vuote finché non si sceglie. **Non verificato**: nessuna persona
+  ha controllato le note; i giudici sono lettori anch'essi e usano due degli
+  assistenti in gara; è una sola prova per ramo su un solo compito; le battute
+  semplificate dal controllo di suonabilità non sono state valutate
+  musicalmente né suonate. Aggiunto lo strumento che conta i token dai registri
+  degli agenti.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Rapporto | [`docs/esperimenti/2026-12-04-quattro-rami-elijah.md`](docs/esperimenti/2026-12-04-quattro-rami-elijah.md) |
+  | Branch dei rami | `esperimento/controllo`, `esperimento/ramo-b`, `esperimento/ramo-c`, `esperimento/ramo-d` |
+  | Strumento | [`strumenti/conta_token.py`](strumenti/conta_token.py) |
+  | PDF generati | nessuno su `main`; quelli di ogni ramo stanno in `pdf/mendelssohn-elijah/` del suo branch |
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del
@@ -87,10 +113,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
   come base comune per un esperimento di confronto tra assistenti diversi
   sullo stesso compito (Elijah, battute 39–56), che parte adesso.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Strumento | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
@@ -142,14 +164,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   tolto, era con ogni probabilità lo stesso 4). **Corrette su indicazione di
   chi suona, e verificate sul ritaglio di queste due battute.** I ritagli del
   manoscritto sono ora in grigio, senza dominanti di colore.
-- **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
-  numeri di corda, lettere della mano destra, scritte e segni stavano troppo
-  vicini alle note. Ora una regola della libreria comune li allontana un po'
-  (sopra, sotto, e di lato per i comandi `\sx` e `\dx`). Vale per tutti i
-  brani; tutte le edizioni e i tre PDF di confronto sono rigenerati. **È una
-  prima taratura, da giudicare suonando**: ho guardato una sola pagina, a metà
-  risoluzione, e nelle battute fitte i segni restano stretti. Si regola con
-  pochi numeri in un punto solo.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

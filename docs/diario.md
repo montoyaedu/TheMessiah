@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
+  numeri di corda, lettere della mano destra, scritte e segni stavano troppo
+  vicini alle note. Ora una regola della libreria comune li allontana un po'
+  (sopra, sotto, e di lato per i comandi `\sx` e `\dx`). Vale per tutti i
+  brani; tutte le edizioni e i tre PDF di confronto sono rigenerati. **È una
+  prima taratura, da giudicare suonando**: ho guardato una sola pagina, a metà
+  risoluzione, e nelle battute fitte i segni restano stretti. Si regola con
+  pochi numeri in un punto solo.
 - **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
   **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
   legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
