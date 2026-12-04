@@ -78,6 +78,31 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-04 · Elijah, battute 39–56: voce interna e sigle (ramo
+  dell'esperimento).** Le battute 39–56 avevano solo canto e basso. Ora hanno
+  una voce interna in **tutte e 18** (nessuna vuota) e le sigle d'accordo.
+  Fonte: riduzione Novello, pagina 12 del PDF (con la Peters come confronto
+  dove la Novello non era chiara; dove le due differiscono, nelle 40, 43 e 45,
+  si segue la Novello). Le note sono **lette** da un lettore e **controllate**
+  da un secondo lettore dello stesso ramo dell'esperimento; le sigle sono
+  **dedotte** dalle note lette. L'ottava è scelta battuta per battuta con
+  `strumenti/verifica_interna.py`: 8a sotto lo spartito in 14 battute,
+  altezza stampata nelle 46, 48, 51 e 56. In 11 battute (40, 41, 44, 47, 48,
+  49, 51, 52, 53, 55, 56) alcune note sono messe in pausa perché scendevano
+  sotto il basso, salivano sopra il canto o non si prendevano con le altre due
+  voci; nessuna nota inventata. Il perché di ogni battuta è a fine riga nel
+  sorgente. **Non verificato**: nessuno fuori dal ramo dell'esperimento ha
+  controllato né le letture né le sigle; il passo non è mai stato suonato; il
+  controllo di suonabilità è meccanico (le note si prendono, non che si
+  suonino bene a tempo). Nelle edizioni `elijah` ed `elijah-voci` la pagina 4
+  ora è compressa da LilyPond perché troppo piena.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Voce interna (sorgente) | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) |
+  | Sigle (sorgente) | [`brani/mendelssohn-elijah/armonia/accordi.ly`](brani/mendelssohn-elijah/armonia/accordi.ly) |
+  | Strumento usato | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
+  | PDF generati | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del
@@ -87,10 +112,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
   come base comune per un esperimento di confronto tra assistenti diversi
   sullo stesso compito (Elijah, battute 39–56), che parte adesso.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Strumento | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi

@@ -2,7 +2,7 @@
 \language "italiano"
 
 % MENDELSSOHN, Elijah -- OVERTURE (fuga in re minore)
-% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 solo canto e basso): il pedale di la,
+% SCHIZZO per chitarra sola di tutta l'Overture, 77 battute (dalla 39 canto, basso e, dove suonabile, una voce interna): il pedale di la,
 % il soggetto, la sua coda, la risposta alla quinta col controsoggetto,
 % la terza entrata del soggetto e l'inizio della quarta (dalla battuta 10
 % soprattutto la voce superiore).
@@ -17,8 +17,9 @@
 % FONTE: spartito Novello (fonti/), pagina 10 del PDF; rigo superiore letto
 % con una griglia delle altezze.
 % OMESSO: il raddoppio all'ottava della mano sinistra.
-% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore;
-% le voci interne dalla battuta 39.
+% NON LETTI: dalla battuta 10 quasi tutte le voci sotto quella superiore
+% (le voci interne delle battute 21-77 sono state lette dopo: vedi il
+% commento sopra elijahInterna).
 % RITMO del soggetto: sul secondo tempo croma + due semicrome; la nota
 % d'arrivo viene RIBATTUTA sul terzo tempo (non legata). Controllato da un
 % revisore indipendente, battuta per battuta, sullo spartito.
@@ -409,6 +410,10 @@ elijahBasso = {
 % separato (una linea per battuta, tra canto e basso) e abbassata di
 % un'ottava come il canto. C'e' solo dove un controllo automatico la trova
 % compatibile a coppie con canto e basso; le altre battute sono vuote.
+% Battute 39-56: lette sulla Novello (pagina 12 del PDF) da un lettore e
+% controllate da un secondo lettore dello stesso ramo dell'esperimento, non da
+% altri; mai suonate. Ottava scelta battuta per battuta (prima 8a sotto, poi
+% altezza stampata) con strumenti/verifica_interna.py; dove serviva, note in pausa.
 elijahInterna = {
     \key re \minor
     \time 4/4
@@ -451,7 +456,42 @@ elijahInterna = {
     s1 |
     %38
     s1 |
-    s1*18   % 39-56: voci interne non ancora scritte
+    %39
+    s4 sib8 la16 sol16 fa16 fa16 sol16 la16 sib8 la16 sol16 |   % 8a sotto lo spartito
+    %40
+    fa16 la16 sold16 la16 mi'8 re'16 s16 do'4 s8 s16 s16 |   % 8a sotto; semplificata: 4o tempo (sold mi re) in pausa, scendeva sotto il basso
+    %41
+    la16 mi16 la8 la16 la16 sol16 fad16 sol16 sol16 la16 si16 s4 |   % 8a sotto; semplificata: il la4 finale in pausa, sotto il basso
+    %42
+    s8 si16 s16 do'16 s16 s8 s8 si16 s16 do'16 s16 s8 |   % 8a sotto lo spartito
+    %43
+    s4 do'16 la16 si16 do'16 la16 do'16 si16 fad16 sol16 la16 si16 do'16 |   % 8a sotto lo spartito
+    %44
+    s4 fad16 sold16 la16 si16 la8 la8 do'16 re'16 mi'16 s16 |   % 8a sotto; semplificata: sold4 e l'ultimo fad in pausa, salivano sopra il canto
+    %45
+    si8 la8 si8 fad8 s4 s8 la16 mi16 |   % 8a sotto lo spartito
+    %46
+    re'8 sold8 la8 do'8 si8 sold8 la8 do'8 |   % altezza stampata (8a sotto non sta sotto le dita)
+    %47
+    re8 si8 fa8 mi16 s16 si16 si16 do'16 si16 s16 mi16 s16 s16 |   % 8a sotto; semplificata: tre semicrome (re, re, do) in pausa, sotto il basso
+    %48
+    s8 s8 s16 mi'16 re'16 do'16 s8 s8 s16 mi'16 re'16 do'16 |   % altezza stampata; semplificata: do'8 sib'8 e do'8 la'8 in pausa, sopra il canto
+    %49
+    s8 s8 s8 s8 s8 fa8 sol8 la16 sib16 |   % 8a sotto; semplificata: do re mi fa mi in pausa, sotto il sol tenuto del basso
+    %50
+    s8 re8 mib4 s8 re8 mib4 |   % 8a sotto lo spartito
+    %51
+    la'8 la'8 fad'16 mib'16 re'16 do'16 fad'8 re'8 s16 re'16 s16 s16 |   % altezza stampata; semplificata: do' sib finali in pausa, sotto il basso
+    %52
+    s8 sol8 s16 re16 do16 s16 mi8 sol8 s16 sol16 sol16 sol16 |   % 8a sotto; semplificata: re8 iniziale e si,16 in pausa, sotto il basso
+    %53
+    sol8 la8 s16 mi16 re16 s16 s8 la8 s16 fa16 sol16 la16 |   % 8a sotto; semplificata: dod16 e fa8 in pausa (sotto il basso; nessuna diteggiatura)
+    %54
+    la8 la'8 s8 sib16 sib16 s8 mi'8 s8 sib16 s16 |   % 8a sotto lo spartito
+    %55
+    la8 si8 s16 s16 re16 mi16 mi8 dod'8 s8 fa16 s16 |   % 8a sotto; semplificata: do16 in pausa, sotto il basso
+    %56
+    s8 mi'8 fa'8 s8 s8 mi'8 fa'8 fa'8 |   % altezza stampata; semplificata: primo fa'8 in pausa (nessuna diteggiatura col fa'' del canto)
     %57
     mi8 fa8 sol8 fa8 mi8 fa8 sol8 fa8 |
     %58

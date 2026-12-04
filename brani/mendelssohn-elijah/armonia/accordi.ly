@@ -110,8 +110,46 @@ elijahAccordi = \chordmode {
   %37
   fa4        fa4:7/la   sib2            |
   %38
-  sib1                                  |  %39-56  accordi non ancora scritti
-  s1*18
+  sib1                                  |
+  % 39-56: accordi DEDOTTI dalle note lette sulla riduzione Novello dai due
+  % lettori di questo ramo dell'esperimento (uno legge, l'altro controlla);
+  % non controllati da nessun altro. Al quarto, all'ottavo nella 45 e nella 49.
+  %39
+  sol4:m/sib  la4:7.9-  re4:m  la4:7.9-/sol |
+  %40
+  re4:m  mi4  la4:m  mi4:7/re |
+  %41
+  la4:m  si4:7  mi4:m  la4:m/do |
+  %42
+  si4:7  si4:7.9-  si4:7  si4:7.9- |
+  %43
+  si4:7  si4:7/la  si4:7/fad  mi4:m |
+  %44
+  mi4:7  mi4  la4:m/mi  mi4 |
+  %45
+  mi8:m  si8:7/fad  mi8:m/sol  si8:7/la  mi8:m/sol  la8:m  mi8:m/si  la8:m/do |
+  %46
+  sold4:dim7/re  la4:m/do  sold4:dim7/si  la4:m/do |
+  %47
+  sold4:dim7/si  si4:dim7/re  si4:dim7/fa  do4 |
+  %48
+  do4/mi  do4:7  fa2 |
+  %49
+  sol4:m7  do4:7/sol  do4:7/sol  do8:7/mi  re8:7.9-/la |
+  %50
+  re4:7/fad  re4:7.9-/do  re4:7/fad  re4:7.9-/do |
+  %51
+  re4:7/fad  re4:7.9-/mib  re8:7/fad  sol8:m  sol4:m/sib |
+  %52
+  sol2:7/fa  do2:7/mi |
+  %53
+  la2:7/sol  re2:m/fa |
+  %54
+  re4:7/fad  sol4:m7  do4:7/mi  fa4 |
+  %55
+  si4:7/red  mi4:m7.5-  la4:7/dod  re4:m |
+  %56
+  sol4:7/si  sold4:dim7/si  dod4:dim7/sib  sold4:dim7/re |
   % 57-77: a differenza delle battute prima, questi accordi sono LETTI sulla
   % riduzione Novello (tutte le note di ogni accordo) da un lettore separato;
   % NON ancora controllati da un secondo lettore. Semplificati al quarto
