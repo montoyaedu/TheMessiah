@@ -78,6 +78,19 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
+  «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
+  era uno script usa e getta dell'assistente, è ora uno strumento del
+  repository: battuta per battuta dice OK oppure elenca i problemi (fuori
+  estensione, incroci, coppie o terne di note che non si prendono insieme).
+  Provato sulle battute 57–77 di Elijah, dove conferma lo stato attuale. È un
+  controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
+  come base comune per un esperimento di confronto tra assistenti diversi
+  sullo stesso compito (Elijah, battute 39–56), che parte adesso.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Strumento | [`strumenti/verifica_interna.py`](strumenti/verifica_interna.py) |
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
@@ -87,11 +100,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   in tutte le regole del Makefile. **Provato sul Mac solo `./musica`**;
   `./musica prova`, `pubblica` e `confronto` non ancora. Aggiunto `./musica
   diagnosi`, che mostra che cosa vede il contenitore.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Script | [`musica`](musica) |
-  | Regole di compilazione | [`Makefile`](Makefile) |
 - **2026-12-02 · Docker: primo collaudo su Mac, fallito allo scaricamento.** Lo
   script `./musica` parte e costruisce l'immagine, ma su un Mac (Colima) la
   costruzione si è fermata con «Hash Sum mismatch» su cinque pacchetti di
@@ -142,20 +150,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   prima taratura, da giudicare suonando**: ho guardato una sola pagina, a metà
   risoluzione, e nelle battute fitte i segni restano stretti. Si regola con
   pochi numeri in un punto solo.
-- **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
-  **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
-  legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
-  sono di metà), 81, 83 (un do nell'accordo del basso), più tre legature (66→67,
-  69→70, 72→73). Confermati i punti su cui i primi due lettori non erano
-  d'accordo (63, 64, 65, 68, 69) e gli accordi finali di 75 e 82. **Battuta 74:
-  dopo l'accordo sulla pagina non c'è niente**, nemmeno a tratto leggero; il
-  soggetto resta *dedotto* (lo dicono il chitarrista e la riduzione). Alla 85 il
-  maestro scrive solo l'ottava mi–mi, senza la terza che la riduzione ha. Con
-  questo **tutte le battute del manoscritto hanno avuto tre letture**: in tutto
-  la terza ha cambiato 4 battute del Grave e 33 dell'Allegro. La terza lettura
-  è di un solo lettore per gruppo di battute e non è a sua volta controllata.
-  Non incisa: una quarta voce alle battute 50, 58 e 64. Indecidibili: 63 (fa♯
-  o sol), 64, 66, 71, 81. *Non ho riguardato i PDF rigenerati.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

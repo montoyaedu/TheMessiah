@@ -3,6 +3,20 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Allegro 63–85: terza lettura. La rilettura è completa.**
+  **Undici battute cambiano**: 64, 67 (la testa col «4» è un do acuto; il mi
+  legato passa alla voce di mezzo), 70, 71, 79 e 80 (le note del terzo tempo
+  sono di metà), 81, 83 (un do nell'accordo del basso), più tre legature (66→67,
+  69→70, 72→73). Confermati i punti su cui i primi due lettori non erano
+  d'accordo (63, 64, 65, 68, 69) e gli accordi finali di 75 e 82. **Battuta 74:
+  dopo l'accordo sulla pagina non c'è niente**, nemmeno a tratto leggero; il
+  soggetto resta *dedotto* (lo dicono il chitarrista e la riduzione). Alla 85 il
+  maestro scrive solo l'ottava mi–mi, senza la terza che la riduzione ha. Con
+  questo **tutte le battute del manoscritto hanno avuto tre letture**: in tutto
+  la terza ha cambiato 4 battute del Grave e 33 dell'Allegro. La terza lettura
+  è di un solo lettore per gruppo di battute e non è a sua volta controllata.
+  Non incisa: una quarta voce alle battute 50, 58 e 64. Indecidibili: 63 (fa♯
+  o sol), 64, 66, 71, 81. *Non ho riguardato i PDF rigenerati.*
 - **2026-12-01 · Messiah, Allegro 21–62: terza lettura con la riduzione.**
   **Quattordici battute cambiano**: 21 (un mi di metà in più), 27 (la legatura
   tra gli accordi), 30 e 31 (basso col punto), 40, 41 (il basso comincia con
