@@ -3,6 +3,14 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-02 · Docker: primo collaudo su Mac, fallito allo scaricamento.** Lo
+  script `./musica` parte e costruisce l'immagine, ma su un Mac (Colima) la
+  costruzione si è fermata con «Hash Sum mismatch» su cinque pacchetti di
+  Ubuntu: file arrivati alterati dalla rete, non un errore dell'elenco. Ora
+  l'immagine scarica un file per volta, senza cache intermedie, e riprova fino
+  a cinque volte. **Non verificato**: dove lavora l'assistente Docker non gira;
+  resta da rifare la prova sul Mac. Aggiunta alla guida una sezione sui
+  problemi di costruzione.
 - **2026-12-02 · Docker, avviso sullo stato, README in inglese.** (1) Un
   contenitore Docker con tutto l'ambiente (LilyPond 2.24, make, Python, poppler)
   e lo script `./musica` per usarlo da fuori: `./musica prova G4`, `./musica`,

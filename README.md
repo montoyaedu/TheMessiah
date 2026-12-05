@@ -78,6 +78,24 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-05 · PDF di confronto rigenerati con le nuove regole.**
+  Domanda di chi suona: i PDF da scaricare vanno rifatti con le nuove regole
+  su pause e travature? I 36 PDF delle edizioni in `pdf/` erano già stati
+  ricompilati (`make pubblica`) con la versione finale delle regole. Mancavano
+  i quattro PDF di confronto in `docs/revisione/`, fermi a prima
+  dell'intervento: ora sono rigenerati con gli stessi comandi di sempre
+  (`strumenti/confronto_manoscritto.py`, con `--tre`, `--maestro` e senza
+  opzioni; `strumenti/scheda_revisione.py` per Elijah).
+  **Verificato**: i quattro comandi finiscono senza errori e ogni PDF ha lo
+  stesso numero di pagine di prima (16, 11, 17 e 3). **Non verificato**: non
+  li ho riguardati pagina per pagina. I PDF nelle cartelle `fonti/` e i tre
+  del 2023 nella radice sono fonti e documenti storici: non si rigenerano.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Confronto col manoscritto | [`messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [tre righe](docs/revisione/messiah-tre-righe.pdf) |
+  | Scheda di revisione Elijah | [`elijah-overture-57-77.pdf`](docs/revisione/elijah-overture-57-77.pdf) |
+  | PDF delle edizioni | [`pdf/`](pdf/) |
 - **2026-12-05 · Pause e travature, terzo passo: secondo controllo dei lettori, margini distinti.**
   I sei lettori hanno ricontrollato pagina per pagina la versione del secondo
   passo. **Esito**: tutti e sei i gruppi la giudicano migliore dello stato
@@ -149,14 +167,7 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   toccavano nulla (0,85–0,9 spazi dalla nota sopra): chi le preferisce com'erano
   mette `#(set! aria-pause-y 0.6)` dopo aver incluso la libreria. Non so
   ancora quali battute avesse in mente chi suona. I PDF di confronto in
-  `docs/revisione/` non sono stati rigenerati.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
-  | Conto degli urti | `make urti` · [`strumenti/conta_urti.py`](strumenti/conta_urti.py) · [`strumenti/urti.ly`](strumenti/urti.ly) |
-  | Prima e dopo (tre esempi) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
-  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
+  `docs/revisione/` sono stati rigenerati dopo: vedi la voce qui sopra.
 - **2026-12-05 · Pause e travature, secondo passo: che cosa hanno trovato i lettori.**
   Sei lettori indipendenti hanno confrontato pagina per pagina, prima e dopo,
   otto edizioni (Elijah; Messiah: Overture classica, bozza dal manoscritto,
@@ -288,14 +299,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   in tutte le regole del Makefile. **Provato sul Mac solo `./musica`**;
   `./musica prova`, `pubblica` e `confronto` non ancora. Aggiunto `./musica
   diagnosi`, che mostra che cosa vede il contenitore.
-- **2026-12-02 · Docker: primo collaudo su Mac, fallito allo scaricamento.** Lo
-  script `./musica` parte e costruisce l'immagine, ma su un Mac (Colima) la
-  costruzione si è fermata con «Hash Sum mismatch» su cinque pacchetti di
-  Ubuntu: file arrivati alterati dalla rete, non un errore dell'elenco. Ora
-  l'immagine scarica un file per volta, senza cache intermedie, e riprova fino
-  a cinque volte. **Non verificato**: dove lavora l'assistente Docker non gira;
-  resta da rifare la prova sul Mac. Aggiunta alla guida una sezione sui
-  problemi di costruzione.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
