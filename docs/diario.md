@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
+  Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
+  sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto
+  alle note interne a cui si riferiscono (si e re♯), non sopra e sotto
+  l'accordo. Terzo accordo: 1 al si del basso, niente sul sol, 3 al re, 4 al
+  sol acuto (prima c'erano un 3 sotto e un «4?» messo sull'accordo seguente:
+  tolto, era con ogni probabilità lo stesso 4). **Corrette su indicazione di
+  chi suona, e verificate sul ritaglio di queste due battute.** I ritagli del
+  manoscritto sono ora in grigio, senza dominanti di colore.
 - **2026-12-01 · Tutti i brani: più aria attorno a diteggiature e segni.** Dita,
   numeri di corda, lettere della mano destra, scritte e segni stavano troppo
   vicini alle note. Ora una regola della libreria comune li allontana un po'

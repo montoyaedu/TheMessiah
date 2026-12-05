@@ -9,7 +9,9 @@
 %                    oppure da suonare come melodia
 %   elijahTestoRec   il testo inglese
 %   elijahRecBasso   un basso da suonare sotto: una nota per armonia
-%   elijahRecOttoni  gli accordi degli ottoni (in fondo al file)
+%   elijahRecOttoniPedale / ...Triadi / ...Seguito
+%                    gli accordi sopra il basso (in fondo al file): due
+%                    versioni delle battute 1-2 e il seguito comune
 %
 % FONTE: spartito Novello (fonti/), pagina 9 del PDF. La voce e' letta nota
 % per nota con una griglia delle altezze. Il basso NON e' la riduzione
@@ -82,13 +84,42 @@ elijahRecBasso = {
     la,1\fermata                                                                   |
 }
 
-% GLI ACCORDI DEGLI OTTONI che aprono l'Introduzione e punteggiano il
-% recitativo, ridotti a tre note per la chitarra (forme sulle corde acute,
-% sopra il basso). Non sono accordi fermi: dentro c'e' una linea che si
-% muove per grado. Lette sullo spartito e riscontrate da un revisore
-% indipendente. Alle battute 7-8 l'orchestra ha solo ottave tenute
+% GLI ACCORDI che aprono l'Introduzione e punteggiano il recitativo, ridotti
+% a tre note per la chitarra. Non sono accordi fermi: dentro c'e' una linea
+% che si muove per grado. Alle battute 7-8 l'orchestra ha solo ottave tenute
 % (do - fa diesis, sol - do diesis), gia' nel basso.
-elijahRecOttoni = {
+%
+% BATTUTE 1-2: DUE VERSIONI, a scelta (opzione elijahRecDoppioPedale, vedi
+% layers/overture-voci.ly). Che cosa dice la stampa (Novello, pagina 9 del
+% PDF, e Peters, pagina 3; lette nel dicembre 2026, vedi fonti/README.md):
+% il re sta fermo SOPRA (re', ribattuto: meta', quarto, quarto, poi intero
+% con sf) e SOTTO (re, un'ottava sotto la sesta corda), e in mezzo si muove
+% la triade: re fa la - mi sol sib (sul re tenuto) due volte - re fa la.
+% E' un doppio pedale con il canto in mezzo.
+%
+%   elijahRecOttoniPedale   (predefinita) Indicazione di chi suona: tre note
+%       sole, i due re e in mezzo UNA nota dell'accordo: la - sib - sol - la,
+%       tutte sulla terza corda (tasti 2, 3, a vuoto, 2); re' sulla seconda
+%       corda al terzo tasto, re sulla quarta a vuoto (sta nel basso). Il la
+%       e il sib sono la voce superiore della triade stampata; il sol del
+%       terzo accordo e' una SCELTA: la stampa li' ripete mi sol sib, e fra
+%       queste note si prende il sol invece di ripetere il sib.
+%   elijahRecOttoniTriadi   La versione precedente: la triade intera portata
+%       sopra (la re' fa' - sib mi' sol'). Tiene le tre voci che si muovono,
+%       ma PERDE il re fermo in alto: la nota piu' acuta sale e scende.
+%
+% Chi suoni questi accordi in orchestra (ottoni, legni) dalle riduzioni per
+% pianoforte non si vede: NON verificato sulla partitura.
+elijahRecOttoniPedale = {
+    \key re \minor
+    \time 4/4
+    %1
+    <la re'>2                               <sib re'>4          <sol re'>4         |
+    %2   sforzato
+    <la re'>1                                                                      |
+}
+
+elijahRecOttoniTriadi = {
     \key re \minor
     \time 4/4
     %1   re minore, poi tutte le voci salgono di un grado (mi - sol - si bemolle
@@ -96,6 +127,12 @@ elijahRecOttoni = {
     <la re' fa'>2                           <sib mi' sol'>4     <sib mi' sol'>4    |
     %2   sforzato: di nuovo re minore
     <la re' fa'>1                                                                  |
+}
+
+% Dalla battuta 3 alla fine: uguale per le due versioni. Lette sullo spartito
+% e riscontrate da un revisore indipendente (novembre 2026). Nella stampa
+% anche alla battuta 3 il re' resta in cima (qui e' gia' la nota piu' acuta).
+elijahRecOttoniSeguito = {
     %3   si bemolle maggiore
     <fa sib re'>1                                                                  |
     %4   sul pedale di la la voce superiore scende fa - mi - re:

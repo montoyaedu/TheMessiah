@@ -78,6 +78,29 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-05 · Elijah, Introduzione: doppio pedale di re nei primi quattro accordi.**
+  Osservazione di chi suona, a memoria: prima del recitativo il re sta fermo
+  in alto e in basso e il canto si muove in mezzo. Le due riduzioni lo
+  confermano (Novello, pagina 9 del PDF; Peters, pagina 3): re' ribattuto
+  sopra, re grave sotto, e in mezzo la triade re fa la – mi sol si♭ (due
+  volte) – re fa la. **Letto** dall'assistente su entrambe le edizioni; la conferma di due lettori indipendenti (uno per edizione) è in corso e **non è ancora arrivata**.
+  Lo schizzo di prima portava la triade intera sopra il basso e **perdeva il
+  re fermo in alto**. Ora le battute 1–2 hanno due versioni a scelta
+  (`elijahRecDoppioPedale`): quella **predefinita** è la proposta di chi
+  suona, tre note sole: i due re e in mezzo la – si♭ – sol – la, tutte sulla
+  terza corda. Il sol del terzo accordo è una *scelta* fra le note stampate
+  (la stampa lì ripete mi sol si♭). L'altra versione è la triade di prima.
+  Dalla battuta 3 non è cambiato niente. **Non verificato**: mai suonata;
+  quali strumenti abbiano questi accordi in orchestra dalle riduzioni non si
+  vede (manca la partitura); la battuta 3, dove la stampa tiene ancora il re'
+  in cima, resta com'era.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Sorgente | [`brani/mendelssohn-elijah/music/recitativo.ly`](brani/mendelssohn-elijah/music/recitativo.ly) (`elijahRecOttoniPedale`, `…Triadi`, `…Seguito`) |
+  | Scelta della versione | [`brani/mendelssohn-elijah/layers/overture-voci.ly`](brani/mendelssohn-elijah/layers/overture-voci.ly) |
+  | Confronto (stampa, nuova, vecchia) | [`docs/img/elijah-introduzione-doppio-pedale.png`](docs/img/elijah-introduzione-doppio-pedale.png) |
+  | PDF generati | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) (le cinque edizioni; con intavolatura: `elijah-tab.pdf`) |
 - **2026-12-04 · Esperimento: lo stesso compito a quattro assistenti diversi.**
   Quattro «rami», ognuno sul suo branch e con un assistente diverso, hanno
   scritto voce interna e sigle delle battute 39–56 dell'Ouverture di Elijah
@@ -97,13 +120,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   semplificate dal controllo di suonabilità non sono state valutate
   musicalmente né suonate. Aggiunto lo strumento che conta i token dai registri
   degli agenti.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Rapporto | [`docs/esperimenti/2026-12-04-quattro-rami-elijah.md`](docs/esperimenti/2026-12-04-quattro-rami-elijah.md) |
-  | Branch dei rami | `esperimento/controllo`, `esperimento/ramo-b`, `esperimento/ramo-c`, `esperimento/ramo-d` |
-  | Strumento | [`strumenti/conta_token.py`](strumenti/conta_token.py) |
-  | PDF generati | nessuno su `main`; quelli di ogni ramo stanno in `pdf/mendelssohn-elijah/` del suo branch |
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del
@@ -155,15 +171,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   a mano sarebbe stata sovrascritta; da ora i file in `brani/` sono la fonte e
   si modificano direttamente (scritto anche in `CLAUDE.md`). Provati i due
   comandi su una battuta; la guida non è ancora stata seguita da una persona.
-- **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
-  Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
-  sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto
-  alle note interne a cui si riferiscono (si e re♯), non sopra e sotto
-  l'accordo. Terzo accordo: 1 al si del basso, niente sul sol, 3 al re, 4 al
-  sol acuto (prima c'erano un 3 sotto e un «4?» messo sull'accordo seguente:
-  tolto, era con ogni probabilità lo stesso 4). **Corrette su indicazione di
-  chi suona, e verificate sul ritaglio di queste due battute.** I ritagli del
-  manoscritto sono ora in grigio, senza dominanti di colore.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

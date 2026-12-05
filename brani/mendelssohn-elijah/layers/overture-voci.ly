@@ -43,6 +43,16 @@ elijahDinamiche = {
 % ---------- Introduzione: recitativo ----------
 accordiCorrenti = "elijahRecAccordi"
 
+% Battute 1-2 degli accordi: ##t = doppio pedale di re con una nota in mezzo
+% (tre note), ##f = la triade intera sopra il basso. Per cambiare, scrivere
+%   elijahRecDoppioPedale = ##f
+% nell'edizione, prima di includere brano.ly. Spiegazione in music/recitativo.ly.
+#(predefinito 'elijahRecDoppioPedale #t)
+elijahRecOttoni =
+#(if (eq? #t (ly:parser-lookup 'elijahRecDoppioPedale))
+     #{ { \elijahRecOttoniPedale \elijahRecOttoniSeguito } #}
+     #{ { \elijahRecOttoniTriadi \elijahRecOttoniSeguito } #})
+
 elijahRecNotazione = <<
   \context Voice = "elia"     { \voiceOne \colore #red \voce "elijahVoce" }
   \context Voice = "recbasso" { \voiceTwo \colore #darkgreen \voce "elijahRecBasso" }  \context Voice = "ottoni"   { \voiceFour \colore #blue \voce "elijahRecOttoni" }
