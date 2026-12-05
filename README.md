@@ -83,7 +83,7 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   in alto e in basso e il canto si muove in mezzo. Le due riduzioni lo
   confermano (Novello, pagina 9 del PDF; Peters, pagina 3): re' ribattuto
   sopra, re grave sotto, e in mezzo la triade re fa la – mi sol si♭ (due
-  volte) – re fa la. **Letto** dall'assistente su entrambe le edizioni; la conferma di due lettori indipendenti (uno per edizione) è in corso e **non è ancora arrivata**.
+  volte) – re fa la. **Letto** dall'assistente su entrambe le edizioni e poi, separatamente, da due lettori indipendenti, uno per edizione: le tre letture concordano su tutte le note delle battute 1–3.
   Lo schizzo di prima portava la triade intera sopra il basso e **perdeva il
   re fermo in alto**. Ora le battute 1–2 hanno due versioni a scelta
   (`elijahRecDoppioPedale`): quella **predefinita** è la proposta di chi

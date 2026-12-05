@@ -8,6 +8,16 @@ Lette finora, con una griglia delle altezze:
 
 - Introduzione (pagina 9): la voce di Elia, nota per nota. Dell'accompagnamento
   solo le note gravi, in parte dedotte.
+  Dicembre 2026: l'accompagnamento delle battute 1–5 è stato letto per
+  intero, nota per nota, da due lettori indipendenti, uno sulla Novello
+  (pagina 9) e uno sulla Peters (pagina 3). Concordano. Battute 1–2: re'
+  ribattuto in cima, re grave (re,) sotto, in mezzo re fa la – re mi sol si♭
+  (due volte) – re fa la. Battuta 3: si♭, re fa si♭ con il re' ancora in cima
+  (il re grave non c'è più). Battuta 4: sul la grave tenuto, la re' fa' –
+  sol la do♯' mi' – fa la re' – re fa sol♯ si. Battuta 5: l'accordo tenuto,
+  poi mi la do♯' con la corona. Incerto nella battuta 4 se l'arco fra primo e
+  secondo tempo sia legatura di valore; nella Peters la scansione delle
+  battute 1 e 4–5 è impastata (fiducia media).
 - Overture (pagina 10): il motivo la–si♭ del basso all'inizio, soggetto,
   coda e risposta, il controsoggetto, il basso sotto la coda (battute 4–5),
   le battute 8 e 9; la voce superiore delle battute 10–20; la voce di mezzo

@@ -91,7 +91,9 @@ elijahRecBasso = {
 %
 % BATTUTE 1-2: DUE VERSIONI, a scelta (opzione elijahRecDoppioPedale, vedi
 % layers/overture-voci.ly). Che cosa dice la stampa (Novello, pagina 9 del
-% PDF, e Peters, pagina 3; lette nel dicembre 2026, vedi fonti/README.md):
+% PDF, e Peters, pagina 3; lette nel dicembre 2026 dall'assistente e poi, a
+% parte, da due lettori indipendenti, uno per edizione: concordano; vedi
+% fonti/README.md):
 % il re sta fermo SOPRA (re', ribattuto: meta', quarto, quarto, poi intero
 % con sf) e SOTTO (re, un'ottava sotto la sesta corda), e in mezzo si muove
 % la triade: re fa la - mi sol sib (sul re tenuto) due volte - re fa la.
@@ -107,6 +109,11 @@ elijahRecBasso = {
 %   elijahRecOttoniTriadi   La versione precedente: la triade intera portata
 %       sopra (la re' fa' - sib mi' sol'). Tiene le tre voci che si muovono,
 %       ma PERDE il re fermo in alto: la nota piu' acuta sale e scende.
+%
+% DA RIVEDERE (stesso tipo di osservazione, non ancora applicata): alla
+% battuta 5 la stampa ha il do diesis in cima (mi la dod'), come arrivo della
+% linea fa - mi - re - do diesis; qui sotto l'accordo e' <la dod' mi'>, con
+% il mi in cima.
 %
 % Chi suoni questi accordi in orchestra (ottoni, legni) dalle riduzioni per
 % pianoforte non si vede: NON verificato sulla partitura.
