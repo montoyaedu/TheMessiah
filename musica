@@ -8,6 +8,7 @@
 #   ./musica prova A23                # ... la 23 dell'Allegro
 #   ./musica pubblica                 # ricompila tutto e aggiorna i PDF in pdf/
 #   ./musica confronto                # rigenera i tre PDF di confronto col manoscritto
+#   ./musica make urti             # conta dove pause e travature toccano un'altra voce
 #   ./musica make build/mendelssohn-elijah/elijah.pdf      # un comando qualsiasi
 #   ./musica shell                    # una riga di comando dentro il contenitore
 #   ./musica diagnosi                 # se qualcosa non va: che cosa vede il contenitore

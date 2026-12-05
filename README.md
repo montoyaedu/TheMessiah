@@ -78,6 +78,62 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-05 · Pause e travature, secondo passo: che cosa hanno trovato i lettori.**
+  Sei lettori indipendenti hanno confrontato pagina per pagina, prima e dopo,
+  otto edizioni (Elijah; Messiah: Overture classica, bozza dal manoscritto,
+  Allegro in bozza e a voci separate, Comfort ye; Moldava a due voci; Vivaldi).
+  **Che cosa hanno trovato nella prima versione.** Miglioramenti veri (Elijah,
+  Introduzione batt. 1 e Overture batt. 41 e 59; Overture classica batt. 37–38;
+  Moldava batt. 23, 26, 44; Vivaldi batt. 30–33), ma anche tre difetti:
+  (a) i gambi allungati portavano alcune travature **sopra** tagli
+  addizionali, legature e diteggiature (Elijah batt. 34 e 58; bozza dal
+  manoscritto batt. 14 e Allegro batt. 9–10; Vivaldi batt. 3 e 42);
+  (b) pause già fuori dal rigo allontanate ancora (Comfort ye batt. 11,
+  Allegro batt. 17, bozza batt. 42–46); (c) la pausa di battuta intera di
+  Elijah, Introduzione batt. 6, scesa di due spazi e rimasta **senza
+  trattino**. E i casi peggiori non erano stati toccati: pause stampate
+  **sopra** le note in Elijah, Overture batt. 13 e in Vivaldi batt. 31, 34, 37.
+  **Che cosa è cambiato** (`lib/opzioni.ly`): **(1)** quelle pause erano
+  «fuse» — due voci che tacciono insieme e che LilyPond stampa come una pausa
+  sola al centro del rigo, anche se lì c'è la nota di una terza voce — e la
+  regola le saltava: ora la pausa fusa si sposta tutta insieme verso il primo
+  posto libero, prima in giù e poi in su; **(2)** tolti i gambi allungati e la
+  distanza maggiore fra pause di voci diverse: restano la regola sulle pause e
+  la travatura tenuta un po' più lontana dalle note delle altre voci;
+  **(3)** soglia verticale a 0,9 spazi invece di 1 (la pausa della batt. 6
+  scende di uno spazio, non di due) e trattino della pausa di battuta intera
+  ridisegnato sempre (verificato a 600 dpi su Elijah, Introduzione batt. 1 e
+  6); **(4)** per non decidere a occhio c'è un nuovo strumento, `make urti`
+  ([`strumenti/conta_urti.py`](strumenti/conta_urti.py),
+  [`strumenti/urti.ly`](strumenti/urti.ly)): a impaginazione fatta conta i
+  punti in cui pause e travature toccano o sfiorano segni di un'altra voce e
+  dice in che battuta. Otto regolazioni sono state confrontate con quei
+  numeri. Su sette edizioni, **prima → dopo**: pause stampate sopra un altro
+  segno 5 → 0; pause a meno di mezzo spazio da un altro segno 7 → 0;
+  travature a ridosso di una testa 20 → 5; a ridosso di un taglio addizionale
+  39 → 29; travatura contro travatura 34 → 34; pause a più di quattro spazi
+  dal rigo 18 → 23. È un conto meccanico: dice dove guardare, non se la
+  pagina si legge bene.
+  **Verificato**: le 36 edizioni ricompilano senza errori, con lo stesso
+  numero di pagine di prima dell'intervento e gli stessi avvertimenti di
+  allora (due legature non chiuse e una pagina compressa di 0,2 spazi nella
+  bozza dal manoscritto); `make verifica` e `make prova BATTUTA=G4` passano.
+  Un **secondo controllo** dei sei lettori su questa versione è **in corso** e non è ancora arrivato.
+  **Resta stretto / non verificato**: dove due voci hanno i gambi dalla stessa
+  parte le travature continuano a sfiorarsi (34 punti, per esempio Elijah
+  batt. 30, 36, 58, 68, 71; Allegro batt. 17–18, 20, 28, 36; Vivaldi batt.
+  24–26): lì il rimedio è nella scrittura delle voci, non nelle distanze.
+  Cinque pause sono finite a più di quattro spazi dal rigo per trovare posto
+  (Elijah batt. 5, 13 e 59; Vivaldi batt. 18 e 34): si leggono, ma stanno
+  lontane dalla loro voce. Non so ancora quali battute avesse in mente chi
+  suona. I PDF di confronto in `docs/revisione/` non sono stati rigenerati.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
+  | Conto degli urti | `make urti` · [`strumenti/conta_urti.py`](strumenti/conta_urti.py) |
+  | Prima e dopo (tre esempi) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
+  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
 - **2026-12-05 · Più aria attorno alle pause e alle travature (tutte le partiture).**
   Segnalazione di chi suona: le pause e alcune travature stanno troppo vicine
   alle note e alle righe e si leggono male. Nella libreria comune
@@ -101,18 +157,12 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   regola si spegne rigo per rigo (`\remove #segna-voci`).
   **Verificato**: le 36 edizioni ricompilano senza errori, con lo stesso
   numero di pagine di prima e nessun avvertimento nuovo; `make verifica` e
-  `make prova BATTUTA=G4` passano. Il controllo visivo pagina per pagina da parte di lettori indipendenti (prima e dopo, sei gruppi di pagine) è **in corso** e non è ancora arrivato.
+  `make prova BATTUTA=G4` passano. Il controllo visivo dei lettori indipendenti è arrivato dopo e ha fatto correggere questa versione (tolti i punti 2 e, per i gambi, 3): vedi la voce qui sopra.
   **Non verificato**: non so quali battute avesse in mente chi suona;
   l'effetto generale è moderato, e dove tre voci si incrociano dentro il rigo
   (per esempio Messiah, bozza dal manoscritto, battute 17–18) la pagina resta
   fitta perché lì sono le note stesse a toccarsi. I PDF di confronto in
   `docs/revisione/` non sono stati rigenerati.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
-  | Prima e dopo (Elijah) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
-  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
 - **2026-12-05 · Elijah, Introduzione: doppio pedale di re nei primi quattro accordi.**
   Osservazione di chi suona, a memoria: prima del recitativo il re sta fermo
   in alto e in basso e il canto si muove in mezzo. Le due riduzioni lo
@@ -184,10 +234,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   diceva ancora che il manoscritto era inciso solo in parte: aggiornato. (3) Il
   README in inglese è riallineato a questo (tradotto dall'assistente, non
   riletto da un madrelingua).
-- **2026-12-02 · README: il manuale in alto.** Il riassunto in cinque passi di
-  come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
-  testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida
-  completa. *Solo testo.*
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

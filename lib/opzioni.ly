@@ -247,35 +247,44 @@ seIntavolatura =
 % Aria attorno a pause e travature. Con piu' voci sullo stesso rigo LilyPond
 % lascia le pause a ridosso di note, gambi e travature delle altre voci, e le
 % travature vicine alle teste: si legge male. Qui:
-%  1. i gambi uniti da una travatura sono un po' piu' lunghi (la travatura sta
-%     piu' lontana dalle teste) e la travatura tiene un po' piu' distanza dalle
-%     note delle altre voci;
-%  2. due pause di voci diverse sullo stesso tempo stanno piu' lontane fra loro;
-%  3. ogni pausa (anche quella di battuta intera) che cade troppo vicino a una
+%  1. la travatura tiene un po' piu' distanza dalle note delle altre voci
+%     (Beam.details.collision-padding);
+%  2. ogni pausa (anche quella di battuta intera) che cade troppo vicino a una
 %     testa, un'alterazione, un punto, un gambo, una codetta o una travatura di
 %     un'ALTRA voce viene spostata di spazi interi dalla parte della propria
 %     voce (in su le voci con i gambi in su, in giu' le altre) finche' ha aria
 %     tutt'intorno; al massimo di aria-pause-salto spazi, altrimenti resta
 %     dov'e'. "Troppo vicino" vuol dire: a meno di aria-pause-x in orizzontale
 %     (aria-pausa-intera-x per la pausa di battuta intera, che sta in mezzo
-%     alla battuta) e di aria-pause-y in verticale, in spazi di rigo.
+%     alla battuta) e di aria-pause-y in verticale, in spazi di rigo;
+%  3. le pause che Merge_rests_engraver fonde in una sola (piu' voci che
+%     tacciono insieme) restano al centro del rigo anche quando li' c'e' una
+%     nota di un'altra voce: la pausa fusa si sposta tutta insieme, prima in
+%     giu' e poi in su, verso il primo posto libero. Una pausa stampata proprio
+%     SOPRA un altro segno puo' allontanarsi fino a aria-pause-salto-urto spazi.
 % Non si toccano: le pause a cui e' stata data un'altezza a mano (re'4\rest),
-% quelle fuse fra due voci (Merge_rests_engraver), le pause di piu' battute, e
-% le pause rispetto alle note della PROPRIA voce (a quelle pensa gia' LilyPond).
+% le pause di piu' battute, e le pause rispetto alle note della PROPRIA voce
+% (a quelle pensa gia' LilyPond).
 % Limite noto: lo spostamento avviene dopo che LilyPond ha diviso la musica in
 % righi e pagine; se molte pause escono dal rigo una pagina puo' risultare
 % piu' piena del previsto ("compressing over-full page" in compilazione).
 % Per cambiare le distanze, dopo aver incluso questo file:
 %   #(set! aria-pause-y 0.6)
 % Per tornare alle pause di LilyPond:  \remove #segna-voci  nel rigo.
+% Per contare gli urti rimasti:  python3 strumenti/conta_urti.py
 % Valori provati e scartati (dicembre 2026): togliere l'accorciamento dei
 % gambi "forzati" (stem-shorten, beamed-stem-shorten a zero) allunga i sistemi
 % e costa una pagina alla Moldava; collision-padding della travatura a 0.9
-% spinge sotto il rigo le travature interne del concerto di Vivaldi.
+% spinge sotto il rigo le travature interne del concerto di Vivaldi; i gambi
+% con travatura piu' lunghi (Stem.details.beamed-lengths 3.6 3.9 4.2) tolgono
+% pochi urti in piu' e ne creano altri (travature su tagli addizionali e su
+% legature); RestCollision.minimum-distance piu' grande allontana ancora pause
+% che erano gia' fuori dal rigo.
 #(define aria-pause-x 1.2)
 #(define aria-pausa-intera-x 2.0)
-#(define aria-pause-y 1.0)
+#(define aria-pause-y 0.9)
 #(define aria-pause-salto 4)
+#(define aria-pause-salto-urto 6)
 
 #(define voce-di (make-weak-key-hash-table))
 #(define memo-colonne (make-weak-key-hash-table))
@@ -383,6 +392,28 @@ seIntavolatura =
             X))
          (ly:grob::vertical-skylines-from-stencil grob))))
 
+% Pausa a cui chi scrive ha dato un'altezza (re'4\rest): non si tocca.
+#(define (pausa-intonata? grob)
+   (let ((ev (event-cause grob)))
+     (and ev (ly:pitch? (ly:event-property ev 'pitch)))))
+
+% Le voci delle pause fuse con questa da Merge_rests_engraver (stesso tempo,
+% stesso posto al centro del rigo), compresa la propria. Una sola voce vuol
+% dire che il posto fisso l'ha dato qualcun altro, a mano.
+#(define (voci-fuse grob sistema voce)
+   (let ((col (ly:item-get-column grob)))
+     (cons voce
+           (filter-map
+            (lambda (nc)
+              (let ((r (ly:grob-object nc 'rest)))
+                (and (ly:grob? r)
+                     (not (eq? r grob))
+                     (eq? (ly:item-get-column r) col)
+                     (number? (ly:grob-property r 'staff-position))
+                     (not (pausa-intonata? r))
+                     (hashq-ref voce-di nc #f))))
+            (colonne-del-sistema sistema)))))
+
 #(define (allontana-pausa grob)
    (let* ((voce (or (hashq-ref voce-di grob #f)
                     ;; una pausa di battuta intera, dopo la divisione in righi,
@@ -391,6 +422,8 @@ seIntavolatura =
           (sistema (ly:grob-system grob))
           (rigo (rigo-di grob))
           (intera (grob::has-interface grob 'multi-measure-rest-interface))
+          (posto-fisso (and (not intera)
+                            (number? (ly:grob-property grob 'staff-position))))
           ;; il disegno della pausa di battuta intera decide la riga aggiuntiva
           ;; guardando dove sta: lo si tiene da parte per rifarlo dopo lo
           ;; spostamento
@@ -398,42 +431,59 @@ seIntavolatura =
      (if (and voce (ly:grob? sistema) (ly:grob? rigo)
               (if intera
                   (eqv? 1 (ly:grob-property grob 'measure-count 1))
-                  (not (number? (ly:grob-property grob 'staff-position)))))
+                  (not (pausa-intonata? grob))))
          (let* ((ss (ly:staff-symbol-staff-space grob))
                 (px (* ss (if intera aria-pausa-intera-x aria-pause-x)))
                 (py (* ss aria-pause-y))
                 (xr (ly:grob-extent grob sistema X))
-                (yr (ly:grob-extent grob rigo Y)))
-           (if (and (intervallo-buono? xr) (intervallo-buono? yr))
+                (yr (ly:grob-extent grob rigo Y))
+                ;; pause fuse: contano come una sola, che non appartiene a
+                ;; nessuna delle voci che tacciono insieme
+                (escluse (if posto-fisso (voci-fuse grob sistema voce) (list voce)))
+                (fusa (and posto-fisso (pair? (cdr escluse)))))
+           (if (and (intervallo-buono? xr) (intervallo-buono? yr)
+                    (or (not posto-fisso) fusa))
                (let* ((xa (- (car xr) px))
                       (xb (+ (cdr xr) px))
                       (d (ly:grob-property grob 'direction))
-                      (dir (if (number? d) d 0))
+                      (dir (if (and (number? d) (not fusa)) d 0))
                       (ostacoli
                        (append-map
                         (lambda (nc)
                           (if (and (eq? (rigo-di nc) rigo)
-                                   (or intera (not (eq? (hashq-ref voce-di nc #f) voce))))
+                                   (or intera
+                                       (not (memq (hashq-ref voce-di nc #f) escluse))))
                               (altezze-colonna nc sistema rigo xa xb)
                               '()))
                         (colonne-del-sistema sistema)))
-                      (libero? (lambda (dy)
-                                 (not (any (lambda (o)
-                                             (and (< (car o) (+ (cdr yr) dy py))
-                                                  (> (cdr o) (- (+ (car yr) dy) py))))
-                                           ostacoli)))))
+                      (tocca? (lambda (dy margine)
+                                (any (lambda (o)
+                                       (and (< (car o) (+ (cdr yr) dy margine))
+                                            (> (cdr o) (- (+ (car yr) dy) margine))))
+                                     ostacoli)))
+                      (libero? (lambda (dy) (not (tocca? dy py))))
+                      ;; una pausa stampata SOPRA un altro segno puo' andare
+                      ;; piu' lontano di una che gli sta solo vicina
+                      (salto (if (tocca? 0 0) aria-pause-salto-urto aria-pause-salto)))
                  (if (not (libero? 0))
                      (let cerca ((k 1))
-                       (if (<= k aria-pause-salto)
+                       (if (<= k salto)
                            (let* ((prove (cond ((> dir 0) (list (* k ss)))
                                                ((< dir 0) (list (* -1 k ss)))
-                                               (else (list (* k ss) (* -1 k ss)))))
+                                               (else (list (* -1 k ss) (* k ss)))))
                                   (ok (find libero? prove)))
                              (if ok
                                  (begin
                                    (ly:grob-translate-axis! grob ok Y)
-                                   (if (and intera (procedure? disegno))
-                                       (ly:grob-set-property! grob 'stencil disegno))
+                                   ;; la riga aggiuntiva va ridisegnata: se il
+                                   ;; disegno era gia' stato calcolato (qualcuno
+                                   ;; l'ha misurato prima di noi) si rifa' da capo
+                                   (if intera
+                                       (cond ((procedure? disegno)
+                                              (ly:grob-set-property! grob 'stencil disegno))
+                                             ((ly:stencil? disegno)
+                                              (ly:grob-set-property! grob 'stencil
+                                                                     ly:multi-measure-rest::print))))
                                    ;; i segni messi sopra e sotto il rigo (tempo,
                                    ;; dinamiche, parole) devono girare al largo
                                    ;; anche dalla pausa spostata
@@ -444,7 +494,6 @@ seIntavolatura =
 \layout {
   \context {
     \Score
-    \override Stem.details.beamed-lengths = #'(3.6 3.9 4.2)
     \override Beam.details.collision-padding = #0.5
     \override Rest.after-line-breaking = #allontana-pausa
     \override MultiMeasureRest.after-line-breaking = #allontana-pausa
@@ -452,7 +501,6 @@ seIntavolatura =
   \context {
     \Staff
     \consists #segna-voci
-    \override RestCollision.minimum-distance = #1.25
   }
 }
 

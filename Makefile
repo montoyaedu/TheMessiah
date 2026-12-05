@@ -73,7 +73,13 @@ verifica:
 	  | grep -E "error|errore|nessuna nota|barcheck|bar check" \
 	  || echo "nessun errore: le battute tornano e ogni segno ha la sua nota"
 
+# make urti  -> conta i punti in cui pause e travature toccano o sfiorano segni di
+#               un'altra voce (un'edizione per brano; e' un conto meccanico, dice dove guardare)
+# make urti EDIZIONE=brani/vivaldi-rv93/editions/rv93-primo-chitarra.ly -> una sola, con l'elenco
+urti:
+	python3 strumenti/conta_urti.py $(if $(EDIZIONE),--dove $(EDIZIONE))
+
 clean:
 	rm -rf build
 
-.PHONY: all png svg stampa pubblica prova verifica clean
+.PHONY: all png svg stampa pubblica prova verifica urti clean

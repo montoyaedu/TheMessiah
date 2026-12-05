@@ -3,6 +3,10 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-02 · README: il manuale in alto.** Il riassunto in cinque passi di
+  come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
+  testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida
+  completa. *Solo testo.*
 - **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
   guida passo passo (trovare la riga, come si legge, provare, dichiarare la
   fonte, farsi una diteggiatura propria) e due comandi: `make prova
