@@ -254,9 +254,14 @@ seIntavolatura =
 %     un'ALTRA voce viene spostata di spazi interi dalla parte della propria
 %     voce (in su le voci con i gambi in su, in giu' le altre) finche' ha aria
 %     tutt'intorno; al massimo di aria-pause-salto spazi, altrimenti resta
-%     dov'e'. "Troppo vicino" vuol dire: a meno di aria-pause-x in orizzontale
-%     (aria-pausa-intera-x per la pausa di battuta intera, che sta in mezzo
-%     alla battuta) e di aria-pause-y in verticale, in spazi di rigo;
+%     dov'e'. "Troppo vicino" vuol dire, in spazi di rigo: a meno di
+%     aria-pause-x in orizzontale (aria-pausa-intera-x per la pausa di battuta
+%     intera, che sta in mezzo alla battuta) e di aria-pause-y in verticale da
+%     una testa, un'alterazione o un punto; a meno di aria-pause-gambi-x e
+%     aria-pause-gambi-y da un gambo, una codetta o una travatura. Il margine
+%     dai gambi e' piu' stretto apposta: con lo stesso margine delle teste le
+%     pause gia' fuori dal rigo, sotto una travatura, venivano spinte ancora
+%     piu' lontano dalla loro voce senza che ce ne fosse bisogno;
 %  3. le pause che Merge_rests_engraver fonde in una sola (piu' voci che
 %     tacciono insieme) restano al centro del rigo anche quando li' c'e' una
 %     nota di un'altra voce: la pausa fusa si sposta tutta insieme, prima in
@@ -280,9 +285,15 @@ seIntavolatura =
 % pochi urti in piu' e ne creano altri (travature su tagli addizionali e su
 % legature); RestCollision.minimum-distance piu' grande allontana ancora pause
 % che erano gia' fuori dal rigo.
+% Per la travatura sono state confrontate con "make urti" le distanze 0.35
+% (quella di LilyPond), 0.42, 0.46 e 0.5: 0.5 dimezza le travature a meno di
+% mezzo spazio da una testa di un'altra voce, ma nel concerto di Vivaldi
+% avvicina le travature della voce interna a quelle del basso.
 #(define aria-pause-x 1.2)
 #(define aria-pausa-intera-x 2.0)
 #(define aria-pause-y 0.9)
+#(define aria-pause-gambi-x 0.5)
+#(define aria-pause-gambi-y 0.5)
 #(define aria-pause-salto 4)
 #(define aria-pause-salto-urto 6)
 
@@ -347,9 +358,10 @@ seIntavolatura =
                        (+ (car ey) (* sale u1) spess))))
          '())))
 
-#(define (altezze-colonna nc sistema rigo xa xb)
+#(define* (altezze-colonna nc sistema rigo xa xb #:optional (quali 'tutto))
    ;; intervalli verticali (rispetto al rigo) delle parti della colonna di
-   ;; note che stanno, in orizzontale, fra xa e xb
+   ;; note che stanno, in orizzontale, fra xa e xb. quali: 'teste (teste,
+   ;; alterazioni, punti), 'gambi (gambo, codetta, travatura) o 'tutto
    (let* ((teste (ly:grob-object nc 'note-heads))
           (gambo (ly:grob-object nc 'stem))
           (pezzi (if (ly:grob-array? teste) (ly:grob-array->list teste) '())))
@@ -372,8 +384,11 @@ seIntavolatura =
                  (and (intervallo-buono? ex) (< (car ex) xb) (> (cdr ex) xa)
                       (let ((ey (ly:grob-extent g rigo Y)))
                         (and (intervallo-buono? ey) ey)))))
-             (append pezzi extra del-gambo))
-            (if (ly:grob? trave) (altezze-travatura trave sistema rigo xa xb) '()))))))
+             (append (if (eq? quali 'gambi) '() (append pezzi extra))
+                     (if (eq? quali 'teste) '() del-gambo)))
+            (if (and (ly:grob? trave) (not (eq? quali 'teste)))
+                (altezze-travatura trave sistema rigo xa xb)
+                '()))))))
 
 % Sagoma di una pausa spostata, con un margine attorno: senza, i segni fuori
 % dal rigo (per esempio l'indicazione di tempo) si appoggiano alla sua riga
@@ -435,6 +450,8 @@ seIntavolatura =
          (let* ((ss (ly:staff-symbol-staff-space grob))
                 (px (* ss (if intera aria-pausa-intera-x aria-pause-x)))
                 (py (* ss aria-pause-y))
+                (pxg (* ss aria-pause-gambi-x))
+                (pyg (* ss aria-pause-gambi-y))
                 (xr (ly:grob-extent grob sistema X))
                 (yr (ly:grob-extent grob rigo Y))
                 ;; pause fuse: contano come una sola, che non appartiene a
@@ -443,28 +460,37 @@ seIntavolatura =
                 (fusa (and posto-fisso (pair? (cdr escluse)))))
            (if (and (intervallo-buono? xr) (intervallo-buono? yr)
                     (or (not posto-fisso) fusa))
-               (let* ((xa (- (car xr) px))
-                      (xb (+ (cdr xr) px))
-                      (d (ly:grob-property grob 'direction))
+               (let* ((d (ly:grob-property grob 'direction))
                       (dir (if (and (number? d) (not fusa)) d 0))
-                      (ostacoli
-                       (append-map
-                        (lambda (nc)
-                          (if (and (eq? (rigo-di nc) rigo)
-                                   (or intera
-                                       (not (memq (hashq-ref voce-di nc #f) escluse))))
-                              (altezze-colonna nc sistema rigo xa xb)
-                              '()))
-                        (colonne-del-sistema sistema)))
-                      (tocca? (lambda (dy margine)
-                                (any (lambda (o)
-                                       (and (< (car o) (+ (cdr yr) dy margine))
-                                            (> (cdr o) (- (+ (car yr) dy) margine))))
-                                     ostacoli)))
-                      (libero? (lambda (dy) (not (tocca? dy py))))
+                      (raccogli
+                       (lambda (margine quali)
+                         (append-map
+                          (lambda (nc)
+                            (if (and (eq? (rigo-di nc) rigo)
+                                     (or intera
+                                         (not (memq (hashq-ref voce-di nc #f) escluse))))
+                                (altezze-colonna nc sistema rigo
+                                                 (- (car xr) margine) (+ (cdr xr) margine)
+                                                 quali)
+                                '()))
+                          (colonne-del-sistema sistema))))
+                      ;; teste, alterazioni e punti vogliono piu' aria di gambi,
+                      ;; codette e travature: una pausa gia' fuori dal rigo,
+                      ;; a un passo da una travatura, si legge bene dov'e'
+                      (teste (raccogli px 'teste))
+                      (gambi (raccogli pxg 'gambi))
+                      (vicino? (lambda (lista dy margine)
+                                 (any (lambda (o)
+                                        (and (< (car o) (+ (cdr yr) dy margine))
+                                             (> (cdr o) (- (+ (car yr) dy) margine))))
+                                      lista)))
+                      (libero? (lambda (dy)
+                                 (not (or (vicino? teste dy py) (vicino? gambi dy pyg)))))
                       ;; una pausa stampata SOPRA un altro segno puo' andare
                       ;; piu' lontano di una che gli sta solo vicina
-                      (salto (if (tocca? 0 0) aria-pause-salto-urto aria-pause-salto)))
+                      (salto (if (or (vicino? teste 0 0) (vicino? gambi 0 0))
+                                 aria-pause-salto-urto
+                                 aria-pause-salto)))
                  (if (not (libero? 0))
                      (let cerca ((k 1))
                        (if (<= k salto)

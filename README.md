@@ -78,6 +78,63 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-05 · Pause e travature, terzo passo: secondo controllo dei lettori, margini distinti.**
+  I sei lettori hanno ricontrollato pagina per pagina la versione del secondo
+  passo. **Esito**: tutti e sei i gruppi la giudicano migliore dello stato
+  originale (spesso «di poco»); le pause stampate sopra le note sono risolte
+  (Elijah, Overture batt. 13; Vivaldi batt. 31, 34, 37) e i peggioramenti
+  della prima versione sono rientrati. **Ma** hanno trovato tre cose:
+  (a) una quindicina di pause che stavano già fuori dal rigo e non toccavano
+  nulla erano state spinte un altro spazio più lontano dalla loro voce
+  (il caso più brutto: Comfort ye batt. 11, finita in mezzo al testo; poi
+  Elijah, Overture batt. 4, 5, 9, 10, 13, 57, 59, 73 e Vivaldi batt. 18, 19,
+  34); (b) la pausa di battuta intera di Elijah, Introduzione batt. 6, ancora
+  senza trattino (era già stata corretta nel frattempo, vedi sotto);
+  (c) nel Vivaldi le travature della voce interna sono più vicine a quelle
+  del basso (batt. 1–2, 11, 41–42, 49–50: il bianco scende da 0,85 a 0,55
+  spazi), anche se nelle stesse battute i tagli addizionali del la basso sono
+  tornati visibili.
+  **Che cosa è cambiato** (`lib/opzioni.ly`): **(1)** due margini invece di
+  uno: la pausa si sposta se è a meno di 0,9 spazi (1,2 in orizzontale) da una
+  testa, un'alterazione o un punto di un'altra voce, ma solo a meno di 0,5 da
+  un gambo, una codetta o una travatura; così le pause di (a) restano dov'erano;
+  **(2)** il trattino della pausa di battuta intera spostata viene sempre
+  ridisegnato (letto a 600 dpi: Elijah, Introduzione batt. 1 e 6);
+  **(3)** per le travature ho confrontato quattro distanze (0,35 di LilyPond,
+  0,42, 0,46, 0,5) e ho tenuto 0,5: dimezza le travature a meno di mezzo
+  spazio da una testa di un'altra voce (97 → 43) e libera dieci tagli
+  addizionali, al prezzo di sei coppie di travature «affiancate» in più,
+  quasi tutte nel Vivaldi — è il difetto (c), che resta;
+  **(4)** lo strumento `make urti` ora dice la battuta, conta anche le
+  travature affiancate (fra 0,25 e 0,7 spazi), accetta un'altra soglia
+  (`--soglia=0.45`) e non perde più righe (i messaggi di LilyPond gliele
+  spezzavano).
+  **Numeri definitivi** su sette edizioni, prima → dopo: pause stampate sopra
+  un altro segno 5 → 0; pause a meno di mezzo spazio 7 → 0; travature a
+  ridosso di una testa 20 → 5; a ridosso di un taglio addizionale 39 → 29;
+  travatura contro travatura 34 → 34; travature affiancate 22 → 28; pause a
+  più di quattro spazi dal rigo 18 → 18. Su 310 pause la regola ne sposta 25
+  (di cui due di battuta intera); le 15 di (a) sono tornate esattamente al
+  posto di prima (confronto meccanico della posizione di ogni pausa nelle tre
+  versioni). È sempre un conto meccanico: dice dove guardare.
+  **Verificato**: le 36 edizioni ricompilano senza errori, con lo stesso
+  numero di pagine e gli stessi avvertimenti di prima dell'intervento;
+  `make verifica` e `make prova BATTUTA=G4` passano. Una **verifica finale** di tre lettori indipendenti su questa versione (ogni pausa spostata, ogni pausa tornata al suo posto, i trattini, e che nulla sia peggio di prima) è **in corso** e non è ancora arrivata.
+  **Resta stretto / non verificato**: le travature di due voci con i gambi
+  dalla stessa parte (34 punti a contatto, 28 affiancate: Elijah batt. 30, 36,
+  58, 59, 68, 71; Allegro batt. 17–18, 20, 28, 36; Vivaldi batt. 1–2, 11,
+  24–26, 41–42, 49–50): lì il rimedio è nella scrittura delle voci, non nelle
+  distanze. Tre spostamenti sono stati giudicati dubbi, di poco conto (Elijah,
+  Overture batt. 18; bozza dal manoscritto batt. 49; Comfort ye batt. 12).
+  Non so ancora quali battute avesse in mente chi suona. I PDF di confronto in
+  `docs/revisione/` non sono stati rigenerati.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
+  | Conto degli urti | `make urti` · [`strumenti/conta_urti.py`](strumenti/conta_urti.py) · [`strumenti/urti.ly`](strumenti/urti.ly) |
+  | Prima e dopo (tre esempi) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
+  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
 - **2026-12-05 · Pause e travature, secondo passo: che cosa hanno trovato i lettori.**
   Sei lettori indipendenti hanno confrontato pagina per pagina, prima e dopo,
   otto edizioni (Elijah; Messiah: Overture classica, bozza dal manoscritto,
@@ -118,7 +175,7 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   numero di pagine di prima dell'intervento e gli stessi avvertimenti di
   allora (due legature non chiuse e una pagina compressa di 0,2 spazi nella
   bozza dal manoscritto); `make verifica` e `make prova BATTUTA=G4` passano.
-  Un **secondo controllo** dei sei lettori su questa versione è **in corso** e non è ancora arrivato.
+  Il **secondo controllo** dei sei lettori su questa versione è arrivato dopo e ha portato a un altro ritocco: vedi la voce qui sopra, che ha anche i numeri definitivi.
   **Resta stretto / non verificato**: dove due voci hanno i gambi dalla stessa
   parte le travature continuano a sfiorarsi (34 punti, per esempio Elijah
   batt. 30, 36, 58, 68, 71; Allegro batt. 17–18, 20, 28, 36; Vivaldi batt.
@@ -127,13 +184,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   (Elijah batt. 5, 13 e 59; Vivaldi batt. 18 e 34): si leggono, ma stanno
   lontane dalla loro voce. Non so ancora quali battute avesse in mente chi
   suona. I PDF di confronto in `docs/revisione/` non sono stati rigenerati.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
-  | Conto degli urti | `make urti` · [`strumenti/conta_urti.py`](strumenti/conta_urti.py) |
-  | Prima e dopo (tre esempi) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
-  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
 - **2026-12-05 · Più aria attorno alle pause e alle travature (tutte le partiture).**
   Segnalazione di chi suona: le pause e alcune travature stanno troppo vicine
   alle note e alle righe e si leggono male. Nella libreria comune
@@ -224,16 +274,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   a cinque volte. **Non verificato**: dove lavora l'assistente Docker non gira;
   resta da rifare la prova sul Mac. Aggiunta alla guida una sezione sui
   problemi di costruzione.
-- **2026-12-02 · Docker, avviso sullo stato, README in inglese.** (1) Un
-  contenitore Docker con tutto l'ambiente (LilyPond 2.24, make, Python, poppler)
-  e lo script `./musica` per usarlo da fuori: `./musica prova G4`, `./musica`,
-  `./musica pubblica`. **Non provato**: dove lavora l'assistente Docker non
-  gira, quindi né l'immagine né lo script sono mai stati eseguiti; è
-  controllata solo la sintassi dello script, e l'elenco dei pacchetti ricalca
-  l'ambiente in cui tutto funziona. Va provato su un Mac. (2) L'avviso in testa
-  diceva ancora che il manoscritto era inciso solo in parte: aggiornato. (3) Il
-  README in inglese è riallineato a questo (tradotto dall'assistente, non
-  riletto da un madrelingua).
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

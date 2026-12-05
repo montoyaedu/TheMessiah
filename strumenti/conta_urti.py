@@ -11,6 +11,7 @@ Uso:
   python3 strumenti/conta_urti.py brani/x/editions/y.ly [...]
   python3 strumenti/conta_urti.py --dove brani/x/editions/y.ly   # elenca i punti
   python3 strumenti/conta_urti.py --json ...
+  python3 strumenti/conta_urti.py --soglia=0.45 ...   # soglia piu' larga (di norma 0.25)
 
 «quando» è la battuta e la distanza dal suo inizio in semibrevi: b.31+3/4 è
 il quarto tempo della battuta 31 in 4/4. Se un'edizione contiene più brani
@@ -25,7 +26,7 @@ import sys
 import tempfile
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TIPI = ["trave-testa", "trave-taglio", "trave-trave",
+TIPI = ["trave-testa", "trave-taglio", "trave-trave", "trave-accanto",
         "pausa-sopra", "pausa-vicina", "pausa-lontana"]
 PREDEFINITE = [
     "brani/mendelssohn-elijah/editions/elijah.ly",
@@ -47,7 +48,9 @@ def conta(edizione):
              "-I", RADICE, "-o", os.path.join(d, "x"),
              os.path.join(RADICE, edizione)],
             capture_output=True, text=True)
-        urti = re.findall(r"(?m)^URTO (\S+) quando=(\S+)", r.stderr)
+        # senza ancora a inizio riga: LilyPond scrive i suoi messaggi di
+        # avanzamento senza andare a capo, e la prima riga dopo ci finisce attaccata
+        urti = re.findall(r"URTO (\S+) quando=(\S+)", r.stderr)
         pagine = None
         pdf = os.path.join(d, "x.pdf")
         if os.path.exists(pdf):
@@ -62,6 +65,9 @@ def main():
     arg = sys.argv[1:]
     dove = "--dove" in arg
     come_json = "--json" in arg
+    for a in arg:
+        if a.startswith("--soglia="):
+            os.environ["URTI_SOGLIA"] = a.split("=", 1)[1]
     edizioni = [a for a in arg if not a.startswith("--")] or PREDEFINITE
     righe = []
     for e in edizioni:

@@ -3,6 +3,16 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-02 · Docker, avviso sullo stato, README in inglese.** (1) Un
+  contenitore Docker con tutto l'ambiente (LilyPond 2.24, make, Python, poppler)
+  e lo script `./musica` per usarlo da fuori: `./musica prova G4`, `./musica`,
+  `./musica pubblica`. **Non provato**: dove lavora l'assistente Docker non
+  gira, quindi né l'immagine né lo script sono mai stati eseguiti; è
+  controllata solo la sintassi dello script, e l'elenco dei pacchetti ricalca
+  l'ambiente in cui tutto funziona. Va provato su un Mac. (2) L'avviso in testa
+  diceva ancora che il manoscritto era inciso solo in parte: aggiornato. (3) Il
+  README in inglese è riallineato a questo (tradotto dall'assistente, non
+  riletto da un madrelingua).
 - **2026-12-02 · README: il manuale in alto.** Il riassunto in cinque passi di
   come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
   testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida

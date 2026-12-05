@@ -6,12 +6,14 @@
 %
 % Si usa attraverso strumenti/conta_urti.py, oppure a mano:
 %   lilypond -dinclude-settings=strumenti/urti.ly -I . -o /tmp/prova \
-%       brani/.../editions/edizione.ly 2>&1 | grep '^URTO'
+%       brani/.../editions/edizione.ly 2>&1 | grep -o 'URTO.*'
 %
 % Tipi:
 %   trave-testa    una travatura a meno di urti-soglia da una testa
 %   trave-taglio   una travatura a meno di urti-soglia da un taglio addizionale
 %   trave-trave    due travature a meno di urti-soglia l'una dall'altra
+%   trave-accanto  due travature fra urti-soglia e urti-accanto l'una dall'altra
+%                  (si possono leggere come una travatura doppia)
 %   pausa-sopra    una pausa stampata sopra una testa, un gambo, una codetta
 %                  o una travatura
 %   pausa-vicina   una pausa a meno di mezzo spazio da uno di quei segni
@@ -22,15 +24,28 @@
 % Ha bisogno di lib/opzioni.ly (colonne-del-sistema, altezze-travatura,
 % altezze-colonna, voce-di, rigo-di), che ogni brano include.
 
-#(define urti-soglia 0.25)
+% La soglia si puo' cambiare da fuori: URTI_SOGLIA=0.45 (lo fa conta_urti.py
+% con --soglia=0.45).
+#(define urti-soglia
+   (let ((v (getenv "URTI_SOGLIA")))
+     (or (and v (string->number v)) 0.25)))
+#(define urti-accanto 0.7)
 
 #(define (urti-distanza a b)
    ;; spazio libero fra due intervalli; negativo se si sovrappongono
    (max (- (car a) (cdr b)) (- (car b) (cdr a))))
 
+% Ogni riga esce intera e subito: altrimenti i messaggi di LilyPond
+% ("Converting to...") possono finirle in mezzo e spezzarla.
+#(define (urti-riga testo)
+   (let ((p (current-error-port)))
+     (display testo p)
+     (newline p)
+     (force-output p)))
+
 #(define (urti-scrivi tipo quando . altro)
-   (format (current-error-port) "URTO ~a quando=~a ~a\n" tipo quando
-           (string-join (map (lambda (x) (format #f "~a" x)) altro) " ")))
+   (urti-riga (format #f "URTO ~a quando=~a ~a" tipo quando
+                      (string-join (map (lambda (x) (format #f "~a" x)) altro) " "))))
 
 % Battuta e posizione nella battuta di ogni colonna, annotate mentre la
 % musica viene letta (a impaginazione fatta non si sanno piu').
@@ -39,11 +54,14 @@
 #(define (urti-segna-battute context)
    (make-engraver
     ((stop-translation-timestep engraver)
-     (let ((col (ly:context-property context 'currentMusicalColumn)))
-       (if (ly:grob? col)
-           (hashq-set! urti-battute col
-                       (cons (ly:context-property context 'currentBarNumber)
-                             (ly:context-property context 'measurePosition))))))))
+     (for-each
+      (lambda (nome)
+        (let ((col (ly:context-property context nome)))
+          (if (ly:grob? col)
+              (hashq-set! urti-battute col
+                          (cons (ly:context-property context 'currentBarNumber)
+                                (ly:context-property context 'measurePosition))))))
+      '(currentMusicalColumn currentCommandColumn)))))
 
 % "b.31+3/4": battuta 31, a tre quarti dall'inizio della battuta.
 #(define (urti-quando g)
@@ -135,19 +153,25 @@
                                       (xb (min (cdr e1) (cdr e2))))
                                   (if (< xa xb)
                                       (let ((passo (/ (- xb xa) 4.0)))
-                                        (if (any (lambda (i)
-                                                   (let* ((x0 (+ xa (* i passo)))
-                                                          (x1 (+ x0 passo))
-                                                          (a (trave-fra (cdr (car l)) x0 x1))
-                                                          (b (trave-fra (cdr altra) x0 x1)))
-                                                     (and a b (< (urti-distanza a b) urti-soglia))))
-                                                 '(0 1 2 3))
-                                            (urti-scrivi "trave-trave"
-                                                         (let ((g (ly:grob-object (cdr (car l)) 'stems)))
-                                                           (if (and (ly:grob-array? g)
-                                                                    (pair? (ly:grob-array->list g)))
-                                                               (urti-quando (car (ly:grob-array->list g)))
-                                                               "?")))))))))))
+                                        (let* ((minimo
+                                                (apply min 100.0
+                                                       (filter-map
+                                                        (lambda (i)
+                                                          (let* ((x0 (+ xa (* i passo)))
+                                                                 (x1 (+ x0 passo))
+                                                                 (a (trave-fra (cdr (car l)) x0 x1))
+                                                                 (b (trave-fra (cdr altra) x0 x1)))
+                                                            (and a b (urti-distanza a b))))
+                                                        '(0 1 2 3))))
+                                               (g (ly:grob-object (cdr (car l)) 'stems))
+                                               (dove (if (and (ly:grob-array? g)
+                                                              (pair? (ly:grob-array->list g)))
+                                                         (urti-quando (car (ly:grob-array->list g)))
+                                                         "?")))
+                                          (cond ((< minimo urti-soglia)
+                                                 (urti-scrivi "trave-trave" dove))
+                                                ((< minimo urti-accanto)
+                                                 (urti-scrivi "trave-accanto" dove)))))))))))
                     (cdr l))
                    (coppie (cdr l)))))
            ;; pause
@@ -161,7 +185,7 @@
                       (let ((ex (ly:grob-extent r sistema X))
                             (ey (ly:grob-extent r rigo Y)))
                         (if (and (intervallo-buono? ex) (intervallo-buono? ey)
-                                 (not (member (cons ex ey) gia)))
+                                 (not (member (list (ly:item-get-column r) ex ey) gia)))
                             (let* ((col (ly:item-get-column r))
                                    ;; le voci che tacciono insieme qui
                                    (zitte (filter-map
@@ -184,12 +208,35 @@
                                    (vicino? (lambda (margine soglia)
                                               (any (lambda (o) (< (urti-distanza o ey) soglia))
                                                    (ostacoli margine)))))
-                              (set! gia (cons (cons ex ey) gia))
+                              (set! gia (cons (list col ex ey) gia))
+                              ;; URTI_PAUSE=1: elenca anche dove sta ogni pausa
+                              ;; (serve a confrontare due regolazioni)
+                              (if (getenv "URTI_PAUSE")
+                                  (urti-riga (format #f "PAUSA quando=~a da=~,2f a=~,2f"
+                                                     (urti-quando r) (/ (car ey) ss) (/ (cdr ey) ss))))
                               (cond ((vicino? 0 0.05) (urti-scrivi "pausa-sopra" (urti-quando r)))
                                     ((vicino? 0.5 0.5) (urti-scrivi "pausa-vicina" (urti-quando r))))
                               (if (or (> (car ey) (* 6 ss)) (< (cdr ey) (* -6 ss)))
                                   (urti-scrivi "pausa-lontana" (urti-quando r)))))))))
-              colonne))))
+              colonne))
+           ;; URTI_PAUSE=1: anche le pause di battuta intera di questo rigo
+           (if (getenv "URTI_PAUSE")
+               (let ((tutti (ly:grob-object sistema 'all-elements)))
+                 (if (ly:grob-array? tutti)
+                     (for-each
+                      (lambda (g)
+                        (if (and (grob::has-interface g 'multi-measure-rest-interface)
+                                 (eq? (rigo-di g) rigo))
+                            (begin
+                              (ly:grob-property g 'after-line-breaking)
+                              (let ((ey (ly:grob-extent g rigo Y))
+                                    (b (hashq-ref urti-battute (ly:spanner-bound g LEFT) #f)))
+                                (if (intervallo-buono? ey)
+                                    (urti-riga
+                                     (format #f "PAUSA-INTERA quando=b.~a da=~,2f a=~,2f"
+                                             (if (and b (number? (car b))) (car b) "?")
+                                             (/ (car ey) ss) (/ (cdr ey) ss))))))))
+                      (ly:grob-array->list tutti)))))))
      (ly:staff-symbol::print simbolo)))
 
 \layout {
