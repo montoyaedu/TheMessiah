@@ -243,6 +243,219 @@ seIntavolatura =
   }
 }
 
+% ---------------------------------------------------------------------
+% Aria attorno a pause e travature. Con piu' voci sullo stesso rigo LilyPond
+% lascia le pause a ridosso di note, gambi e travature delle altre voci, e le
+% travature vicine alle teste: si legge male. Qui:
+%  1. i gambi uniti da una travatura sono un po' piu' lunghi (la travatura sta
+%     piu' lontana dalle teste) e la travatura tiene un po' piu' distanza dalle
+%     note delle altre voci;
+%  2. due pause di voci diverse sullo stesso tempo stanno piu' lontane fra loro;
+%  3. ogni pausa (anche quella di battuta intera) che cade troppo vicino a una
+%     testa, un'alterazione, un punto, un gambo, una codetta o una travatura di
+%     un'ALTRA voce viene spostata di spazi interi dalla parte della propria
+%     voce (in su le voci con i gambi in su, in giu' le altre) finche' ha aria
+%     tutt'intorno; al massimo di aria-pause-salto spazi, altrimenti resta
+%     dov'e'. "Troppo vicino" vuol dire: a meno di aria-pause-x in orizzontale
+%     (aria-pausa-intera-x per la pausa di battuta intera, che sta in mezzo
+%     alla battuta) e di aria-pause-y in verticale, in spazi di rigo.
+% Non si toccano: le pause a cui e' stata data un'altezza a mano (re'4\rest),
+% quelle fuse fra due voci (Merge_rests_engraver), le pause di piu' battute, e
+% le pause rispetto alle note della PROPRIA voce (a quelle pensa gia' LilyPond).
+% Limite noto: lo spostamento avviene dopo che LilyPond ha diviso la musica in
+% righi e pagine; se molte pause escono dal rigo una pagina puo' risultare
+% piu' piena del previsto ("compressing over-full page" in compilazione).
+% Per cambiare le distanze, dopo aver incluso questo file:
+%   #(set! aria-pause-y 0.6)
+% Per tornare alle pause di LilyPond:  \remove #segna-voci  nel rigo.
+% Valori provati e scartati (dicembre 2026): togliere l'accorciamento dei
+% gambi "forzati" (stem-shorten, beamed-stem-shorten a zero) allunga i sistemi
+% e costa una pagina alla Moldava; collision-padding della travatura a 0.9
+% spinge sotto il rigo le travature interne del concerto di Vivaldi.
+#(define aria-pause-x 1.2)
+#(define aria-pausa-intera-x 2.0)
+#(define aria-pause-y 1.0)
+#(define aria-pause-salto 4)
+
+#(define voce-di (make-weak-key-hash-table))
+#(define memo-colonne (make-weak-key-hash-table))
+
+#(define (segna-voci context)
+   ;; ricorda da quale voce viene ogni colonna di note e ogni pausa
+   (make-engraver
+    (acknowledgers
+     ((note-column-interface engraver grob source)
+      (hashq-set! voce-di grob (ly:translator-context source)))
+     ((rest-interface engraver grob source)
+      (hashq-set! voce-di grob (ly:translator-context source))))))
+
+#(define (rigo-di g)
+   (let ciclo ((p g))
+     (cond ((not (ly:grob? p)) #f)
+           ((grob::has-interface p 'hara-kiri-group-spanner-interface) p)
+           (else (ciclo (ly:grob-parent p Y))))))
+
+#(define (intervallo-buono? i)
+   (and (pair? i) (number? (car i)) (number? (cdr i))
+        (not (inf? (car i))) (not (inf? (cdr i)))
+        (not (nan? (car i))) (not (nan? (cdr i)))
+        (<= (car i) (cdr i))))
+
+#(define (colonne-del-sistema sistema)
+   (or (hashq-ref memo-colonne sistema #f)
+       (let* ((cols (ly:grob-object sistema 'columns))
+              (ris (if (ly:grob-array? cols)
+                       (append-map
+                        (lambda (pc)
+                          (let ((el (ly:grob-object pc 'elements)))
+                            (if (ly:grob-array? el)
+                                (filter (lambda (g) (grob::has-interface g 'note-column-interface))
+                                        (ly:grob-array->list el))
+                                '())))
+                        (ly:grob-array->list cols))
+                       '())))
+         (hashq-set! memo-colonne sistema ris)
+         ris)))
+
+#(define (altezze-travatura trave sistema rigo xa xb)
+   ;; quanto spazio verticale occupa la travatura fra le ascisse xa e xb
+   (let ((ex (ly:grob-extent trave sistema X))
+         (ey (ly:grob-extent trave rigo Y))
+         (pos (ly:grob-property trave 'positions)))
+     (if (and (intervallo-buono? ex) (intervallo-buono? ey)
+              (< (car ex) xb) (> (cdr ex) xa))
+         (let* ((largo (max 0.001 (- (cdr ex) (car ex))))
+                (alto (- (cdr ey) (car ey)))
+                (pend (if (and (pair? pos) (number? (car pos)) (number? (cdr pos)))
+                          (- (cdr pos) (car pos)) 0))
+                (sale (min alto (abs (* pend (ly:staff-symbol-staff-space trave)))))
+                (spess (- alto sale))
+                (t0 (max 0 (min 1 (/ (- xa (car ex)) largo))))
+                (t1 (max 0 (min 1 (/ (- xb (car ex)) largo))))
+                (u0 (if (>= pend 0) t0 (- 1 t1)))
+                (u1 (if (>= pend 0) t1 (- 1 t0))))
+           (list (cons (+ (car ey) (* sale u0))
+                       (+ (car ey) (* sale u1) spess))))
+         '())))
+
+#(define (altezze-colonna nc sistema rigo xa xb)
+   ;; intervalli verticali (rispetto al rigo) delle parti della colonna di
+   ;; note che stanno, in orizzontale, fra xa e xb
+   (let* ((teste (ly:grob-object nc 'note-heads))
+          (gambo (ly:grob-object nc 'stem))
+          (pezzi (if (ly:grob-array? teste) (ly:grob-array->list teste) '())))
+     (if (null? pezzi)
+         '()
+         (let* ((extra (append-map
+                        (lambda (h)
+                          (filter ly:grob?
+                                  (list (ly:grob-object h 'accidental-grob)
+                                        (ly:grob-object h 'dot))))
+                        pezzi))
+                (del-gambo (if (ly:grob? gambo)
+                               (filter ly:grob? (list gambo (ly:grob-object gambo 'flag)))
+                               '()))
+                (trave (and (ly:grob? gambo) (ly:grob-object gambo 'beam))))
+           (append
+            (filter-map
+             (lambda (g)
+               (let ((ex (ly:grob-extent g sistema X)))
+                 (and (intervallo-buono? ex) (< (car ex) xb) (> (cdr ex) xa)
+                      (let ((ey (ly:grob-extent g rigo Y)))
+                        (and (intervallo-buono? ey) ey)))))
+             (append pezzi extra del-gambo))
+            (if (ly:grob? trave) (altezze-travatura trave sistema rigo xa xb) '()))))))
+
+% Sagoma di una pausa spostata, con un margine attorno: senza, i segni fuori
+% dal rigo (per esempio l'indicazione di tempo) si appoggiano alla sua riga
+% aggiuntiva.
+#(define (pausa-con-margine grob)
+   (let ((st (ly:grob-property grob 'stencil)))
+     (if (and (ly:stencil? st)
+              (intervallo-buono? (ly:stencil-extent st X))
+              (intervallo-buono? (ly:stencil-extent st Y)))
+         (let ((xe (ly:stencil-extent st X))
+               (ye (ly:stencil-extent st Y)))
+           (ly:skylines-for-stencil
+            (make-filled-box-stencil
+             (cons (- (car xe) 0.3) (+ (cdr xe) 0.3))
+             (cons (- (car ye) aria-pause-y) (+ (cdr ye) aria-pause-y)))
+            X))
+         (ly:grob::vertical-skylines-from-stencil grob))))
+
+#(define (allontana-pausa grob)
+   (let* ((voce (or (hashq-ref voce-di grob #f)
+                    ;; una pausa di battuta intera, dopo la divisione in righi,
+                    ;; e' una copia: la voce e' quella dell'originale
+                    (hashq-ref voce-di (ly:grob-original grob) #f)))
+          (sistema (ly:grob-system grob))
+          (rigo (rigo-di grob))
+          (intera (grob::has-interface grob 'multi-measure-rest-interface))
+          ;; il disegno della pausa di battuta intera decide la riga aggiuntiva
+          ;; guardando dove sta: lo si tiene da parte per rifarlo dopo lo
+          ;; spostamento
+          (disegno (ly:grob-property-data grob 'stencil)))
+     (if (and voce (ly:grob? sistema) (ly:grob? rigo)
+              (if intera
+                  (eqv? 1 (ly:grob-property grob 'measure-count 1))
+                  (not (number? (ly:grob-property grob 'staff-position)))))
+         (let* ((ss (ly:staff-symbol-staff-space grob))
+                (px (* ss (if intera aria-pausa-intera-x aria-pause-x)))
+                (py (* ss aria-pause-y))
+                (xr (ly:grob-extent grob sistema X))
+                (yr (ly:grob-extent grob rigo Y)))
+           (if (and (intervallo-buono? xr) (intervallo-buono? yr))
+               (let* ((xa (- (car xr) px))
+                      (xb (+ (cdr xr) px))
+                      (d (ly:grob-property grob 'direction))
+                      (dir (if (number? d) d 0))
+                      (ostacoli
+                       (append-map
+                        (lambda (nc)
+                          (if (and (eq? (rigo-di nc) rigo)
+                                   (or intera (not (eq? (hashq-ref voce-di nc #f) voce))))
+                              (altezze-colonna nc sistema rigo xa xb)
+                              '()))
+                        (colonne-del-sistema sistema)))
+                      (libero? (lambda (dy)
+                                 (not (any (lambda (o)
+                                             (and (< (car o) (+ (cdr yr) dy py))
+                                                  (> (cdr o) (- (+ (car yr) dy) py))))
+                                           ostacoli)))))
+                 (if (not (libero? 0))
+                     (let cerca ((k 1))
+                       (if (<= k aria-pause-salto)
+                           (let* ((prove (cond ((> dir 0) (list (* k ss)))
+                                               ((< dir 0) (list (* -1 k ss)))
+                                               (else (list (* k ss) (* -1 k ss)))))
+                                  (ok (find libero? prove)))
+                             (if ok
+                                 (begin
+                                   (ly:grob-translate-axis! grob ok Y)
+                                   (if (and intera (procedure? disegno))
+                                       (ly:grob-set-property! grob 'stencil disegno))
+                                   ;; i segni messi sopra e sotto il rigo (tempo,
+                                   ;; dinamiche, parole) devono girare al largo
+                                   ;; anche dalla pausa spostata
+                                   (ly:grob-set-property! grob 'vertical-skylines
+                                                          pausa-con-margine))
+                                 (cerca (+ k 1)))))))))))))
+
+\layout {
+  \context {
+    \Score
+    \override Stem.details.beamed-lengths = #'(3.6 3.9 4.2)
+    \override Beam.details.collision-padding = #0.5
+    \override Rest.after-line-breaking = #allontana-pausa
+    \override MultiMeasureRest.after-line-breaking = #allontana-pausa
+  }
+  \context {
+    \Staff
+    \consists #segna-voci
+    \override RestCollision.minimum-distance = #1.25
+  }
+}
+
 % Dito scritto a sinistra o a destra della nota, come nei manoscritti:
 % nel layer si scrive  s4\sx 3  (a sinistra)  oppure  s4\dx 3  (a destra).
 % Sopra e sotto si ottengono con  s4^3  e  s4_3 .

@@ -3,6 +3,17 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
+  guida passo passo (trovare la riga, come si legge, provare, dichiarare la
+  fonte, farsi una diteggiatura propria) e due comandi: `make prova
+  BATTUTA=G4` incide in pochi secondi solo il rigo che contiene quella battuta,
+  con riduzione e manoscritto sopra; `make verifica` dice se una battuta non
+  torna o se un segno è rimasto senza nota. **Cambia una regola di lavoro**:
+  finora note e diteggiature del manoscritto venivano rigenerate
+  dall'assistente a partire da file tenuti fuori dal repository, e una modifica
+  a mano sarebbe stata sovrascritta; da ora i file in `brani/` sono la fonte e
+  si modificano direttamente (scritto anche in `CLAUDE.md`). Provati i due
+  comandi su una battuta; la guida non è ancora stata seguita da una persona.
 - **2026-12-01 · Messiah, Grave 1 e 4: diteggiature corrette dal chitarrista (suonando).**
   Battuta 1: l'1 accanto al si si confondeva col punto di valore; ora è a
   sinistra della nota. Battuta 4, secondo accordo: il 2 e il 3 stanno accanto

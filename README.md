@@ -78,6 +78,41 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-05 · Più aria attorno alle pause e alle travature (tutte le partiture).**
+  Segnalazione di chi suona: le pause e alcune travature stanno troppo vicine
+  alle note e alle righe e si leggono male. Nella libreria comune
+  (`lib/opzioni.ly`, blocco «Aria attorno a pause e travature») ora:
+  **(1)** ogni pausa che cade a meno di uno spazio di rigo da una testa, un
+  gambo, una codetta o una travatura di un'**altra** voce viene spostata di
+  spazi interi dalla parte della propria voce (in su le voci con i gambi in
+  su, in giù le altre), al massimo di quattro; vale anche per la pausa di
+  battuta intera, che se esce dal rigo prende la sua riga aggiuntiva e si fa
+  evitare dall'indicazione di tempo; **(2)** due pause di voci diverse sullo
+  stesso tempo stanno più lontane fra loro; **(3)** i gambi uniti da una
+  travatura sono un po' più lunghi e la travatura tiene un po' più distanza
+  dalle note delle altre voci. Esempi in Elijah, Introduzione: battuta 1 (la
+  pausa del canto era nascosta dentro l'accordo, ora sta sopra il rigo) e
+  battuta 6 (stava incollata a fa e sol, ora sta sotto il rigo).
+  Due regolazioni più forti sono state **provate e scartate**: senza
+  l'accorciamento che LilyPond dà ai gambi «forzati» due edizioni della
+  Moldava passano da 4 a 5 pagine; con le travature tenute ancora più lontane
+  nel concerto di Vivaldi le travature interne finivano sotto il rigo. Le
+  distanze si cambiano in un punto solo (`aria-pause-x`, `aria-pause-y`) e la
+  regola si spegne rigo per rigo (`\remove #segna-voci`).
+  **Verificato**: le 36 edizioni ricompilano senza errori, con lo stesso
+  numero di pagine di prima e nessun avvertimento nuovo; `make verifica` e
+  `make prova BATTUTA=G4` passano. Il controllo visivo pagina per pagina da parte di lettori indipendenti (prima e dopo, sei gruppi di pagine) è **in corso** e non è ancora arrivato.
+  **Non verificato**: non so quali battute avesse in mente chi suona;
+  l'effetto generale è moderato, e dove tre voci si incrociano dentro il rigo
+  (per esempio Messiah, bozza dal manoscritto, battute 17–18) la pagina resta
+  fitta perché lì sono le note stesse a toccarsi. I PDF di confronto in
+  `docs/revisione/` non sono stati rigenerati.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Regola e distanze | [`lib/opzioni.ly`](lib/opzioni.ly) (blocco «Aria attorno a pause e travature») |
+  | Prima e dopo (Elijah) | [`docs/img/pause-piu-aria.png`](docs/img/pause-piu-aria.png) |
+  | PDF generati | [`pdf/`](pdf/) (tutte le edizioni) |
 - **2026-12-05 · Elijah, Introduzione: doppio pedale di re nei primi quattro accordi.**
   Osservazione di chi suona, a memoria: prima del recitativo il re sta fermo
   in alto e in basso e il canto si muove in mezzo. Le due riduzioni lo
@@ -94,13 +129,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   quali strumenti abbiano questi accordi in orchestra dalle riduzioni non si
   vede (manca la partitura); la battuta 3, dove la stampa tiene ancora il re'
   in cima, resta com'era.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Sorgente | [`brani/mendelssohn-elijah/music/recitativo.ly`](brani/mendelssohn-elijah/music/recitativo.ly) (`elijahRecOttoniPedale`, `…Triadi`, `…Seguito`) |
-  | Scelta della versione | [`brani/mendelssohn-elijah/layers/overture-voci.ly`](brani/mendelssohn-elijah/layers/overture-voci.ly) |
-  | Confronto (stampa, nuova, vecchia) | [`docs/img/elijah-introduzione-doppio-pedale.png`](docs/img/elijah-introduzione-doppio-pedale.png) |
-  | PDF generati | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) (le cinque edizioni; con intavolatura: `elijah-tab.pdf`) |
 - **2026-12-04 · Esperimento: lo stesso compito a quattro assistenti diversi.**
   Quattro «rami», ognuno sul suo branch e con un assistente diverso, hanno
   scritto voce interna e sigle delle battute 39–56 dell'Ouverture di Elijah
@@ -160,17 +188,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   come cambiare a mano una nota, un dito o una sigla, e come provarlo, è ora in
   testa al README, subito dopo l'avviso sullo stato, con il rimando alla guida
   completa. *Solo testo.*
-- **2026-12-02 · Modificare i layer a mano: guida e comandi di prova.** Una
-  guida passo passo (trovare la riga, come si legge, provare, dichiarare la
-  fonte, farsi una diteggiatura propria) e due comandi: `make prova
-  BATTUTA=G4` incide in pochi secondi solo il rigo che contiene quella battuta,
-  con riduzione e manoscritto sopra; `make verifica` dice se una battuta non
-  torna o se un segno è rimasto senza nota. **Cambia una regola di lavoro**:
-  finora note e diteggiature del manoscritto venivano rigenerate
-  dall'assistente a partire da file tenuti fuori dal repository, e una modifica
-  a mano sarebbe stata sovrascritta; da ora i file in `brani/` sono la fonte e
-  si modificano direttamente (scritto anche in `CLAUDE.md`). Provati i due
-  comandi su una battuta; la guida non è ancora stata seguita da una persona.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
