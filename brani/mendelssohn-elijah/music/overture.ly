@@ -30,8 +30,12 @@ elijahSoggetto = {
     \time 4/4
     \partial 8
     s8                                                                             |
-    %1   (pedale)
-    s2                                      s4                  s8        la,8     |
+    %1   (pedale) La pausa di croma prima del la non viene dalla stampa: e'
+    %    aggiunta (indicazione di chi suona) per far vedere che il la apre
+    %    un'altra voce, il soggetto, e non segue la pausa di un quarto del basso.
+    %    L'altezza e' data a mano (sotto la pausa di un quarto del basso); non
+    %    con fa,8\rest, che all'edizione con intavolatura costa una pagina.
+    s2                                      s4                  \once \override Rest.staff-position = #-10 r8 la,8 |
     %2   il soggetto: sol - do diesis, il tritono
     sib,8(   sol,      dod8     re16     mi16)      mi8(     re)       r16  re  mi  fa |
     %3

@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
+  chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
+  risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
+  ripetuti allo scaricamento dei pacchetti, e i **percorsi completi** passati a
+  LilyPond (con quelli relativi, dentro il contenitore, non trovava il file;
+  il perché esatto non l'ho accertato). Gli stessi percorsi completi sono ora
+  in tutte le regole del Makefile. **Provato sul Mac solo `./musica`**;
+  `./musica prova`, `pubblica` e `confronto` non ancora. Aggiunto `./musica
+  diagnosi`, che mostra che cosa vede il contenitore.
 - **2026-12-02 · Docker: primo collaudo su Mac, fallito allo scaricamento.** Lo
   script `./musica` parte e costruisce l'immagine, ma su un Mac (Colima) la
   costruzione si è fermata con «Hash Sum mismatch» su cinque pacchetti di

@@ -78,6 +78,32 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-06 · Elijah, Overture batt. 1: pausa di croma prima del la del soggetto.**
+  Osservazione di chi suona: al quarto tempo della battuta 1 si legge una
+  pausa di un quarto e subito dopo un la di croma, e i conti non tornano. La
+  musica era giusta ma scritta in modo ambiguo: la pausa di un quarto è del
+  **basso** (la–si♭, pausa, la–si♭, pausa), il la di croma è l'attacco del
+  **soggetto**, un'altra voce, le cui pause precedenti erano nascoste. Ora
+  prima di quel la c'è una pausa di croma, sotto la pausa di un quarto, dove
+  l'ha disegnata chi suona. **Fonte**: la pausa non è letta dalla stampa; è
+  un'aggiunta editoriale su indicazione di chi suona, dichiarata nel commento
+  accanto alla riga (`music/overture.ly`, battuta 1 del soggetto). Le note
+  non cambiano. L'altezza della pausa è data a mano: lasciata a LilyPond si
+  stampava sopra la pausa di un quarto, e scritta come `fa,8\rest` costava
+  una pagina all'edizione con intavolatura (da 10 a 11).
+  **Verificato**: guardata la battuta nell'edizione `elijah` ricompilata; le
+  36 edizioni hanno lo stesso numero di pagine di prima; `make verifica` e
+  `make prova BATTUTA=G4` passano. **Non verificato**: c'è un avvertimento
+  nuovo in compilazione, «too many colliding rests», in quel punto (sei
+  volte, una per edizione di Elijah): le due pause sono messe a mano e non si
+  toccano, ma l'avvertimento resta. Non ho guardato la battuta nelle altre
+  quattro edizioni di Elijah né controllato sulla stampa come sono scritte lì
+  le pause.
+
+  | Che cosa | Dove |
+  |---|---|
+  | La riga cambiata | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) (soggetto, battuta 1) |
+  | PDF | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
 - **2026-12-05 · PDF di confronto rigenerati con le nuove regole.**
   Domanda di chi suona: i PDF da scaricare vanno rifatti con le nuove regole
   su pause e travature? I 36 PDF delle edizioni in `pdf/` erano già stati
@@ -90,12 +116,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   stesso numero di pagine di prima (16, 11, 17 e 3). **Non verificato**: non
   li ho riguardati pagina per pagina. I PDF nelle cartelle `fonti/` e i tre
   del 2023 nella radice sono fonti e documenti storici: non si rigenerano.
-
-  | Che cosa | Dove |
-  |---|---|
-  | Confronto col manoscritto | [`messiah-manoscritto-confronto.pdf`](docs/revisione/messiah-manoscritto-confronto.pdf) · [per il maestro](docs/revisione/messiah-manoscritto-per-il-maestro.pdf) · [tre righe](docs/revisione/messiah-tre-righe.pdf) |
-  | Scheda di revisione Elijah | [`elijah-overture-57-77.pdf`](docs/revisione/elijah-overture-57-77.pdf) |
-  | PDF delle edizioni | [`pdf/`](pdf/) |
 - **2026-12-05 · Pause e travature, terzo passo: secondo controllo dei lettori, margini distinti.**
   I sei lettori hanno ricontrollato pagina per pagina la versione del secondo
   passo. **Esito**: tutti e sei i gruppi la giudicano migliore dello stato
@@ -290,15 +310,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
   come base comune per un esperimento di confronto tra assistenti diversi
   sullo stesso compito (Elijah, battute 39–56), che parte adesso.
-- **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
-  chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
-  risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi
-  ripetuti allo scaricamento dei pacchetti, e i **percorsi completi** passati a
-  LilyPond (con quelli relativi, dentro il contenitore, non trovava il file;
-  il perché esatto non l'ho accertato). Gli stessi percorsi completi sono ora
-  in tutte le regole del Makefile. **Provato sul Mac solo `./musica`**;
-  `./musica prova`, `pubblica` e `confronto` non ancora. Aggiunto `./musica
-  diagnosi`, che mostra che cosa vede il contenitore.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare
