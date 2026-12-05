@@ -254,14 +254,17 @@ seIntavolatura =
 %     un'ALTRA voce viene spostata di spazi interi dalla parte della propria
 %     voce (in su le voci con i gambi in su, in giu' le altre) finche' ha aria
 %     tutt'intorno; al massimo di aria-pause-salto spazi, altrimenti resta
-%     dov'e'. "Troppo vicino" vuol dire, in spazi di rigo: a meno di
-%     aria-pause-x in orizzontale (aria-pausa-intera-x per la pausa di battuta
-%     intera, che sta in mezzo alla battuta) e di aria-pause-y in verticale da
-%     una testa, un'alterazione o un punto; a meno di aria-pause-gambi-x e
-%     aria-pause-gambi-y da un gambo, una codetta o una travatura. Il margine
-%     dai gambi e' piu' stretto apposta: con lo stesso margine delle teste le
-%     pause gia' fuori dal rigo, sotto una travatura, venivano spinte ancora
-%     piu' lontano dalla loro voce senza che ce ne fosse bisogno;
+%     dov'e'. "Troppo vicino" vuol dire, in spazi di rigo: una testa,
+%     un'alterazione o un punto proprio sopra o sotto la pausa (entro
+%     aria-pause-x in orizzontale; aria-pausa-intera-x per la pausa di battuta
+%     intera, che sta in mezzo alla battuta) a meno di aria-pause-y in
+%     verticale; oppure un gambo, una codetta o una travatura a meno di
+%     aria-pause-gambi-x e aria-pause-gambi-y. I margini sono stretti apposta,
+%     dopo tre giri di controllo di lettori indipendenti: con margini piu'
+%     larghi (1.2 in orizzontale, 0.9 anche dai gambi) si spostavano pause che
+%     non davano fastidio - quelle accanto all'alterazione della nota vicina,
+%     quelle gia' fuori dal rigo sotto una travatura - e finivano lontane
+%     dalla loro voce o sfalsate rispetto alla pausa gemella;
 %  3. le pause che Merge_rests_engraver fonde in una sola (piu' voci che
 %     tacciono insieme) restano al centro del rigo anche quando li' c'e' una
 %     nota di un'altra voce: la pausa fusa si sposta tutta insieme, prima in
@@ -289,7 +292,7 @@ seIntavolatura =
 % (quella di LilyPond), 0.42, 0.46 e 0.5: 0.5 dimezza le travature a meno di
 % mezzo spazio da una testa di un'altra voce, ma nel concerto di Vivaldi
 % avvicina le travature della voce interna a quelle del basso.
-#(define aria-pause-x 1.2)
+#(define aria-pause-x 0.3)
 #(define aria-pausa-intera-x 2.0)
 #(define aria-pause-y 0.9)
 #(define aria-pause-gambi-x 0.5)

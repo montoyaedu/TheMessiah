@@ -88,45 +88,67 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   nulla erano state spinte un altro spazio più lontano dalla loro voce
   (il caso più brutto: Comfort ye batt. 11, finita in mezzo al testo; poi
   Elijah, Overture batt. 4, 5, 9, 10, 13, 57, 59, 73 e Vivaldi batt. 18, 19,
-  34); (b) la pausa di battuta intera di Elijah, Introduzione batt. 6, ancora
-  senza trattino (era già stata corretta nel frattempo, vedi sotto);
-  (c) nel Vivaldi le travature della voce interna sono più vicine a quelle
-  del basso (batt. 1–2, 11, 41–42, 49–50: il bianco scende da 0,85 a 0,55
-  spazi), anche se nelle stesse battute i tagli addizionali del la basso sono
-  tornati visibili.
-  **Che cosa è cambiato** (`lib/opzioni.ly`): **(1)** due margini invece di
-  uno: la pausa si sposta se è a meno di 0,9 spazi (1,2 in orizzontale) da una
-  testa, un'alterazione o un punto di un'altra voce, ma solo a meno di 0,5 da
-  un gambo, una codetta o una travatura; così le pause di (a) restano dov'erano;
-  **(2)** il trattino della pausa di battuta intera spostata viene sempre
-  ridisegnato (letto a 600 dpi: Elijah, Introduzione batt. 1 e 6);
-  **(3)** per le travature ho confrontato quattro distanze (0,35 di LilyPond,
-  0,42, 0,46, 0,5) e ho tenuto 0,5: dimezza le travature a meno di mezzo
-  spazio da una testa di un'altra voce (97 → 43) e libera dieci tagli
-  addizionali, al prezzo di sei coppie di travature «affiancate» in più,
-  quasi tutte nel Vivaldi — è il difetto (c), che resta;
+  34); (b) la pausa di battuta intera di Elijah, Introduzione batt. 6, senza
+  trattino; (c) nel Vivaldi le travature della voce interna sono più vicine
+  a quelle del basso (batt. 1–2, 11, 41–42, 49–50: il bianco scende da 0,85
+  a 0,55 spazi), anche se nelle stesse battute i tagli addizionali del la
+  basso sono tornati visibili.
+  **Che cosa è cambiato** (`lib/opzioni.ly`): **(1)** la regola ora sposta una
+  pausa solo in due casi: se ha una testa, un'alterazione o un punto di
+  un'altra voce **proprio sopra o sotto** (entro 0,3 spazi in orizzontale) a
+  meno di 0,9 spazi, oppure un gambo, una codetta o una travatura a meno di
+  0,5; prima bastava un segno «di lato» entro 1,2 spazi, e 0,9 anche dai
+  gambi; **(2)** il trattino della pausa di battuta intera spostata viene
+  sempre ridisegnato; **(3)** per le travature ho confrontato quattro
+  distanze (0,35 di LilyPond, 0,42, 0,46, 0,5) e ho tenuto 0,5: dimezza le
+  travature a meno di mezzo spazio da una testa di un'altra voce (97 → 43) e
+  libera dieci tagli addizionali, al prezzo di sei coppie di travature
+  «affiancate» in più, quasi tutte nel Vivaldi — è il difetto (c), che resta;
   **(4)** lo strumento `make urti` ora dice la battuta, conta anche le
   travature affiancate (fra 0,25 e 0,7 spazi), accetta un'altra soglia
   (`--soglia=0.45`) e non perde più righe (i messaggi di LilyPond gliele
   spezzavano).
+  **Verifica finale** (tre lettori indipendenti, su una versione con il
+  margine orizzontale ancora a 1,2): il conto meccanico è **confermato** —
+  ogni pausa spostata è dove dice lo strumento, quelle di (a) sono
+  esattamente al posto di prima, nessuna pausa tocca o sfiora più un altro
+  segno, le pause di battuta intera e di metà battuta fuori dal rigo hanno
+  tutte il trattino (Elijah, Introduzione batt. 1 e 6; Overture batt. 73).
+  Giudizio: due gruppi «meglio di prima», uno «uguale» (bozza dal
+  manoscritto, Allegro, Moldava). **Però** hanno detto che la regola spostava
+  ancora troppo: nove pause accanto all'alterazione della nota vicina (a 0,85
+  spazi circa, senza toccarla) finivano uno spazio più lontano dalla loro
+  voce o sfalsate rispetto alla pausa gemella. Da qui il margine orizzontale
+  stretto del punto (1): quelle nove sono tornate dov'erano (Elijah, Overture
+  batt. 8, 12, 18, 25, 27, 39, 47, 58; bozza dal manoscritto batt. 49).
+  Quest'ultimo ritocco **non** è stato riguardato dai lettori: è verificato
+  solo col confronto meccanico (le pause spostate ora sono un sottoinsieme di
+  quelle che hanno visto; tutte le altre stanno alla stessa altezza
+  dell'originale).
   **Numeri definitivi** su sette edizioni, prima → dopo: pause stampate sopra
-  un altro segno 5 → 0; pause a meno di mezzo spazio 7 → 0; travature a
-  ridosso di una testa 20 → 5; a ridosso di un taglio addizionale 39 → 29;
-  travatura contro travatura 34 → 34; travature affiancate 22 → 28; pause a
-  più di quattro spazi dal rigo 18 → 18. Su 310 pause la regola ne sposta 25
-  (di cui due di battuta intera); le 15 di (a) sono tornate esattamente al
-  posto di prima (confronto meccanico della posizione di ogni pausa nelle tre
-  versioni). È sempre un conto meccanico: dice dove guardare.
+  un altro segno 5 → 0; pause a meno di mezzo spazio da un altro segno 7 → 6
+  (le sei rimaste sono in Elijah, accanto a un'alterazione: misura sui
+  rettangoli che contengono i segni; i lettori hanno misurato 0,85–1 spazio
+  d'inchiostro); travature a ridosso di una testa 20 → 5; a ridosso di un
+  taglio addizionale 39 → 29; travatura contro travatura 34 → 34; travature
+  affiancate 22 → 28; pause a più di quattro spazi dal rigo 18 → 18. Su 310
+  pause la regola ne sposta 16: le due di battuta intera di Elijah
+  (Introduzione batt. 1 e 6); Elijah, Overture batt. 6, 12, 13 (due), 41;
+  bozza dal manoscritto batt. 43, 46, 50; Comfort ye batt. 4, 12, 13; Vivaldi
+  batt. 31, 34, 37. È sempre un conto meccanico: dice dove guardare.
   **Verificato**: le 36 edizioni ricompilano senza errori, con lo stesso
   numero di pagine e gli stessi avvertimenti di prima dell'intervento;
-  `make verifica` e `make prova BATTUTA=G4` passano. Una **verifica finale** di tre lettori indipendenti su questa versione (ogni pausa spostata, ogni pausa tornata al suo posto, i trattini, e che nulla sia peggio di prima) è **in corso** e non è ancora arrivata.
+  `make verifica` e `make prova BATTUTA=G4` passano.
   **Resta stretto / non verificato**: le travature di due voci con i gambi
   dalla stessa parte (34 punti a contatto, 28 affiancate: Elijah batt. 30, 36,
   58, 59, 68, 71; Allegro batt. 17–18, 20, 28, 36; Vivaldi batt. 1–2, 11,
   24–26, 41–42, 49–50): lì il rimedio è nella scrittura delle voci, non nelle
-  distanze. Tre spostamenti sono stati giudicati dubbi, di poco conto (Elijah,
-  Overture batt. 18; bozza dal manoscritto batt. 49; Comfort ye batt. 12).
-  Non so ancora quali battute avesse in mente chi suona. I PDF di confronto in
+  distanze. Fra le 16 pause spostate i lettori ne giudicano sei nettamente
+  migliori (quelle che stavano sopra un altro segno e la batt. 1
+  dell'Introduzione), le altre uguali o di poco peggio perché prima non
+  toccavano nulla (0,85–0,9 spazi dalla nota sopra): chi le preferisce com'erano
+  mette `#(set! aria-pause-y 0.6)` dopo aver incluso la libreria. Non so
+  ancora quali battute avesse in mente chi suona. I PDF di confronto in
   `docs/revisione/` non sono stati rigenerati.
 
   | Che cosa | Dove |

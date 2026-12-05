@@ -16,7 +16,8 @@
 %                  (si possono leggere come una travatura doppia)
 %   pausa-sopra    una pausa stampata sopra una testa, un gambo, una codetta
 %                  o una travatura
-%   pausa-vicina   una pausa a meno di mezzo spazio da uno di quei segni
+%   pausa-vicina   una pausa a meno di mezzo spazio, in linea d'aria, da uno
+%                  di quei segni (misurato sui rettangoli che li contengono)
 %   pausa-lontana  una pausa a piu' di quattro spazi dal pentagramma
 % Le distanze sono in spazi di rigo. E' un conto meccanico: dice dove
 % guardare, non se la pagina si legge bene.
@@ -214,8 +215,14 @@
                               (if (getenv "URTI_PAUSE")
                                   (urti-riga (format #f "PAUSA quando=~a da=~,2f a=~,2f"
                                                      (urti-quando r) (/ (car ey) ss) (/ (cdr ey) ss))))
+                              ;; "vicina": a meno di mezzo spazio in linea d'aria
+                              ;; (un segno di lato conta solo se e' anche alla
+                              ;; stessa altezza)
                               (cond ((vicino? 0 0.05) (urti-scrivi "pausa-sopra" (urti-quando r)))
-                                    ((vicino? 0.5 0.5) (urti-scrivi "pausa-vicina" (urti-quando r))))
+                                    ((any (lambda (m)
+                                            (vicino? m (sqrt (- 0.25 (* m m)))))
+                                          '(0 0.1 0.2 0.3 0.4 0.45))
+                                     (urti-scrivi "pausa-vicina" (urti-quando r))))
                               (if (or (> (car ey) (* 6 ss)) (< (cdr ey) (* -6 ss)))
                                   (urti-scrivi "pausa-lontana" (urti-quando r)))))))))
               colonne))
