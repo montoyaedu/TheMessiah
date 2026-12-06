@@ -84,7 +84,9 @@ elijahRisposta = {
     %11  voce di mezzo: scende per semitoni (lettura meno sicura)
     si4                sib                  la                  sold               |
     %12  voci interne (lette dal revisore; ottava da verificare)
-    la4                r8         sol8      fad4                sol8      fa!8     |
+    %    Solo grafica: il sol in croma non ha codetta propria (pendeva dal gambo
+    %    travato della voce sopra): sta sulla sua travatura.
+    la4                r8  \once \omit Flag sol8    fad4                sol8      fa!8     |
     %13  (lettura meno sicura)
     sold8    re'       sold       la        r8         re'      sold      la       |
     %14  NON LETTO
@@ -265,7 +267,9 @@ elijahBasso = {
     %6-8
     s1*3
     %9   (i re in croma sono un'ottava sopra lo spartito)
-    sol,4              r8         re8       sol,4               r8        re8      |
+    %    Solo grafica: i re in croma non hanno codetta propria (cadeva sul gambo
+    %    travato del fa diesis del soggetto): stanno sulla sua travatura.
+    sol,4              r8  \once \omit Flag re8     sol,4          r8  \once \omit Flag re8      |
     %10  (le ultime due note sono re sotto il rigo: qui un'ottava sopra)
     sol,8    sib,      la,4                 re4                 r8        re8      |
     %11
@@ -426,7 +430,10 @@ elijahInterna = {
     %21
     sib4. do'16 sib16 la8 do'8 sib8 lab8 |
     %22
-    sol8 sol4 la8 sib8 si8 do'8 re'8 |
+    %    Solo grafica: il primo sol e' spostato a destra (la sua codetta finiva
+    %    dentro il do del basso); il la non ha codetta propria e prende quella
+    %    del do diesis del basso, come in un bicordo.
+    \spostaNota #2.0 sol8 sol4 \once \omit Flag la8 sib8 si8 do'8 re'8 |
     %23
     s1 |
     %24

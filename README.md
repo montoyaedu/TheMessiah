@@ -78,6 +78,55 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-06 · Codette coperte: esito dei lettori, altre quattro battute corrette.**
+  Seguito della voce qui sotto. Tre lettori indipendenti hanno guardato sui
+  PDF i dieci punti segnalati dal nuovo conteggio e scorso tutte le pagine di
+  sette edizioni (`elijah`, `overture-classica`, `overture-manoscritto-bozza`,
+  `allegro-bozza`, `comfort-ye-chitarra`, `rv93-primo-chitarra`,
+  `moldava-due-voci`); ogni difetto dichiarato è stato poi riguardato da un
+  secondo lettore incaricato di smentirlo. **Corretti** (solo grafica, note e
+  durate non cambiano; scelte non lette dalla stampa, dichiarate nei commenti
+  accanto alle righe):
+  - *Elijah, Overture batt. 9* (due volte): la codetta del re del basso
+    cadeva sul gambo travato del fa♯ del soggetto. Il re non ha più codetta
+    propria e sta sulla travatura, come un bicordo.
+  - *Elijah, Overture batt. 12*: lo stesso per il sol in croma sotto la
+    travatura della voce sopra.
+  - *Elijah, Overture batt. 22*: il primo sol (croma) aveva la codetta
+    dentro il do puntato del basso; ora è spostato a destra e la codetta si
+    vede. Il la sopra il do♯ non ha più una seconda codetta.
+  - *Messiah, Allegro batt. 25* (battuta 38 nella numerazione continua
+    dell'Overture): due codette di due voci sullo stesso gambo sembravano una
+    semicroma; ne resta una.
+
+  Per lo spostamento della battuta 22 c'è un comando nuovo in
+  `lib/opzioni.ly`, `\spostaNota #2.0` (sposta di lato una sola nota); gli
+  spostamenti scritti nel vecchio modo si comportano come prima.
+  **Verificato**: guardate da me le cinque battute corrette nei PDF
+  ricompilati (`elijah` e `allegro-bozza`); le 36 edizioni hanno le stesse
+  pagine di prima; `make verifica` e `make prova BATTUTA=G4` passano; nessun
+  avvertimento nuovo; `make urti` conta 3 codette coperte invece di 11, e le
+  tre rimaste (Overture batt. 25, Allegro batt. 12, Vivaldi batt. 40) sono
+  state giudicate falsi allarmi dai lettori. **Non verificato**: le battute
+  corrette non sono state riguardate da un lettore indipendente dopo la
+  correzione, né guardate nelle altre edizioni degli stessi brani.
+  **Resta aperto, non toccato**: i lettori hanno confermato un altro tipo di
+  difetto, già contato da `make urti` come `trave-trave` (34 punti): due
+  travature di due voci impilate o incrociate, che fanno sembrare semicrome
+  delle crome. Punti confermati: Elijah, Overture batt. 58, 59, 68;
+  Overture del Messiah batt. 30, 31, 33, 40, 41, 49 (numerazione continua) e
+  le stesse nell'Allegro in bozza (27, 28 e altre), più le semiminime puntate
+  attaccate alla travatura del basso (Allegro batt. 12); bozza dal
+  manoscritto, Allegro batt. 73; Vivaldi batt. 3, 42, 51; Moldava batt. 73
+  (la corona del basso sopra la testa della nota). Correggerli vuol dire
+  decidere, battuta per battuta, quali voci scrivere insieme su un solo
+  gambo: è una scelta di chi suona, non l'ho fatta io.
+
+  | Che cosa | Dove |
+  |---|---|
+  | Le righe cambiate | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) (batt. 9, 12, 22), [`brani/messiah-overture/music/allegro.ly`](brani/messiah-overture/music/allegro.ly) (batt. 25) |
+  | Il comando nuovo | [`lib/opzioni.ly`](lib/opzioni.ly) (`\spostaNota`) |
+  | PDF | [`pdf/`](pdf/) |
 - **2026-12-06 · Elijah, Overture batt. 4: la croma nascosta dentro la travatura del basso; nuovo conteggio in `make urti`.**
   Osservazione di chi suona: all'ultimo ottavo della battuta 4 il gambo e la
   codetta del re del soggetto sparivano dentro la travatura del basso (re do
@@ -96,15 +145,8 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   `make prova BATTUTA=G4` passano. **Non verificato**: il nuovo conteggio
   segnala altri dieci punti (Elijah Overture batt. 22; Overture del Messiah
   batt. 25 e 38; Allegro in bozza batt. 12 e 25; Vivaldi batt. 40): non li ho
-  ancora guardati, possono essere difetti veri o falsi allarmi. Il controllo
-  di lettori indipendenti su questi punti e sul resto delle pagine è in
-  corso; l'esito sarà nella prossima voce.
-
-  | Che cosa | Dove |
-  |---|---|
-  | La riga cambiata | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) (soggetto, battuta 4) |
-  | Il conteggio | [`strumenti/urti.ly`](strumenti/urti.ly), [`strumenti/conta_urti.py`](strumenti/conta_urti.py) |
-  | PDF | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
+  ancora guardati, possono essere difetti veri o falsi allarmi. L'esito del
+  controllo dei lettori è nella voce qui sopra.
 - **2026-12-06 · Elijah, Overture batt. 1: pausa di croma prima del la del soggetto.**
   Osservazione di chi suona: al quarto tempo della battuta 1 si legge una
   pausa di un quarto e subito dopo un la di croma, e i conti non tornano. La
@@ -304,25 +346,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   quali strumenti abbiano questi accordi in orchestra dalle riduzioni non si
   vede (manca la partitura); la battuta 3, dove la stampa tiene ancora il re'
   in cima, resta com'era.
-- **2026-12-04 · Esperimento: lo stesso compito a quattro assistenti diversi.**
-  Quattro «rami», ognuno sul suo branch e con un assistente diverso, hanno
-  scritto voce interna e sigle delle battute 39–56 dell'Ouverture di Elijah
-  dalla riduzione Novello, con la stessa catena (lettore, secondo lettore,
-  integratore). Tre rami hanno riempito tutte e 18 le battute; il quarto non è
-  riuscito a leggere la pagina, ha lasciato le battute vuote e lo ha detto.
-  Le tre letture sono state poi giudicate alla cieca, contro la scansione, da
-  due giudici indipendenti, che danno la stessa graduatoria: il ramo di
-  controllo non ha errori nelle note che suonano sui tempi e ha da 1 a 3 valori
-  discutibili su 154 note; il ramo c ha 3 errori nei suoni e 6–8 nella voce
-  interna; il ramo b 9 e 19–23. I tre rami che hanno letto hanno speso quantità
-  simili di token in uscita (370–400 mila), il quarto meno della metà.
-  **Su `main` non è stata portata nessuna delle quattro versioni**: le battute
-  39–56 restano vuote finché non si sceglie. **Non verificato**: nessuna persona
-  ha controllato le note; i giudici sono lettori anch'essi e usano due degli
-  assistenti in gara; è una sola prova per ramo su un solo compito; le battute
-  semplificate dal controllo di suonabilità non sono state valutate
-  musicalmente né suonate. Aggiunto lo strumento che conta i token dai registri
-  degli agenti.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

@@ -3,6 +3,25 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-04 · Esperimento: lo stesso compito a quattro assistenti diversi.**
+  Quattro «rami», ognuno sul suo branch e con un assistente diverso, hanno
+  scritto voce interna e sigle delle battute 39–56 dell'Ouverture di Elijah
+  dalla riduzione Novello, con la stessa catena (lettore, secondo lettore,
+  integratore). Tre rami hanno riempito tutte e 18 le battute; il quarto non è
+  riuscito a leggere la pagina, ha lasciato le battute vuote e lo ha detto.
+  Le tre letture sono state poi giudicate alla cieca, contro la scansione, da
+  due giudici indipendenti, che danno la stessa graduatoria: il ramo di
+  controllo non ha errori nelle note che suonano sui tempi e ha da 1 a 3 valori
+  discutibili su 154 note; il ramo c ha 3 errori nei suoni e 6–8 nella voce
+  interna; il ramo b 9 e 19–23. I tre rami che hanno letto hanno speso quantità
+  simili di token in uscita (370–400 mila), il quarto meno della metà.
+  **Su `main` non è stata portata nessuna delle quattro versioni**: le battute
+  39–56 restano vuote finché non si sceglie. **Non verificato**: nessuna persona
+  ha controllato le note; i giudici sono lettori anch'essi e usano due degli
+  assistenti in gara; è una sola prova per ramo su un solo compito; le battute
+  semplificate dal controllo di suonabilità non sono state valutate
+  musicalmente né suonate. Aggiunto lo strumento che conta i token dai registri
+  degli agenti.
 - **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
   «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
   era uno script usa e getta dell'assistente, è ora uno strumento del

@@ -185,6 +185,18 @@ seIntavolatura =
 % scrive a mano, TRANNE quando due teste di voci diverse sono sullo stesso
 % posto o su posti vicini (rigo-spazio): li' lo spostamento serve e resta.
 % E' attivo su ogni rigo; per toglierlo:  \remove #allinea-colonne
+% Per spostare A MANO una nota di lato in un punto solo (per esempio una croma
+% la cui codetta finisce dentro la testa di un'altra voce), prima della nota:
+%   \spostaNota #2.0
+% (in larghezze di testa, positivo = a destra). Lo spostamento scritto con
+% force-hshift senza questo comando continua a essere tolto come prima.
+#(set-object-property! 'spostata-a-mano 'backend-type? boolean?)
+#(set-object-property! 'spostata-a-mano 'backend-doc "colonna spostata a mano: allinea-colonne non la tocca")
+spostaNota =
+#(define-music-function (quanto) (number?)
+   #{ \once \override NoteColumn.force-hshift = #quanto
+      \once \override NoteColumn.spostata-a-mano = ##t #})
+
 #(define (allinea-colonne context)
    (let ((colonne '()))
      (make-engraver
@@ -215,7 +227,10 @@ seIntavolatura =
                   (cdr ps))
                  (ciclo (cdr ps)))))
          (if (and (> (length posti) 1) (not urto))
-             (for-each (lambda (p) (ly:grob-set-property! (car p) 'force-hshift 0)) posti))
+             (for-each (lambda (p)
+                         (if (not (eq? #t (ly:grob-property (car p) 'spostata-a-mano #f)))
+                             (ly:grob-set-property! (car p) 'force-hshift 0)))
+                       posti))
          (set! colonne '()))))))
 
 \layout {

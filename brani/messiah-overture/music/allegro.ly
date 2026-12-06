@@ -165,8 +165,9 @@ violinoB = \relative do' {
     dod4 re s2 |
     %24
     s4 fad fad fad |
-    %25
-    si4. la8 sol fad mi re |
+    %25  Solo grafica: il la non ha codetta propria (due codette di due voci
+    %    sullo stesso gambo sembravano una semicroma): prende quella della viola.
+    si4. \once \omit Flag la8 sol fad mi re |
     %26
     dod4 si2 lad4 |
     %27
