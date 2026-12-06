@@ -3,6 +3,15 @@
 Le voci recenti sono in testa al [README](../README.md#ultimi-lavori). Qui
 scendono quelle più vecchie, sempre dalla più recente.
 
+- **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
+  «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
+  era uno script usa e getta dell'assistente, è ora uno strumento del
+  repository: battuta per battuta dice OK oppure elenca i problemi (fuori
+  estensione, incroci, coppie o terne di note che non si prendono insieme).
+  Provato sulle battute 57–77 di Elijah, dove conferma lo stato attuale. È un
+  controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
+  come base comune per un esperimento di confronto tra assistenti diversi
+  sullo stesso compito (Elijah, battute 39–56), che parte adesso.
 - **2026-12-02 · Docker funziona su Mac (verifica).** Collaudato dal
   chitarrista su un Mac con Colima: l'immagine si costruisce e `./musica`
   risponde «nessun errore». Per arrivarci sono serviti due ritocchi: i tentativi

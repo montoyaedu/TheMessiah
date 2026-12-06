@@ -40,8 +40,12 @@ elijahSoggetto = {
     sib,8(   sol,      dod8     re16     mi16)      mi8(     re)       r16  re  mi  fa |
     %3
     fa8      sol,      r16  re  mi  fa      fa8        la,      r16  re  mi  fa    |
-    %4   coda
-    fa8      mi        re         dod       r4                  r8        re8      |
+    %4   coda. L'ultimo re e le pause prima hanno gambo e posto in SU
+    %    (indicazione di chi suona): col gambo in giu' la croma spariva dentro
+    %    la travatura del basso (re do si bemolle la). Solo grafica.
+    fa8      mi        re         dod
+    \stemUp \override Rest.direction = #UP     r4        r8        re8
+    \stemDown \override Rest.direction = #DOWN                                    |
     %5
     fa4                r8         re8       fa4                 r8        re8      |
     %6   il controsoggetto, sotto la risposta (il re iniziale coincide con

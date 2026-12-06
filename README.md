@@ -78,6 +78,33 @@ scendono in [docs/diario.md](docs/diario.md). L'ultima voce ha una tabellina
 con i file toccati: sorgente, strumenti usati, PDF generato.
 
 <!-- DIARIO:inizio -->
+- **2026-12-06 · Elijah, Overture batt. 4: la croma nascosta dentro la travatura del basso; nuovo conteggio in `make urti`.**
+  Osservazione di chi suona: all'ultimo ottavo della battuta 4 il gambo e la
+  codetta del re del soggetto sparivano dentro la travatura del basso (re do
+  si♭ la), e i controlli dei giorni scorsi non l'avevano visto. È vero: né i
+  lettori né il contatore cercavano questo tipo di difetto (una codetta
+  coperta dalla travatura di un'altra voce); guardavano pause, teste e
+  travature tra loro. **Che cosa è cambiato**: in quella battuta il re ha il
+  gambo in su e le due pause prima (un quarto e una croma) stanno sopra il
+  rigo, come proposto da chi suona. Solo grafica: note e durate non cambiano;
+  la scelta non viene dalla stampa ed è dichiarata nel commento accanto alla
+  riga come indicazione di chi suona. `make urti` conta ora anche le
+  **codette coperte** (`codetta-coperta`).
+  **Verificato**: guardata la battuta 4 nell'edizione `elijah` ricompilata
+  (codetta visibile, pause sopra il rigo); le cinque edizioni di Elijah hanno
+  le stesse pagine di prima (7, 7, 8, 8, 10); `make verifica` e
+  `make prova BATTUTA=G4` passano. **Non verificato**: il nuovo conteggio
+  segnala altri dieci punti (Elijah Overture batt. 22; Overture del Messiah
+  batt. 25 e 38; Allegro in bozza batt. 12 e 25; Vivaldi batt. 40): non li ho
+  ancora guardati, possono essere difetti veri o falsi allarmi. Il controllo
+  di lettori indipendenti su questi punti e sul resto delle pagine è in
+  corso; l'esito sarà nella prossima voce.
+
+  | Che cosa | Dove |
+  |---|---|
+  | La riga cambiata | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) (soggetto, battuta 4) |
+  | Il conteggio | [`strumenti/urti.ly`](strumenti/urti.ly), [`strumenti/conta_urti.py`](strumenti/conta_urti.py) |
+  | PDF | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
 - **2026-12-06 · Elijah, Overture batt. 1: pausa di croma prima del la del soggetto.**
   Osservazione di chi suona: al quarto tempo della battuta 1 si legge una
   pausa di un quarto e subito dopo un la di croma, e i conti non tornano. La
@@ -99,11 +126,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   toccano, ma l'avvertimento resta. Non ho guardato la battuta nelle altre
   quattro edizioni di Elijah né controllato sulla stampa come sono scritte lì
   le pause.
-
-  | Che cosa | Dove |
-  |---|---|
-  | La riga cambiata | [`brani/mendelssohn-elijah/music/overture.ly`](brani/mendelssohn-elijah/music/overture.ly) (soggetto, battuta 1) |
-  | PDF | [`pdf/mendelssohn-elijah/`](pdf/mendelssohn-elijah/) |
 - **2026-12-05 · PDF di confronto rigenerati con le nuove regole.**
   Domanda di chi suona: i PDF da scaricare vanno rifatti con le nuove regole
   su pause e travature? I 36 PDF delle edizioni in `pdf/` erano già stati
@@ -301,15 +323,6 @@ con i file toccati: sorgente, strumenti usati, PDF generato.
   semplificate dal controllo di suonabilità non sono state valutate
   musicalmente né suonate. Aggiunto lo strumento che conta i token dai registri
   degli agenti.
-- **2026-12-04 · Strumento: controllo delle voci interne.** Il controllo
-  «questa voce interna sta sotto le dita insieme a canto e basso?», che finora
-  era uno script usa e getta dell'assistente, è ora uno strumento del
-  repository: battuta per battuta dice OK oppure elenca i problemi (fuori
-  estensione, incroci, coppie o terne di note che non si prendono insieme).
-  Provato sulle battute 57–77 di Elijah, dove conferma lo stato attuale. È un
-  controllo meccanico: non dice se il passo si suona bene a tempo. Serve anche
-  come base comune per un esperimento di confronto tra assistenti diversi
-  sullo stesso compito (Elijah, battute 39–56), che parte adesso.
 <!-- DIARIO:fine -->
 
 ## Le partiture, da scaricare

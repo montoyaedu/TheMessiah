@@ -26,7 +26,7 @@ import sys
 import tempfile
 
 RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TIPI = ["trave-testa", "trave-taglio", "trave-trave", "trave-accanto",
+TIPI = ["codetta-coperta", "trave-testa", "trave-taglio", "trave-trave", "trave-accanto",
         "pausa-sopra", "pausa-vicina", "pausa-lontana"]
 PREDEFINITE = [
     "brani/mendelssohn-elijah/editions/elijah.ly",
@@ -80,19 +80,19 @@ def main():
         json.dump(righe, sys.stdout, ensure_ascii=False, indent=1)
         print()
         return
-    print("%-34s %s  pag." % ("edizione", " ".join("%13s" % t for t in TIPI)))
+    print("%-34s %s  pag." % ("edizione", " ".join("%15s" % t for t in TIPI)))
     tot = collections.Counter()
     for r in righe:
         nome = os.path.basename(r["edizione"])[:-3]
         print("%-34s %s  %s%s%s" % (
-            nome, " ".join("%13d" % r["urti"][t] for t in TIPI), r["pagine"],
+            nome, " ".join("%15d" % r["urti"][t] for t in TIPI), r["pagine"],
             "  (pagina troppo piena)" if r["pagine_strette"] else "",
             "  ERRORE di compilazione" if r["esito"] else ""))
         tot.update(r["urti"])
         if dove:
             for t, q in r["punti"]:
                 print("    %-14s %s" % (t, q))
-    print("%-34s %s" % ("totale", " ".join("%13d" % tot[t] for t in TIPI)))
+    print("%-34s %s" % ("totale", " ".join("%15d" % tot[t] for t in TIPI)))
 
 
 if __name__ == "__main__":

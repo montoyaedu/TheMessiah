@@ -11,6 +11,8 @@
 % Tipi:
 %   trave-testa    una travatura a meno di urti-soglia da una testa
 %   trave-taglio   una travatura a meno di urti-soglia da un taglio addizionale
+%   codetta-coperta la codetta di una croma sciolta sovrapposta a una travatura,
+%                  a un gambo o a una testa di un'altra voce
 %   trave-trave    due travature a meno di urti-soglia l'una dall'altra
 %   trave-accanto  due travature fra urti-soglia e urti-accanto l'una dall'altra
 %                  (si possono leggere come una travatura doppia)
@@ -140,6 +142,25 @@
                                  (urti-scrivi "trave-taglio" (urti-quando (list-ref t 4)))))))))
                teste))
             travi)
+           ;; codetta (croma sciolta) di una voce coperta da una travatura,
+           ;; da un gambo o da una testa di un'altra voce: la nota sembra un quarto
+           (for-each
+            (lambda (nc)
+              (let* ((g (ly:grob-object nc 'stem))
+                     (f (and (ly:grob? g) (ly:grob-object g 'flag)))
+                     (v (hashq-ref voce-di nc #f)))
+                (if (ly:grob? f)
+                    (let ((ex (ly:grob-extent f sistema X))
+                          (ey (ly:grob-extent f rigo Y)))
+                      (if (and (intervallo-buono? ex) (intervallo-buono? ey))
+                          (if (any (lambda (c2)
+                                     (and (not (eq? (hashq-ref voce-di c2 #f) v))
+                                          (any (lambda (o) (< (urti-distanza o ey) -0.2))
+                                               (altezze-colonna c2 sistema rigo
+                                                                (+ (car ex) 0.1) (- (cdr ex) 0.1)))))
+                                   colonne)
+                              (urti-scrivi "codetta-coperta" (urti-quando g))))))))
+            colonne)
            ;; travatura contro travatura
            (let coppie ((l travi))
              (if (pair? l)
